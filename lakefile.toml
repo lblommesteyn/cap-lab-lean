@@ -1,0 +1,6 @@
+name = "caplab"
+version = "0.1.0"
+defaultTargets = ["CapLab"]
+
+[[lean_lib]]
+name = "CapLab"

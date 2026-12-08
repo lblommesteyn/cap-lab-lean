@@ -1,0 +1,3871 @@
+{
+ "season": "2026-27",
+ "asOf": "2026-12-08",
+ "season_lines": {
+  "cap": 164961000,
+  "tax": 200428000,
+  "apron1": 209015000,
+  "apron2": 221686000
+ },
+ "books": {
+  "ATL": {
+   "payroll": 196261991,
+   "hardCap": 209015000
+  },
+  "BOS": {
+   "payroll": 198722406,
+   "hardCap": 209015000
+  },
+  "BKN": {
+   "payroll": 160056358,
+   "hardCap": null
+  },
+  "CHA": {
+   "payroll": 171530614,
+   "hardCap": 209015000
+  },
+  "CHI": {
+   "payroll": 163000867,
+   "hardCap": 209015000
+  },
+  "CLE": {
+   "payroll": 207150518,
+   "hardCap": 221686000
+  },
+  "DAL": {
+   "payroll": 180405778,
+   "hardCap": 209015000
+  },
+  "DEN": {
+   "payroll": 221909933,
+   "hardCap": null
+  },
+  "DET": {
+   "payroll": 194498178,
+   "hardCap": 209015000
+  },
+  "GSW": {
+   "payroll": 220838432,
+   "hardCap": 221686000
+  },
+  "HOU": {
+   "payroll": 200413923,
+   "hardCap": 221686000
+  },
+  "IND": {
+   "payroll": 206299934,
+   "hardCap": 209015000
+  },
+  "LAC": {
+   "payroll": 188531313,
+   "hardCap": 209015000
+  },
+  "LAL": {
+   "payroll": 200897322,
+   "hardCap": 209015000
+  },
+  "MEM": {
+   "payroll": 161792655,
+   "hardCap": 209015000
+  },
+  "MIA": {
+   "payroll": 206622878,
+   "hardCap": 209015000
+  },
+  "MIL": {
+   "payroll": 192348473,
+   "hardCap": null
+  },
+  "MIN": {
+   "payroll": 213272416,
+   "hardCap": 221686000
+  },
+  "NOP": {
+   "payroll": 196525927,
+   "hardCap": null
+  },
+  "NYK": {
+   "payroll": 218412232,
+   "hardCap": null
+  },
+  "OKC": {
+   "payroll": 214279492,
+   "hardCap": null
+  },
+  "ORL": {
+   "payroll": 217865321,
+   "hardCap": null
+  },
+  "PHI": {
+   "payroll": 207186472,
+   "hardCap": 209015000
+  },
+  "PHX": {
+   "payroll": 216225506,
+   "hardCap": 221686000
+  },
+  "POR": {
+   "payroll": 192092673,
+   "hardCap": 209015000
+  },
+  "SAC": {
+   "payroll": 200483645,
+   "hardCap": 209015000
+  },
+  "SAS": {
+   "payroll": 198279967,
+   "hardCap": 209015000
+  },
+  "TOR": {
+   "payroll": 196662636,
+   "hardCap": 209015000
+  },
+  "UTA": {
+   "payroll": 180515680,
+   "hardCap": 209015000
+  },
+  "WAS": {
+   "payroll": 192013104,
+   "hardCap": 209015000
+  }
+ },
+ "players": [
+  {
+   "id": "jalenJohnson",
+   "name": "Jalen Johnson",
+   "team": "ATL",
+   "salary": 30000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "dysonDaniels",
+   "name": "Dyson Daniels",
+   "team": "ATL",
+   "salary": 25000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "cJMcCollum",
+   "name": "CJ McCollum",
+   "team": "ATL",
+   "salary": 21000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "luguentzDort",
+   "name": "Luguentz Dort",
+   "team": "ATL",
+   "salary": 18222222,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "onyekaOkongwu",
+   "name": "Onyeka Okongwu",
+   "team": "ATL",
+   "salary": 16120000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "nickeilAlexanderWalker",
+   "name": "Nickeil Alexander-Walker",
+   "team": "ATL",
+   "salary": 14403710,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jockLandale",
+   "name": "Jock Landale",
+   "team": "ATL",
+   "salary": 14100000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "coreyKispert",
+   "name": "Corey Kispert",
+   "team": "ATL",
+   "salary": 13975000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "dorianFinneySmith",
+   "name": "Dorian Finney-Smith",
+   "team": "ATL",
+   "salary": 13335000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "aaronWiggins",
+   "name": "Aaron Wiggins",
+   "team": "ATL",
+   "salary": 9224300,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "kingstonFlemings",
+   "name": "Kingston Flemings",
+   "team": "ATL",
+   "salary": 7348680,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "zubyEjiofor",
+   "name": "Zuby Ejiofor",
+   "team": "ATL",
+   "salary": 3453360,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "asaNewell",
+   "name": "Asa Newell",
+   "team": "ATL",
+   "salary": 3399480,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "mouhamedGueye",
+   "name": "Mouhamed Gueye",
+   "team": "ATL",
+   "salary": 2406205,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "henriVeesaar",
+   "name": "Henri Veesaar",
+   "team": "ATL",
+   "salary": 1357763,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "devinCarter",
+   "name": "Devin Carter",
+   "team": "ATL",
+   "salary": 5158080,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jaysonTatum",
+   "name": "Jayson Tatum",
+   "team": "BOS",
+   "salary": 58456566,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "paulGeorge",
+   "name": "Paul George",
+   "team": "BOS",
+   "salary": 54126380,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "derrickWhite",
+   "name": "Derrick White",
+   "team": "BOS",
+   "salary": 30348000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "mitchellRobinson",
+   "name": "Mitchell Robinson",
+   "team": "BOS",
+   "salary": 15044000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "samHauser",
+   "name": "Sam Hauser",
+   "team": "BOS",
+   "salary": 10848215,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "paytonPritchard",
+   "name": "Payton Pritchard",
+   "team": "BOS",
+   "salary": 7767857,
+   "tradableOn": 20270212,
+   "aloneUntil": 0
+  },
+  {
+   "id": "ronHarperJr",
+   "name": "Ron Harper Jr.",
+   "team": "BOS",
+   "salary": 3150752,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "chrisCenacJr",
+   "name": "Chris Cenac Jr.",
+   "team": "BOS",
+   "salary": 2988120,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "hugoGonzalez",
+   "name": "Hugo González",
+   "team": "BOS",
+   "salary": 2923560,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "lukaGarza",
+   "name": "Luka Garza",
+   "team": "BOS",
+   "salary": 2801346,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "baylorScheierman",
+   "name": "Baylor Scheierman",
+   "team": "BOS",
+   "salary": 2744040,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "neemiasQueta",
+   "name": "Neemias Queta",
+   "team": "BOS",
+   "salary": 2667944,
+   "tradableOn": 20270106,
+   "aloneUntil": 0
+  },
+  {
+   "id": "mikeConley",
+   "name": "Mike Conley",
+   "team": "BOS",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jordanWalsh",
+   "name": "Jordan Walsh",
+   "team": "BOS",
+   "salary": 2406205,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "michaelPorterJr",
+   "name": "Michael Porter Jr.",
+   "team": "BKN",
+   "salary": 40806150,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "juliusRandle",
+   "name": "Julius Randle",
+   "team": "BKN",
+   "salary": 33333334,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "teranceMann",
+   "name": "Terance Mann",
+   "team": "BKN",
+   "salary": 15500000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "dayRonSharpe",
+   "name": "Day'Ron Sharpe",
+   "team": "BKN",
+   "salary": 10000000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "moritzWagner",
+   "name": "Moritz Wagner",
+   "team": "BKN",
+   "salary": 9268293,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "mikelBrownJr",
+   "name": "Mikel Brown Jr.",
+   "team": "BKN",
+   "salary": 8787000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "keonEllis",
+   "name": "Keon Ellis",
+   "team": "BKN",
+   "salary": 8780488,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "egorDemin",
+   "name": "Egor Dëmin",
+   "team": "BKN",
+   "salary": 7233720,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "noahClowney",
+   "name": "Noah Clowney",
+   "team": "BKN",
+   "salary": 5414034,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "joshMinott",
+   "name": "Josh Minott",
+   "team": "BKN",
+   "salary": 4500000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "nolanTraore",
+   "name": "Nolan Traoré",
+   "team": "BKN",
+   "salary": 4002000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "drakePowell",
+   "name": "Drake Powell",
+   "team": "BKN",
+   "salary": 3540600,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "benSaraf",
+   "name": "Ben Saraf",
+   "team": "BKN",
+   "salary": 3028560,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "joshuaJefferson",
+   "name": "Joshua Jefferson",
+   "team": "BKN",
+   "salary": 2969520,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "dannyWolf",
+   "name": "Danny Wolf",
+   "team": "BKN",
+   "salary": 2941440,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "nazReid",
+   "name": "Naz Reid",
+   "team": "CHA",
+   "salary": 23275862,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "cobyWhite",
+   "name": "Coby White",
+   "team": "CHA",
+   "salary": 22839506,
+   "tradableOn": 20270115,
+   "aloneUntil": 0
+  },
+  {
+   "id": "graysonAllen",
+   "name": "Grayson Allen",
+   "team": "CHA",
+   "salary": 18125000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "brandonMiller",
+   "name": "Brandon Miller",
+   "team": "CHA",
+   "salary": 15104626,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "dennisSchroder",
+   "name": "Dennis Schröder",
+   "team": "CHA",
+   "salary": 14809200,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "grantWilliams",
+   "name": "Grant Williams",
+   "team": "CHA",
+   "salary": 14265750,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "royceONeale",
+   "name": "Royce O'Neale",
+   "team": "CHA",
+   "salary": 10875000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "konKnueppel",
+   "name": "Kon Knueppel",
+   "team": "CHA",
+   "salary": 10516560,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "tidjaneSalaun",
+   "name": "Tidjane Salaün",
+   "team": "CHA",
+   "salary": 8237880,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "hannesSteinbach",
+   "name": "Hannes Steinbach",
+   "team": "CHA",
+   "salary": 5227200,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "christianAndersonJr",
+   "name": "Christian Anderson Jr.",
+   "team": "CHA",
+   "salary": 4257480,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "liamMcNeeley",
+   "name": "Liam McNeeley",
+   "team": "CHA",
+   "salary": 2902080,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "moussaDiabate",
+   "name": "Moussa Diabaté",
+   "team": "CHA",
+   "salary": 2461462,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "sionJames",
+   "name": "Sion James",
+   "team": "CHA",
+   "salary": 2411090,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "ryanKalkbrenner",
+   "name": "Ryan Kalkbrenner",
+   "team": "CHA",
+   "salary": 2411090,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "robDillingham",
+   "name": "Rob Dillingham",
+   "team": "CHA",
+   "salary": 6889320,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "patConnaughton",
+   "name": "Pat Connaughton",
+   "team": "CHA",
+   "salary": 3815861,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "ryanNembhard",
+   "name": "Ryan Nembhard",
+   "team": "CHA",
+   "salary": 2150917,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "joshGiddey",
+   "name": "Josh Giddey",
+   "team": "CHI",
+   "salary": 25000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "nicClaxton",
+   "name": "Nic Claxton",
+   "team": "CHI",
+   "salary": 23147727,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "normanPowell",
+   "name": "Norman Powell",
+   "team": "CHI",
+   "salary": 21500000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "patrickWilliams",
+   "name": "Patrick Williams",
+   "team": "CHI",
+   "salary": 18000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "isaacOkoro",
+   "name": "Isaac Okoro",
+   "team": "CHI",
+   "salary": 11814814,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "calebWilson",
+   "name": "Caleb Wilson",
+   "team": "CHI",
+   "salary": 10683720,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "buddyHield",
+   "name": "Buddy Hield",
+   "team": "CHI",
+   "salary": 9658536,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jalenSmith",
+   "name": "Jalen Smith",
+   "team": "CHI",
+   "salary": 9428571,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "zachCollins",
+   "name": "Zach Collins",
+   "team": "CHI",
+   "salary": 8292683,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "treJones",
+   "name": "Tre Jones",
+   "team": "CHI",
+   "salary": 8000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "matasBuzelis",
+   "name": "Matas Buzelis",
+   "team": "CHI",
+   "salary": 5715360,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "noaEssengue",
+   "name": "Noa Essengue",
+   "team": "CHI",
+   "salary": 5701200,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "dailynSwain",
+   "name": "Dailyn Swain",
+   "team": "CHI",
+   "salary": 4965480,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "leonardMiller",
+   "name": "Leonard Miller",
+   "team": "CHI",
+   "salary": 2406205,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "donovanMitchell",
+   "name": "Donovan Mitchell",
+   "team": "CLE",
+   "salary": 50105628,
+   "tradableOn": 20270108,
+   "aloneUntil": 0
+  },
+  {
+   "id": "evanMobley",
+   "name": "Evan Mobley",
+   "team": "CLE",
+   "salary": 50105628,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jamesHarden",
+   "name": "James Harden",
+   "team": "CLE",
+   "salary": 30647619,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jarrettAllen",
+   "name": "Jarrett Allen",
+   "team": "CLE",
+   "salary": 28000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "peytonWatson",
+   "name": "Peyton Watson",
+   "team": "CLE",
+   "salary": 20465116,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "samMerrill",
+   "name": "Sam Merrill",
+   "team": "CLE",
+   "salary": 9160715,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jaylonTyson",
+   "name": "Jaylon Tyson",
+   "team": "CLE",
+   "salary": 3658560,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "thomasBryant",
+   "name": "Thomas Bryant",
+   "team": "CLE",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "marioHezonja",
+   "name": "Mario Hezonja",
+   "team": "CLE",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "naeQwanTomlin",
+   "name": "Nae'Qwan Tomlin",
+   "team": "CLE",
+   "salary": 2411090,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "craigPorterJr",
+   "name": "Craig Porter Jr.",
+   "team": "CLE",
+   "salary": 2406205,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "tyreseProctor",
+   "name": "Tyrese Proctor",
+   "team": "CLE",
+   "salary": 2150917,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "khalifaDiop",
+   "name": "Khalifa Diop",
+   "team": "CLE",
+   "salary": 1357763,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "meleekThomas",
+   "name": "Meleek Thomas",
+   "team": "CLE",
+   "salary": 1357763,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "camWhitmore",
+   "name": "Cam Whitmore",
+   "team": "CLE",
+   "salary": 1819437,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "rickyRubio",
+   "name": "Ricky Rubio",
+   "team": "CLE",
+   "salary": 424672,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "kyrieIrving",
+   "name": "Kyrie Irving",
+   "team": "DAL",
+   "salary": 39491282,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "pJWashington",
+   "name": "P.J. Washington",
+   "team": "DAL",
+   "salary": 19813044,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "danielGafford",
+   "name": "Daniel Gafford",
+   "team": "DAL",
+   "salary": 17263584,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "santiAldama",
+   "name": "Santi Aldama",
+   "team": "DAL",
+   "salary": 17007043,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "cooperFlagg",
+   "name": "Cooper Flagg",
+   "team": "DAL",
+   "salary": 14517480,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "zaccharieRisacher",
+   "name": "Zaccharie Risacher",
+   "team": "DAL",
+   "salary": 13826040,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "calebMartin",
+   "name": "Caleb Martin",
+   "team": "DAL",
+   "salary": 10001493,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "najiMarshall",
+   "name": "Naji Marshall",
+   "team": "DAL",
+   "salary": 9428571,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "maxChristie",
+   "name": "Max Christie",
+   "team": "DAL",
+   "salary": 8285714,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "dereckLivelyII",
+   "name": "Dereck Lively II",
+   "team": "DAL",
+   "salary": 7239131,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "morezJohnsonJr",
+   "name": "Morez Johnson Jr.",
+   "team": "DAL",
+   "salary": 6754800,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "marcusSasser",
+   "name": "Marcus Sasser",
+   "team": "DAL",
+   "salary": 5198983,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "sergioDeLarrea",
+   "name": "Sergio de Larrea",
+   "team": "DAL",
+   "salary": 3182280,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "tarikBiberovic",
+   "name": "Tarik Biberovic",
+   "team": "DAL",
+   "salary": 3000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "moussaCisse",
+   "name": "Moussa Cissé",
+   "team": "DAL",
+   "salary": 2185116,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "klayThompson",
+   "name": "Klay Thompson",
+   "team": "DAL",
+   "salary": 7660317,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jaValeMcGee",
+   "name": "JaVale McGee",
+   "team": "DAL",
+   "salary": 2208856,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "olivierMaxenceProsper",
+   "name": "Olivier-Maxence Prosper",
+   "team": "DAL",
+   "salary": 1002360,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "nikolaJokic",
+   "name": "Nikola Jokić",
+   "team": "DEN",
+   "salary": 59033114,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jamalMurray",
+   "name": "Jamal Murray",
+   "team": "DEN",
+   "salary": 50105628,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "aaronGordon",
+   "name": "Aaron Gordon",
+   "team": "DEN",
+   "salary": 33658037,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "cameronJohnson",
+   "name": "Cameron Johnson",
+   "team": "DEN",
+   "salary": 23062500,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "christianBraun",
+   "name": "Christian Braun",
+   "team": "DEN",
+   "salary": 21551726,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "zekeNnaji",
+   "name": "Zeke Nnaji",
+   "team": "DEN",
+   "salary": 7466667,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "spencerJones",
+   "name": "Spencer Jones",
+   "team": "DEN",
+   "salary": 6000000,
+   "tradableOn": 20270115,
+   "aloneUntil": 0
+  },
+  {
+   "id": "julianStrawther",
+   "name": "Julian Strawther",
+   "team": "DEN",
+   "salary": 4826931,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "daRonHolmes",
+   "name": "DaRon Holmes",
+   "team": "DEN",
+   "salary": 3372120,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "deMarDeRozan",
+   "name": "DeMar DeRozan",
+   "team": "DEN",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "tyusJones",
+   "name": "Tyus Jones",
+   "team": "DEN",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "marvinBagleyIII",
+   "name": "Marvin Bagley III",
+   "team": "DEN",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "alphaDiallo",
+   "name": "Alpha Diallo",
+   "team": "DEN",
+   "salary": 1357763,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "trevonBrazile",
+   "name": "Trevon Brazile",
+   "team": "DEN",
+   "salary": 1357763,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "cadeCunningham",
+   "name": "Cade Cunningham",
+   "team": "DET",
+   "salary": 50105628,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jalenDuren",
+   "name": "Jalen Duren",
+   "team": "DET",
+   "salary": 40160643,
+   "tradableOn": 20270115,
+   "aloneUntil": 0
+  },
+  {
+   "id": "johnCollins",
+   "name": "John Collins",
+   "team": "DET",
+   "salary": 17000000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "duncanRobinson",
+   "name": "Duncan Robinson",
+   "team": "DET",
+   "salary": 15992957,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "isaiahJoe",
+   "name": "Isaiah Joe",
+   "team": "DET",
+   "salary": 11323006,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "ausarThompson",
+   "name": "Ausar Thompson",
+   "team": "DET",
+   "salary": 11117925,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "ronHolland",
+   "name": "Ron Holland",
+   "team": "DET",
+   "salary": 9069600,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "kevinHuerter",
+   "name": "Kevin Huerter",
+   "team": "DET",
+   "salary": 8333333,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "paulReed",
+   "name": "Paul Reed",
+   "team": "DET",
+   "salary": 5602689,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "ebukaOkorie",
+   "name": "Ebuka Okorie",
+   "team": "DET",
+   "salary": 4481280,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "danissJenkins",
+   "name": "Daniss Jenkins",
+   "team": "DET",
+   "salary": 4000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "javonteGreen",
+   "name": "Javonte Green",
+   "team": "DET",
+   "salary": 3943679,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "taureanPrince",
+   "name": "Taurean Prince",
+   "team": "DET",
+   "salary": 3815861,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "toluSmith",
+   "name": "Tolu Smith",
+   "team": "DET",
+   "salary": 2411090,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "chazLanier",
+   "name": "Chaz Lanier",
+   "team": "DET",
+   "salary": 2150917,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "garyHarris",
+   "name": "Gary Harris",
+   "team": "DET",
+   "salary": 3815861,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "stephenCurry",
+   "name": "Stephen Curry",
+   "team": "GSW",
+   "salary": 62587158,
+   "tradableOn": 20270212,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jimmyButler",
+   "name": "Jimmy Butler",
+   "team": "GSW",
+   "salary": 56832773,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "draymondGreen",
+   "name": "Draymond Green",
+   "team": "GSW",
+   "salary": 27678571,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "kristapsPorzingis",
+   "name": "Kristaps Porziņģis",
+   "team": "GSW",
+   "salary": 19512195,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "mosesMoody",
+   "name": "Moses Moody",
+   "team": "GSW",
+   "salary": 12500000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "alHorford",
+   "name": "Al Horford",
+   "team": "GSW",
+   "salary": 6822000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "yaxelLendeborg",
+   "name": "Yaxel Lendeborg",
+   "team": "GSW",
+   "salary": 6096240,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "brandinPodziemski",
+   "name": "Brandin Podziemski",
+   "team": "GSW",
+   "salary": 5679459,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "deAnthonyMelton",
+   "name": "De'Anthony Melton",
+   "team": "GSW",
+   "salary": 5477000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "guiSantos",
+   "name": "Gui Santos",
+   "team": "GSW",
+   "salary": 4629630,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "charlesBassey",
+   "name": "Charles Bassey",
+   "team": "GSW",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "georgesNiang",
+   "name": "Georges Niang",
+   "team": "GSW",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "garyPaytonII",
+   "name": "Gary Payton II",
+   "team": "GSW",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "brandonWilliams",
+   "name": "Brandon Williams",
+   "team": "GSW",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "willRichard",
+   "name": "Will Richard",
+   "team": "GSW",
+   "salary": 2150917,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "kevinDurant",
+   "name": "Kevin Durant",
+   "team": "HOU",
+   "salary": 43902439,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "alperenSengun",
+   "name": "Alperen Şengün",
+   "team": "HOU",
+   "salary": 35642202,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "fredVanVleet",
+   "name": "Fred VanVleet",
+   "team": "HOU",
+   "salary": 25000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jabariSmithJr",
+   "name": "Jabari Smith Jr.",
+   "team": "HOU",
+   "salary": 23643411,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "tariEason",
+   "name": "Tari Eason",
+   "team": "HOU",
+   "salary": 14051724,
+   "tradableOn": 20270115,
+   "aloneUntil": 0
+  },
+  {
+   "id": "stevenAdams",
+   "name": "Steven Adams",
+   "team": "HOU",
+   "salary": 13000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "amenThompson",
+   "name": "Amen Thompson",
+   "team": "HOU",
+   "salary": 12258609,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "reedSheppard",
+   "name": "Reed Sheppard",
+   "team": "HOU",
+   "salary": 11108880,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "clintCapela",
+   "name": "Clint Capela",
+   "team": "HOU",
+   "salary": 7035000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "marcusSmart",
+   "name": "Marcus Smart",
+   "team": "HOU",
+   "salary": 6064000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "isaiahCrawford",
+   "name": "Isaiah Crawford",
+   "team": "HOU",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "bogdanBogdanovic",
+   "name": "Bogdan Bogdanović",
+   "team": "HOU",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jaeSeanTate",
+   "name": "Jae'Sean Tate",
+   "team": "HOU",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "bruceThornton",
+   "name": "Bruce Thornton",
+   "team": "HOU",
+   "salary": 1357763,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "tyreseHaliburton",
+   "name": "Tyrese Haliburton",
+   "team": "IND",
+   "salary": 48924624,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "pascalSiakam",
+   "name": "Pascal Siakam",
+   "team": "IND",
+   "salary": 48924624,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "ivicaZubac",
+   "name": "Ivica Zubac",
+   "team": "IND",
+   "salary": 20342140,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "andrewNembhard",
+   "name": "Andrew Nembhard",
+   "team": "IND",
+   "salary": 19550160,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "obiToppin",
+   "name": "Obi Toppin",
+   "team": "IND",
+   "salary": 15000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "aaronNesmith",
+   "name": "Aaron Nesmith",
+   "team": "IND",
+   "salary": 11000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "tJMcConnell",
+   "name": "T.J. McConnell",
+   "team": "IND",
+   "salary": 11000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jaraceWalker",
+   "name": "Jarace Walker",
+   "team": "IND",
+   "salary": 8478542,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "kellyOubreJr",
+   "name": "Kelly Oubre Jr.",
+   "team": "IND",
+   "salary": 8050000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "benSheppard",
+   "name": "Ben Sheppard",
+   "team": "IND",
+   "salary": 5031669,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jayHuff",
+   "name": "Jay Huff",
+   "team": "IND",
+   "salary": 2667944,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "larryNanceJr",
+   "name": "Larry Nance Jr.",
+   "team": "IND",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "johnnyFurphy",
+   "name": "Johnny Furphy",
+   "team": "IND",
+   "salary": 2296271,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "dariusGarland",
+   "name": "Darius Garland",
+   "team": "LAC",
+   "salary": 42166510,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "brandonIngram",
+   "name": "Brandon Ingram",
+   "team": "LAC",
+   "salary": 40000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "maxStrus",
+   "name": "Max Strus",
+   "team": "LAC",
+   "salary": 16660836,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "ruiHachimura",
+   "name": "Rui Hachimura",
+   "team": "LAC",
+   "salary": 14000000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "derrickJonesJr",
+   "name": "Derrick Jones Jr.",
+   "team": "LAC",
+   "salary": 10476190,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "keatonWagler",
+   "name": "Keaton Wagler",
+   "team": "LAC",
+   "salary": 9674760,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "brookLopez",
+   "name": "Brook Lopez",
+   "team": "LAC",
+   "salary": 9187500,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "gradeyDick",
+   "name": "Gradey Dick",
+   "team": "LAC",
+   "salary": 7131511,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "isaiahJackson",
+   "name": "Isaiah Jackson",
+   "team": "LAC",
+   "salary": 7000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "bradleyBeal",
+   "name": "Bradley Beal",
+   "team": "LAC",
+   "salary": 6424800,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "nicolasBatum",
+   "name": "Nicolas Batum",
+   "team": "LAC",
+   "salary": 5881680,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "krisDunn",
+   "name": "Kris Dunn",
+   "team": "LAC",
+   "salary": 5684800,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jordanMiller",
+   "name": "Jordan Miller",
+   "team": "LAC",
+   "salary": 5300000,
+   "tradableOn": 20270115,
+   "aloneUntil": 0
+  },
+  {
+   "id": "yanicKonanNiederhauser",
+   "name": "Yanic Konan Niederhäuser",
+   "team": "LAC",
+   "salary": 2880960,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "kobeSanders",
+   "name": "Kobe Sanders",
+   "team": "LAC",
+   "salary": 2622139,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "babaMiller",
+   "name": "Baba Miller",
+   "team": "LAC",
+   "salary": 1705630,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "johniBroome",
+   "name": "Johni Broome",
+   "team": "LAC",
+   "salary": 2150917,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "lukaDoncic",
+   "name": "Luka Dončić",
+   "team": "LAL",
+   "salary": 49800000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "austinReaves",
+   "name": "Austin Reaves",
+   "team": "LAL",
+   "salary": 41240250,
+   "tradableOn": 20270115,
+   "aloneUntil": 0
+  },
+  {
+   "id": "walkerKessler",
+   "name": "Walker Kessler",
+   "team": "LAL",
+   "salary": 30232558,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "quentinGrimes",
+   "name": "Quentin Grimes",
+   "team": "LAL",
+   "salary": 13953489,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "sandroMamukelashvili",
+   "name": "Sandro Mamukelashvili",
+   "team": "LAL",
+   "salary": 13000000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jarredVanderbilt",
+   "name": "Jarred Vanderbilt",
+   "team": "LAL",
+   "salary": 12428571,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "collinSexton",
+   "name": "Collin Sexton",
+   "team": "LAL",
+   "salary": 9366000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jadenHardy",
+   "name": "Jaden Hardy",
+   "team": "LAL",
+   "salary": 6000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jakeLaRavia",
+   "name": "Jake LaRavia",
+   "team": "LAL",
+   "salary": 6000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "cameronCarr",
+   "name": "Cameron Carr",
+   "team": "LAL",
+   "salary": 3315360,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "kevonLooney",
+   "name": "Kevon Looney",
+   "team": "LAL",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "ziaireWilliams",
+   "name": "Ziaire Williams",
+   "team": "LAL",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "matisseThybulle",
+   "name": "Matisse Thybulle",
+   "team": "LAL",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "bronnyJames",
+   "name": "Bronny James",
+   "team": "LAL",
+   "salary": 2296271,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "adouThiero",
+   "name": "Adou Thiero",
+   "team": "LAL",
+   "salary": 2150917,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "daltonKnecht",
+   "name": "Dalton Knecht",
+   "team": "LAL",
+   "salary": 4201080,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jeramiGrant",
+   "name": "Jerami Grant",
+   "team": "MEM",
+   "salary": 34206898,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "isaiahStewart",
+   "name": "Isaiah Stewart",
+   "team": "MEM",
+   "salary": 15000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "cameronBoozer",
+   "name": "Cameron Boozer",
+   "team": "MEM",
+   "salary": 11849760,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "tyJerome",
+   "name": "Ty Jerome",
+   "team": "MEM",
+   "salary": 9220050,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "quintenPost",
+   "name": "Quinten Post",
+   "team": "MEM",
+   "salary": 8285714,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "taylorHendricks",
+   "name": "Taylor Hendricks",
+   "team": "MEM",
+   "salary": 7805900,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "zachEdey",
+   "name": "Zach Edey",
+   "team": "MEM",
+   "salary": 6332760,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "cedricCoward",
+   "name": "Cedric Coward",
+   "team": "MEM",
+   "salary": 6001080,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "krisMurray",
+   "name": "Kris Murray",
+   "team": "MEM",
+   "salary": 5315004,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "karimLopez",
+   "name": "Karim López",
+   "team": "MEM",
+   "salary": 3746760,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "olivierMaxenceProsperMEM",
+   "name": "Olivier-Maxence Prosper",
+   "team": "MEM",
+   "salary": 2497812,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "scottyPippenJr",
+   "name": "Scotty Pippen Jr.",
+   "team": "MEM",
+   "salary": 2461462,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "camSpencer",
+   "name": "Cam Spencer",
+   "team": "MEM",
+   "salary": 2411090,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "gGJacksonII",
+   "name": "GG Jackson II",
+   "team": "MEM",
+   "salary": 2406205,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jaylenWells",
+   "name": "Jaylen Wells",
+   "team": "MEM",
+   "salary": 2296271,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "lawsonLovering",
+   "name": "Lawson Lovering",
+   "team": "MEM",
+   "salary": 125581,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "kentaviousCaldwellPope",
+   "name": "Kentavious Caldwell-Pope",
+   "team": "MEM",
+   "salary": 17744971,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jordanHawkins",
+   "name": "Jordan Hawkins",
+   "team": "MEM",
+   "salary": 7021895,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "dAngeloRussell",
+   "name": "D'Angelo Russell",
+   "team": "MEM",
+   "salary": 5969250,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "walterClayton",
+   "name": "Walter Clayton",
+   "team": "MEM",
+   "salary": 4190520,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "coleAnthony",
+   "name": "Cole Anthony",
+   "team": "MEM",
+   "salary": 3700000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "micahPeavy",
+   "name": "Micah Peavy",
+   "team": "MEM",
+   "salary": 2150917,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "mamadiDiakite",
+   "name": "Mamadi Diakite",
+   "team": "MEM",
+   "salary": 464050,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "giannisAntetokounmpo",
+   "name": "Giannis Antetokounmpo",
+   "team": "MIA",
+   "salary": 58456566,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "bamAdebayo",
+   "name": "Bam Adebayo",
+   "team": "MIA",
+   "salary": 49800000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "andrewWiggins",
+   "name": "Andrew Wiggins",
+   "team": "MIA",
+   "salary": 30169644,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "nikolaJovic",
+   "name": "Nikola Jović",
+   "team": "MIA",
+   "salary": 16200000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "bobbyPortis",
+   "name": "Bobby Portis",
+   "team": "MIA",
+   "salary": 14521414,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "davionMitchell",
+   "name": "Davion Mitchell",
+   "team": "MIA",
+   "salary": 12400000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "timHardawayJr",
+   "name": "Tim Hardaway Jr.",
+   "team": "MIA",
+   "salary": 6500000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "klayThompsonMIA",
+   "name": "Klay Thompson",
+   "team": "MIA",
+   "salary": 5600000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "druSmith",
+   "name": "Dru Smith",
+   "team": "MIA",
+   "salary": 2584539,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "simoneFontecchio",
+   "name": "Simone Fontecchio",
+   "team": "MIA",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "nickRichards",
+   "name": "Nick Richards",
+   "team": "MIA",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "pelleLarsson",
+   "name": "Pelle Larsson",
+   "team": "MIA",
+   "salary": 2296271,
+   "tradableOn": 20270212,
+   "aloneUntil": 0
+  },
+  {
+   "id": "myronGardner",
+   "name": "Myron Gardner",
+   "team": "MIA",
+   "salary": 2150917,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "ryanConwell",
+   "name": "Ryan Conwell",
+   "team": "MIA",
+   "salary": 1357763,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "tylerHerro",
+   "name": "Tyler Herro",
+   "team": "MIL",
+   "salary": 33000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "mylesTurner",
+   "name": "Myles Turner",
+   "team": "MIL",
+   "salary": 26584164,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "kyleKuzma",
+   "name": "Kyle Kuzma",
+   "team": "MIL",
+   "salary": 20345152,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "garyTrentJr",
+   "name": "Gary Trent Jr.",
+   "team": "MIL",
+   "salary": 15200000,
+   "tradableOn": 20270115,
+   "aloneUntil": 0
+  },
+  {
+   "id": "carisLeVert",
+   "name": "Caris LeVert",
+   "team": "MIL",
+   "salary": 14809200,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "aJGreen",
+   "name": "A.J. Green",
+   "team": "MIL",
+   "salary": 10044644,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "braydenBurries",
+   "name": "Brayden Burries",
+   "team": "MIL",
+   "salary": 6417360,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jaimeJaquezJr",
+   "name": "Jaime Jaquez Jr.",
+   "team": "MIL",
+   "salary": 5939141,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "ousmaneDieng",
+   "name": "Ousmane Dieng",
+   "team": "MIL",
+   "salary": 5750000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "nateAment",
+   "name": "Nate Ament",
+   "team": "MIL",
+   "salary": 5502000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "kelElWare",
+   "name": "Kel'el Ware",
+   "team": "MIL",
+   "salary": 4654920,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "ryanRollins",
+   "name": "Ryan Rollins",
+   "team": "MIL",
+   "salary": 4000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "kasparasJakucionis",
+   "name": "Kasparas Jakučionis",
+   "team": "MIL",
+   "salary": 3841680,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jerichoSims",
+   "name": "Jericho Sims",
+   "team": "MIL",
+   "salary": 2801346,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "peteNance",
+   "name": "Pete Nance",
+   "team": "MIL",
+   "salary": 2537526,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "bogoljubMarkovic",
+   "name": "Bogoljub Markovic",
+   "team": "MIL",
+   "salary": 1357763,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "damianLillard",
+   "name": "Damian Lillard",
+   "team": "MIL",
+   "salary": 22516603,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "kevinPorterJr",
+   "name": "Kevin Porter Jr.",
+   "team": "MIL",
+   "salary": 5390700,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "vasilijeMicic",
+   "name": "Vasilije Micić",
+   "team": "MIL",
+   "salary": 666667,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "anthonyEdwards",
+   "name": "Anthony Edwards",
+   "team": "MIN",
+   "salary": 48924624,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "laMeloBall",
+   "name": "LaMelo Ball",
+   "team": "MIN",
+   "salary": 40770520,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "rudyGobert",
+   "name": "Rudy Gobert",
+   "team": "MIN",
+   "salary": 36500000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jadenMcDaniels",
+   "name": "Jaden McDaniels",
+   "team": "MIN",
+   "salary": 26200001,
+   "tradableOn": 20270212,
+   "aloneUntil": 0
+  },
+  {
+   "id": "ayoDosunmu",
+   "name": "Ayo Dosunmu",
+   "team": "MIN",
+   "salary": 19310345,
+   "tradableOn": 20270115,
+   "aloneUntil": 0
+  },
+  {
+   "id": "donteDiVincenzo",
+   "name": "Donte DiVincenzo",
+   "team": "MIN",
+   "salary": 12535000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jonathanKuminga",
+   "name": "Jonathan Kuminga",
+   "team": "MIN",
+   "salary": 6064000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "codyWilliams",
+   "name": "Cody Williams",
+   "team": "MIN",
+   "salary": 6015600,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "joanBeringer",
+   "name": "Joan Beringer",
+   "team": "MIN",
+   "salary": 4411200,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jaylenClark",
+   "name": "Jaylen Clark",
+   "team": "MIN",
+   "salary": 3086420,
+   "tradableOn": 20270115,
+   "aloneUntil": 0
+  },
+  {
+   "id": "bonesHyland",
+   "name": "Bones Hyland",
+   "team": "MIN",
+   "salary": 2845883,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "terrenceShannonJr",
+   "name": "Terrence Shannon Jr.",
+   "team": "MIN",
+   "salary": 2801640,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "treyLyles",
+   "name": "Trey Lyles",
+   "team": "MIN",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "isaiahEvans",
+   "name": "Isaiah Evans",
+   "team": "MIN",
+   "salary": 1357763,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "johnKonchar",
+   "name": "John Konchar",
+   "team": "MIN",
+   "salary": 2055000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "zionWilliamson",
+   "name": "Zion Williamson",
+   "team": "NOP",
+   "salary": 42166510,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jalenGreen",
+   "name": "Jalen Green",
+   "team": "NOP",
+   "salary": 36251166,
+   "tradableOn": 0,
+   "aloneUntil": 20270203
+  },
+  {
+   "id": "jordanPoole",
+   "name": "Jordan Poole",
+   "team": "NOP",
+   "salary": 34044642,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "treyMurphyIII",
+   "name": "Trey Murphy III",
+   "team": "NOP",
+   "salary": 27000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "herbertJones",
+   "name": "Herbert Jones",
+   "team": "NOP",
+   "salary": 14898786,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jeremiahFears",
+   "name": "Jeremiah Fears",
+   "team": "NOP",
+   "salary": 7896240,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "bennedictMathurin",
+   "name": "Bennedict Mathurin",
+   "team": "NOP",
+   "salary": 7804878,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "saddiqBey",
+   "name": "Saddiq Bey",
+   "team": "NOP",
+   "salary": 6440678,
+   "tradableOn": 20270212,
+   "aloneUntil": 0
+  },
+  {
+   "id": "derikQueen",
+   "name": "Derik Queen",
+   "team": "NOP",
+   "salary": 5416080,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "deAndreJordan",
+   "name": "DeAndre Jordan",
+   "team": "NOP",
+   "salary": 3876529,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "yvesMissi",
+   "name": "Yves Missi",
+   "team": "NOP",
+   "salary": 3512760,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "aJJohnson",
+   "name": "AJ Johnson",
+   "team": "NOP",
+   "salary": 3237120,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "bryceMcGowens",
+   "name": "Bryce McGowens",
+   "team": "NOP",
+   "salary": 2584539,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "trendonWatford",
+   "name": "Trendon Watford",
+   "team": "NOP",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "karloMatkovic",
+   "name": "Karlo Matković",
+   "team": "NOP",
+   "salary": 2296271,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "tajGibson",
+   "name": "Taj Gibson",
+   "team": "NOP",
+   "salary": 148828,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "karlAnthonyTowns",
+   "name": "Karl-Anthony Towns",
+   "team": "NYK",
+   "salary": 57078728,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "oGAnunoby",
+   "name": "OG Anunoby",
+   "team": "NYK",
+   "salary": 42500000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jalenBrunson",
+   "name": "Jalen Brunson",
+   "team": "NYK",
+   "salary": 37739521,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "mikalBridges",
+   "name": "Mikal Bridges",
+   "team": "NYK",
+   "salary": 33482145,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "joshHart",
+   "name": "Josh Hart",
+   "team": "NYK",
+   "salary": 20923760,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "landryShamet",
+   "name": "Landry Shamet",
+   "team": "NYK",
+   "salary": 5357143,
+   "tradableOn": 20270115,
+   "aloneUntil": 0
+  },
+  {
+   "id": "joseAlvarado",
+   "name": "Jose Alvarado",
+   "team": "NYK",
+   "salary": 4500000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "milesMcBride",
+   "name": "Miles McBride",
+   "team": "NYK",
+   "salary": 3956523,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "pacomeDadiet",
+   "name": "Pacôme Dadiet",
+   "team": "NYK",
+   "salary": 2983680,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jamesWiseman",
+   "name": "James Wiseman",
+   "team": "NYK",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "andreDrummond",
+   "name": "Andre Drummond",
+   "team": "NYK",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jordanClarkson",
+   "name": "Jordan Clarkson",
+   "team": "NYK",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "tylerKolek",
+   "name": "Tyler Kolek",
+   "team": "NYK",
+   "salary": 2296271,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "mohamedDiawara",
+   "name": "Mohamed Diawara",
+   "team": "NYK",
+   "salary": 2232143,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jalenWilliams",
+   "name": "Jalen Williams",
+   "team": "OKC",
+   "salary": 41500000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "chetHolmgren",
+   "name": "Chet Holmgren",
+   "team": "OKC",
+   "salary": 41500000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "shaiGilgeousAlexander",
+   "name": "Shai Gilgeous-Alexander",
+   "team": "OKC",
+   "salary": 40806150,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "isaiahHartenstein",
+   "name": "Isaiah Hartenstein",
+   "team": "OKC",
+   "salary": 23148148,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "alexCaruso",
+   "name": "Alex Caruso",
+   "team": "OKC",
+   "salary": 19550160,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jaylinWilliams",
+   "name": "Jaylin Williams",
+   "team": "OKC",
+   "salary": 7774648,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "casonWallace",
+   "name": "Cason Wallace",
+   "team": "OKC",
+   "salary": 7420806,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "adayMara",
+   "name": "Aday Mara",
+   "team": "OKC",
+   "salary": 5791680,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "nikolaTopic",
+   "name": "Nikola Topić",
+   "team": "OKC",
+   "salary": 5429760,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "kenrichWilliams",
+   "name": "Kenrich Williams",
+   "team": "OKC",
+   "salary": 5000000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "thomasSorber",
+   "name": "Thomas Sorber",
+   "team": "OKC",
+   "salary": 4887720,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "bennettStirtz",
+   "name": "Bennett Stirtz",
+   "team": "OKC",
+   "salary": 4717320,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jaredMcCain",
+   "name": "Jared McCain",
+   "team": "OKC",
+   "salary": 4422600,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "niqueClifford",
+   "name": "Nique Clifford",
+   "team": "OKC",
+   "salary": 3263400,
+   "tradableOn": 0,
+   "aloneUntil": 20270108
+  },
+  {
+   "id": "ajayMitchell",
+   "name": "Ajay Mitchell",
+   "team": "OKC",
+   "salary": 2850000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "franzWagner",
+   "name": "Franz Wagner",
+   "team": "ORL",
+   "salary": 41754690,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "paoloBanchero",
+   "name": "Paolo Banchero",
+   "team": "ORL",
+   "salary": 41500000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "desmondBane",
+   "name": "Desmond Bane",
+   "team": "ORL",
+   "salary": 39446090,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jalenSuggs",
+   "name": "Jalen Suggs",
+   "team": "ORL",
+   "salary": 32400000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "wendellCarterJr",
+   "name": "Wendell Carter Jr.",
+   "team": "ORL",
+   "salary": 18102000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jonathanIsaac",
+   "name": "Jonathan Isaac",
+   "team": "ORL",
+   "salary": 10449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "anthonyBlack",
+   "name": "Anthony Black",
+   "team": "ORL",
+   "salary": 10106316,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "gogaBitadze",
+   "name": "Goga Bitadze",
+   "team": "ORL",
+   "salary": 7608696,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "tristanDaSilva",
+   "name": "Tristan Da Silva",
+   "team": "ORL",
+   "salary": 3991200,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jaseRichardson",
+   "name": "Jase Richardson",
+   "team": "ORL",
+   "salary": 3132360,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jamalCain",
+   "name": "Jamal Cain",
+   "team": "ORL",
+   "salary": 2584539,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jevonCarter",
+   "name": "Jevon Carter",
+   "team": "ORL",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "nikolaVucevic",
+   "name": "Nikola Vučević",
+   "team": "ORL",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "kevinPorterJrORL",
+   "name": "Kevin Porter Jr.",
+   "team": "ORL",
+   "salary": 2431769,
+   "tradableOn": 20270212,
+   "aloneUntil": 0
+  },
+  {
+   "id": "noahPenda",
+   "name": "Noah Penda",
+   "team": "ORL",
+   "salary": 2150917,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "joelEmbiid",
+   "name": "Joel Embiid",
+   "team": "PHI",
+   "salary": 58100000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jaylenBrown",
+   "name": "Jaylen Brown",
+   "team": "PHI",
+   "salary": 57078728,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "tyreseMaxey",
+   "name": "Tyrese Maxey",
+   "team": "PHI",
+   "salary": 40770520,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "vJEdgecombe",
+   "name": "VJ Edgecombe",
+   "team": "PHI",
+   "salary": 11663880,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "deanWade",
+   "name": "Dean Wade",
+   "team": "PHI",
+   "salary": 9000000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "anferneeSimons",
+   "name": "Anfernee Simons",
+   "team": "PHI",
+   "salary": 6000000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "leBronJames",
+   "name": "LeBron James",
+   "team": "PHI",
+   "salary": 3876529,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "labaronPhilonJr",
+   "name": "Labaron Philon Jr.",
+   "team": "PHI",
+   "salary": 3597120,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "dominickBarlow",
+   "name": "Dominick Barlow",
+   "team": "PHI",
+   "salary": 3415000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "arielHukporti",
+   "name": "Ariel Hukporti",
+   "team": "PHI",
+   "salary": 3400000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jabariWalker",
+   "name": "Jabari Walker",
+   "team": "PHI",
+   "salary": 2584539,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "kentaviousCaldwellPopePHI",
+   "name": "Kentavious Caldwell-Pope",
+   "team": "PHI",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "justinEdwards",
+   "name": "Justin Edwards",
+   "team": "PHI",
+   "salary": 2411090,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "ademBona",
+   "name": "Adem Bona",
+   "team": "PHI",
+   "salary": 2296271,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "devinBooker",
+   "name": "Devin Booker",
+   "team": "PHX",
+   "salary": 57078728,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "dejounteMurray",
+   "name": "Dejounte Murray",
+   "team": "PHX",
+   "salary": 32785071,
+   "tradableOn": 0,
+   "aloneUntil": 20270203
+  },
+  {
+   "id": "milesBridges",
+   "name": "Miles Bridges",
+   "team": "PHX",
+   "salary": 22826087,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "dillonBrooks",
+   "name": "Dillon Brooks",
+   "team": "PHX",
+   "salary": 19992727,
+   "tradableOn": 20270208,
+   "aloneUntil": 0
+  },
+  {
+   "id": "markWilliams",
+   "name": "Mark Williams",
+   "team": "PHX",
+   "salary": 11728395,
+   "tradableOn": 20270115,
+   "aloneUntil": 0
+  },
+  {
+   "id": "collinGillespie",
+   "name": "Collin Gillespie",
+   "team": "PHX",
+   "salary": 10714286,
+   "tradableOn": 20270115,
+   "aloneUntil": 0
+  },
+  {
+   "id": "khamanMaluach",
+   "name": "Khaman Maluach",
+   "team": "PHX",
+   "salary": 6316680,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "lukeKennard",
+   "name": "Luke Kennard",
+   "team": "PHX",
+   "salary": 6064000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jordanGoodwin",
+   "name": "Jordan Goodwin",
+   "team": "PHX",
+   "salary": 5864198,
+   "tradableOn": 20270115,
+   "aloneUntil": 0
+  },
+  {
+   "id": "koaPeat",
+   "name": "Koa Peat",
+   "team": "PHX",
+   "salary": 2926800,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "ryanDunn",
+   "name": "Ryan Dunn",
+   "team": "PHX",
+   "salary": 2784240,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jamareeBouyea",
+   "name": "Jamaree Bouyea",
+   "team": "PHX",
+   "salary": 2584539,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "osoIghodaro",
+   "name": "Oso Ighodaro",
+   "team": "PHX",
+   "salary": 2296271,
+   "tradableOn": 20270212,
+   "aloneUntil": 0
+  },
+  {
+   "id": "rasheerFleming",
+   "name": "Rasheer Fleming",
+   "team": "PHX",
+   "salary": 2150917,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "bradleyBealPHX",
+   "name": "Bradley Beal",
+   "team": "PHX",
+   "salary": 19383010,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "nassirLittle",
+   "name": "Nassir Little",
+   "team": "PHX",
+   "salary": 3107143,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "haywoodHighsmith",
+   "name": "Haywood Highsmith",
+   "team": "PHX",
+   "salary": 1000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "eJLiddell",
+   "name": "E.J. Liddell",
+   "team": "PHX",
+   "salary": 706898,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jaMorant",
+   "name": "Ja Morant",
+   "team": "POR",
+   "salary": 42166510,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jrueHoliday",
+   "name": "Jrue Holiday",
+   "team": "POR",
+   "salary": 34800000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "shaedonSharpe",
+   "name": "Shaedon Sharpe",
+   "team": "POR",
+   "salary": 20089287,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "toumaniCamara",
+   "name": "Toumani Camara",
+   "team": "POR",
+   "salary": 18080358,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "robertWilliams",
+   "name": "Robert Williams",
+   "team": "POR",
+   "salary": 13968254,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "scootHenderson",
+   "name": "Scoot Henderson",
+   "team": "POR",
+   "salary": 13585523,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "damianLillardPOR",
+   "name": "Damian Lillard",
+   "team": "POR",
+   "salary": 13398800,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "deniAvdija",
+   "name": "Deni Avdija",
+   "team": "POR",
+   "salary": 13125000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "donovanClingan",
+   "name": "Donovan Clingan",
+   "team": "POR",
+   "salary": 7519920,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "yangHansen",
+   "name": "Yang Hansen",
+   "team": "POR",
+   "salary": 4643520,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "micahPotter",
+   "name": "Micah Potter",
+   "team": "POR",
+   "salary": 2801346,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "vitKrejci",
+   "name": "Vít Krejčí",
+   "team": "POR",
+   "salary": 2667944,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "sidyCissoko",
+   "name": "Sidy Cissoko",
+   "team": "POR",
+   "salary": 2497812,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "brandenCarlson",
+   "name": "Branden Carlson",
+   "team": "POR",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "didiLouzada",
+   "name": "Didi Louzada",
+   "team": "POR",
+   "salary": 268032,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "zachLaVine",
+   "name": "Zach LaVine",
+   "team": "SAC",
+   "salary": 48967380,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "domantasSabonis",
+   "name": "Domantas Sabonis",
+   "team": "SAC",
+   "salary": 45472000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "deAndreHunter",
+   "name": "De'Andre Hunter",
+   "team": "SAC",
+   "salary": 24910714,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "keeganMurray",
+   "name": "Keegan Murray",
+   "team": "SAC",
+   "salary": 24137936,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "malikMonk",
+   "name": "Malik Monk",
+   "team": "SAC",
+   "salary": 20190035,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "dariusAcuffJr",
+   "name": "Darius Acuff Jr.",
+   "team": "SAC",
+   "salary": 8021640,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "preciousAchiuwa",
+   "name": "Precious Achiuwa",
+   "team": "SAC",
+   "salary": 5477000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "alexKaraban",
+   "name": "Alex Karaban",
+   "team": "SAC",
+   "salary": 2948280,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "daeqwonPlowden",
+   "name": "Daeqwon Plowden",
+   "team": "SAC",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "benSimmons",
+   "name": "Ben Simmons",
+   "team": "SAC",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "maximeRaynaud",
+   "name": "Maxime Raynaud",
+   "team": "SAC",
+   "salary": 2150917,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "masonPlumlee",
+   "name": "Mason Plumlee",
+   "team": "SAC",
+   "salary": 2139724,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "gabeVincent",
+   "name": "Gabe Vincent",
+   "team": "SAC",
+   "salary": 1970799,
+   "tradableOn": 20270212,
+   "aloneUntil": 0
+  },
+  {
+   "id": "emanuelSharp",
+   "name": "Emanuel Sharp",
+   "team": "SAC",
+   "salary": 1357763,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "deAaronFox",
+   "name": "De'Aaron Fox",
+   "team": "SAS",
+   "salary": 49800000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "devinVassell",
+   "name": "Devin Vassell",
+   "team": "SAS",
+   "salary": 27000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "keldonJohnson",
+   "name": "Keldon Johnson",
+   "team": "SAS",
+   "salary": 17500000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "victorWembanyama",
+   "name": "Victor Wembanyama",
+   "team": "SAS",
+   "salary": 16868246,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "tobiasHarris",
+   "name": "Tobias Harris",
+   "team": "SAS",
+   "salary": 15044000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "julianChampagnie",
+   "name": "Julian Champagnie",
+   "team": "SAS",
+   "salary": 13888889,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "dylanHarper",
+   "name": "Dylan Harper",
+   "team": "SAS",
+   "salary": 12989040,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "lukeKornet",
+   "name": "Luke Kornet",
+   "team": "SAS",
+   "salary": 10450000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "stephonCastle",
+   "name": "Stephon Castle",
+   "team": "SAS",
+   "salary": 10015920,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "harrisonBarnes",
+   "name": "Harrison Barnes",
+   "team": "SAS",
+   "salary": 8000000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "carterBryant",
+   "name": "Carter Bryant",
+   "team": "SAS",
+   "salary": 5145360,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jaydenQuaintance",
+   "name": "Jayden Quaintance",
+   "team": "SAS",
+   "salary": 3902760,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "tarrisReedJr",
+   "name": "Tarris Reed Jr.",
+   "team": "SAS",
+   "salary": 3076920,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jordanMcLaughlin",
+   "name": "Jordan McLaughlin",
+   "team": "SAS",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "kawhiLeonard",
+   "name": "Kawhi Leonard",
+   "team": "TOR",
+   "salary": 50300000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "scottieBarnes",
+   "name": "Scottie Barnes",
+   "team": "TOR",
+   "salary": 41754690,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "immanuelQuickley",
+   "name": "Immanuel Quickley",
+   "team": "TOR",
+   "salary": 32500000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "rJBarrett",
+   "name": "RJ Barrett",
+   "team": "TOR",
+   "salary": 29616071,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jakobPoeltl",
+   "name": "Jakob Poeltl",
+   "team": "TOR",
+   "salary": 19500000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "collinMurrayBoyles",
+   "name": "Collin Murray-Boyles",
+   "team": "TOR",
+   "salary": 6649560,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "allenGraves",
+   "name": "Allen Graves",
+   "team": "TOR",
+   "salary": 4065720,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jaKobeWalter",
+   "name": "Ja'Kobe Walter",
+   "team": "TOR",
+   "salary": 3811800,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "kyleAnderson",
+   "name": "Kyle Anderson",
+   "team": "TOR",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "trayceJacksonDavis",
+   "name": "Trayce Jackson-Davis",
+   "team": "TOR",
+   "salary": 2406205,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jamisonBattle",
+   "name": "Jamison Battle",
+   "team": "TOR",
+   "salary": 2296271,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jamalShead",
+   "name": "Jamal Shead",
+   "team": "TOR",
+   "salary": 2296271,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "alijahMartin",
+   "name": "Alijah Martin",
+   "team": "TOR",
+   "salary": 2185116,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jadenBradley",
+   "name": "Jaden Bradley",
+   "team": "TOR",
+   "salary": 1357763,
+   "tradableOn": 20261221,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jarenJacksonJr",
+   "name": "Jaren Jackson Jr.",
+   "team": "UTA",
+   "salary": 49000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "lauriMarkkanen",
+   "name": "Lauri Markkanen",
+   "team": "UTA",
+   "salary": 46113154,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "joshGreen",
+   "name": "Josh Green",
+   "team": "UTA",
+   "salary": 14679012,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "darrynPeterson",
+   "name": "Darryn Peterson",
+   "team": "UTA",
+   "salary": 13195320,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jusufNurkic",
+   "name": "Jusuf Nurkić",
+   "team": "UTA",
+   "salary": 10576923,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "aceBailey",
+   "name": "Ace Bailey",
+   "team": "UTA",
+   "salary": 9523080,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "keyonteGeorge",
+   "name": "Keyonte George",
+   "team": "UTA",
+   "salary": 6563925,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "joshOkogie",
+   "name": "Josh Okogie",
+   "team": "UTA",
+   "salary": 6000000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "jaxsonHayes",
+   "name": "Jaxson Hayes",
+   "team": "UTA",
+   "salary": 6000000,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "briceSensabaugh",
+   "name": "Brice Sensabaugh",
+   "team": "UTA",
+   "salary": 4862237,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "sviMykhailiuk",
+   "name": "Svi Mykhailiuk",
+   "team": "UTA",
+   "salary": 3850000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "moBamba",
+   "name": "Mo Bamba",
+   "team": "UTA",
+   "salary": 3286399,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "kyleFilipowski",
+   "name": "Kyle Filipowski",
+   "team": "UTA",
+   "salary": 3000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "isaiahCollier",
+   "name": "Isaiah Collier",
+   "team": "UTA",
+   "salary": 2763960,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "camThomas",
+   "name": "Cam Thomas",
+   "team": "UTA",
+   "salary": 2175301,
+   "tradableOn": 20270212,
+   "aloneUntil": 0
+  },
+  {
+   "id": "tonyBradley",
+   "name": "Tony Bradley",
+   "team": "UTA",
+   "salary": 2449421,
+   "tradableOn": 20261230,
+   "aloneUntil": 0
+  },
+  {
+   "id": "anthonyDavis",
+   "name": "Anthony Davis",
+   "team": "WAS",
+   "salary": 58456566,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "traeYoung",
+   "name": "Trae Young",
+   "team": "WAS",
+   "salary": 49488300,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "aJDybantsa",
+   "name": "AJ Dybantsa",
+   "team": "WAS",
+   "salary": 14748000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "alexSarr",
+   "name": "Alex Sarr",
+   "team": "WAS",
+   "salary": 12370680,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "bilalCoulibaly",
+   "name": "Bilal Coulibaly",
+   "team": "WAS",
+   "salary": 9240012,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "treJohnson",
+   "name": "Tre Johnson",
+   "team": "WAS",
+   "salary": 8649600,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "deandreAyton",
+   "name": "Deandre Ayton",
+   "team": "WAS",
+   "salary": 8104000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "treMann",
+   "name": "Tre Mann",
+   "team": "WAS",
+   "salary": 8000000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "khrisMiddleton",
+   "name": "Khris Middleton",
+   "team": "WAS",
+   "salary": 5591122,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  },
+  {
+   "id": "bubCarrington",
+   "name": "Bub Carrington",
+   "team": "WAS",
+   "salary": 4900560,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "willRiley",
+   "name": "Will Riley",
+   "team": "WAS",
+   "salary": 3688320,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "kyshawnGeorge",
+   "name": "Kyshawn George",
+   "team": "WAS",
+   "salary": 3108000,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "justinChampagnie",
+   "name": "Justin Champagnie",
+   "team": "WAS",
+   "salary": 2667944,
+   "tradableOn": 0,
+   "aloneUntil": 0
+  },
+  {
+   "id": "anthonyGill",
+   "name": "Anthony Gill",
+   "team": "WAS",
+   "salary": 2449421,
+   "tradableOn": 20261215,
+   "aloneUntil": 0
+  }
+ ],
+ "sources": {
+  "restrictions": [
+   "https://www.hoopsrumors.com/2026/08/players-who-cant-be-traded-until-december-15-10.html (updated 2026-10-20)",
+   "https://www.hoopsrumors.com/2026/08/players-who-cant-be-traded-until-january-15-10.html",
+   "https://www.hoopsrumors.com/2026/11/special-trade-eligibility-dates-for-2026-27.html"
+  ],
+  "hard_caps": "https://jjnba.com/cba/hard-cap/ (updated 2026-12-07); Hoops Rumors disagrees on CLE (1st), MIL and NOP (1st)",
+  "repeaters": "https://www.hoopsrumors.com/2026/04/projected-nba-taxpayers-for-2025-26-2.html"
+ }
+}

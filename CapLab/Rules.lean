@@ -1,0 +1,160 @@
+/-
+  Cap Lab: the NBA's 2026-27 trade rules in Lean 4.
+
+  Money is in whole dollars. Dates are `yyyymmdd` numbers (2026-12-08 = 20261208).
+  Each definition mirrors one rule of the 2023 CBA as it applies to trades; the
+  comments name the rule. Data (payrolls, contracts, restrictions) lives in
+  `CapLab/Data.lean`, generated from the Cap Lab website's snapshot.
+-/
+namespace CapLab
+
+inductive Team
+  | ATL | BOS | BKN | CHA | CHI | CLE | DAL | DEN | DET | GSW
+  | HOU | IND | LAC | LAL | MEM | MIA | MIL | MIN | NOP | NYK
+  | OKC | ORL | PHI | PHX | POR | SAC | SAS | TOR | UTA | WAS
+  deriving DecidableEq, Repr, Inhabited
+
+/-- The season's league-wide lines. -/
+structure Season where
+  cap    : Nat
+  tax    : Nat
+  apron1 : Nat
+  apron2 : Nat
+  deriving Repr
+
+/-- 2026-27: salary cap, luxury tax, first and second apron. -/
+def season2026 : Season :=
+  { cap := 164961000, tax := 200428000, apron1 := 209015000, apron2 := 221686000 }
+
+/-- Salary matching for a team below the first apron (CBA Art. VII §8(e)), 2026-27 breakpoints:
+    up to $9.1M sent, take back 200% + $250K; up to $35.2M, what you send + $9.1M;
+    above that, 125% + $250K. -/
+def tiered (out : Nat) : Nat :=
+  if out ≤ 9100000 then 2 * out + 250000
+  else if out ≤ 35200000 then out + 9100000
+  else out * 5 / 4 + 250000
+
+/-- A player under contract. -/
+structure Player where
+  name       : String
+  team       : Team
+  salary     : Nat
+  /-- Not tradable before this date; 0 = no restriction (newly signed, re-signed or extended players). -/
+  tradableOn : Nat := 0
+  /-- May not be combined with other salaries before this date (recently acquired players). -/
+  aloneUntil : Nat := 0
+  deriving Repr
+
+/-- One player going to one team. A trade is a list of these. -/
+structure Move where
+  player : Player
+  dest   : Team
+  deriving Repr
+
+abbrev Trade := List Move
+
+/-- Every team's cap salary (contracts plus dead money) and hard cap, if it has one. -/
+structure Books where
+  payroll : Team → Nat
+  hardCap : Team → Option Nat
+
+/-- One team's side of a trade, reduced to the numbers the cap rules read. -/
+structure Side where
+  before  : Nat          -- cap salary before the trade
+  out     : Nat          -- salary sent out
+  inn     : Nat          -- salary taken in
+  nOut    : Nat          -- players sent out
+  hardCap : Option Nat
+  deriving Repr
+
+namespace Side
+
+def after (s : Side) : Nat := s.before - s.out + s.inn
+
+/-- At or over the first apron, before or after the trade. -/
+def overApron1 (S : Season) (s : Side) : Bool := S.apron1 < s.before || S.apron1 < s.after
+
+/-- At or over the second apron, before or after the trade. -/
+def overApron2 (S : Season) (s : Side) : Bool := S.apron2 < s.before || S.apron2 < s.after
+
+/-- Ends the trade under the cap: the salary fits in cap room, no matching needed. -/
+def absorbs (S : Season) (s : Side) : Bool := s.after ≤ S.cap
+
+/-- Most salary this team may take back: 100% of what it sends once it is at the
+    first apron (CBA Art. VII §8(e)(2)), the tiered amount otherwise. -/
+def allowance (S : Season) (s : Side) : Nat :=
+  if s.overApron1 S then s.out else tiered s.out
+
+/-- Salary matching. -/
+def matchOK (S : Season) (s : Side) : Bool := s.absorbs S || s.inn ≤ s.allowance S
+
+/-- A team at the second apron may not aggregate (combine) salaries (CBA Art. VII §8(e)(3)). -/
+def aggOK (S : Season) (s : Side) : Bool := !(s.overApron2 S) || s.nOut ≤ 1
+
+/-- A hard-capped team may not end above its hard cap. -/
+def hardCapOK (s : Side) : Bool :=
+  match s.hardCap with
+  | none => true
+  | some line => s.after ≤ line
+
+/-- The cap rules for one side. -/
+def legal (S : Season) (s : Side) : Bool := s.matchOK S && s.aggOK S && s.hardCapOK
+
+end Side
+
+/-- Players a team sends in a trade. -/
+def sends (t : Trade) (team : Team) : List Player :=
+  (t.filter (fun m => m.player.team == team)).map (·.player)
+
+/-- Total salary a team takes in. -/
+def takesIn (t : Trade) (team : Team) : Nat :=
+  ((t.filter (fun m => m.dest == team)).map (·.player.salary)).sum
+
+/-- Every team in the trade. -/
+def teams (t : Trade) : List Team :=
+  (t.map (·.player.team) ++ t.map (·.dest)).eraseDups
+
+def side (B : Books) (t : Trade) (team : Team) : Side :=
+  { before := B.payroll team
+    out := ((sends t team).map (·.salary)).sum
+    inn := takesIn t team
+    nOut := (sends t team).length
+    hardCap := B.hardCap team }
+
+/-- Trade eligibility on `today`: the player can be traded at all, and is either
+    allowed to be combined with others or is sent alone. -/
+def eligible (today : Nat) (p : Player) (nOut : Nat) : Bool :=
+  p.tradableOn ≤ today && (p.aloneUntil ≤ today || nOut ≤ 1)
+
+/-- Why a trade fails. -/
+inductive Problem
+  | salaryMatching (team : Team)
+  | aggregation (team : Team)
+  | hardCap (team : Team)
+  | notTradableYet (player : String) (from_ : Nat)
+  | mustGoAlone (player : String) (until_ : Nat)
+  | sentToOwnTeam (player : String)
+  deriving Repr, DecidableEq
+
+/-- Every rule a trade breaks on `today` (empty = legal). -/
+def problems (S : Season) (B : Books) (today : Nat) (t : Trade) : List Problem :=
+  let cap := (teams t).flatMap fun tm =>
+    let s := side B t tm
+    (if s.matchOK S then [] else [.salaryMatching tm]) ++
+    (if s.aggOK S then [] else [.aggregation tm]) ++
+    (if s.hardCapOK then [] else [.hardCap tm])
+  let dates := (teams t).flatMap fun tm =>
+    let ps := sends t tm
+    ps.flatMap fun p =>
+      (if p.tradableOn ≤ today then [] else [.notTradableYet p.name p.tradableOn]) ++
+      (if p.aloneUntil ≤ today || ps.length ≤ 1 then [] else [.mustGoAlone p.name p.aloneUntil])
+  let self := t.filterMap fun m => if m.dest == m.player.team then some (.sentToOwnTeam m.player.name) else none
+  cap ++ dates ++ self
+
+/-- A trade is legal on `today` when it breaks no rule. -/
+def legal (S : Season) (B : Books) (today : Nat) (t : Trade) : Bool :=
+  (teams t).all (fun tm =>
+      (side B t tm).legal S && (sends t tm).all (fun p => eligible today p (sends t tm).length))
+    && t.all (fun m => m.dest != m.player.team)
+
+end CapLab
