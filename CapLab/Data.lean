@@ -48,7 +48,7 @@ def books : Books where
     | .BKN => none
     | .CHA => some 209015000
     | .CHI => some 209015000
-    | .CLE => some 221686000
+    | .CLE => some 209015000
     | .DAL => some 209015000
     | .DEN => none
     | .DET => some 209015000
@@ -59,9 +59,9 @@ def books : Books where
     | .LAL => some 209015000
     | .MEM => some 209015000
     | .MIA => some 209015000
-    | .MIL => none
+    | .MIL => some 209015000
     | .MIN => some 221686000
-    | .NOP => none
+    | .NOP => some 209015000
     | .NYK => none
     | .OKC => none
     | .ORL => none
@@ -89,7 +89,6 @@ def zubyEjiofor : Player := { name := "Zuby Ejiofor", team := .ATL, salary := 34
 def asaNewell : Player := { name := "Asa Newell", team := .ATL, salary := 3399480 }
 def mouhamedGueye : Player := { name := "Mouhamed Gueye", team := .ATL, salary := 2406205 }
 def henriVeesaar : Player := { name := "Henri Veesaar", team := .ATL, salary := 1357763 }
-def devinCarter : Player := { name := "Devin Carter", team := .ATL, salary := 5158080 }
 def jaysonTatum : Player := { name := "Jayson Tatum", team := .BOS, salary := 58456566 }
 def paulGeorge : Player := { name := "Paul George", team := .BOS, salary := 54126380 }
 def derrickWhite : Player := { name := "Derrick White", team := .BOS, salary := 30348000 }
@@ -134,9 +133,6 @@ def liamMcNeeley : Player := { name := "Liam McNeeley", team := .CHA, salary := 
 def moussaDiabate : Player := { name := "Moussa Diabaté", team := .CHA, salary := 2461462 }
 def sionJames : Player := { name := "Sion James", team := .CHA, salary := 2411090 }
 def ryanKalkbrenner : Player := { name := "Ryan Kalkbrenner", team := .CHA, salary := 2411090 }
-def robDillingham : Player := { name := "Rob Dillingham", team := .CHA, salary := 6889320 }
-def patConnaughton : Player := { name := "Pat Connaughton", team := .CHA, salary := 3815861 }
-def ryanNembhard : Player := { name := "Ryan Nembhard", team := .CHA, salary := 2150917 }
 def joshGiddey : Player := { name := "Josh Giddey", team := .CHI, salary := 25000000 }
 def nicClaxton : Player := { name := "Nic Claxton", team := .CHI, salary := 23147727 }
 def normanPowell : Player := { name := "Norman Powell", team := .CHI, salary := 21500000, tradableOn := 20261215 }
@@ -165,8 +161,6 @@ def craigPorterJr : Player := { name := "Craig Porter Jr.", team := .CLE, salary
 def tyreseProctor : Player := { name := "Tyrese Proctor", team := .CLE, salary := 2150917 }
 def khalifaDiop : Player := { name := "Khalifa Diop", team := .CLE, salary := 1357763 }
 def meleekThomas : Player := { name := "Meleek Thomas", team := .CLE, salary := 1357763 }
-def camWhitmore : Player := { name := "Cam Whitmore", team := .CLE, salary := 1819437 }
-def rickyRubio : Player := { name := "Ricky Rubio", team := .CLE, salary := 424672 }
 def kyrieIrving : Player := { name := "Kyrie Irving", team := .DAL, salary := 39491282 }
 def pJWashington : Player := { name := "P.J. Washington", team := .DAL, salary := 19813044 }
 def danielGafford : Player := { name := "Daniel Gafford", team := .DAL, salary := 17263584 }
@@ -182,9 +176,6 @@ def marcusSasser : Player := { name := "Marcus Sasser", team := .DAL, salary := 
 def sergioDeLarrea : Player := { name := "Sergio de Larrea", team := .DAL, salary := 3182280 }
 def tarikBiberovic : Player := { name := "Tarik Biberovic", team := .DAL, salary := 3000000 }
 def moussaCisse : Player := { name := "Moussa Cissé", team := .DAL, salary := 2185116, tradableOn := 20261215, minContract := true }
-def klayThompson : Player := { name := "Klay Thompson", team := .DAL, salary := 7660317 }
-def jaValeMcGee : Player := { name := "JaVale McGee", team := .DAL, salary := 2208856 }
-def olivierMaxenceProsper : Player := { name := "Olivier-Maxence Prosper", team := .DAL, salary := 1002360 }
 def nikolaJokic : Player := { name := "Nikola Jokić", team := .DEN, salary := 59033114 }
 def jamalMurray : Player := { name := "Jamal Murray", team := .DEN, salary := 50105628 }
 def aaronGordon : Player := { name := "Aaron Gordon", team := .DEN, salary := 33658037 }
@@ -214,7 +205,6 @@ def javonteGreen : Player := { name := "Javonte Green", team := .DET, salary := 
 def taureanPrince : Player := { name := "Taurean Prince", team := .DET, salary := 3815861 }
 def toluSmith : Player := { name := "Tolu Smith", team := .DET, salary := 2411090 }
 def chazLanier : Player := { name := "Chaz Lanier", team := .DET, salary := 2150917 }
-def garyHarris : Player := { name := "Gary Harris", team := .DET, salary := 3815861 }
 def stephenCurry : Player := { name := "Stephen Curry", team := .GSW, salary := 62587158, tradableOn := 20270212 }
 def jimmyButler : Player := { name := "Jimmy Butler", team := .GSW, salary := 56832773 }
 def draymondGreen : Player := { name := "Draymond Green", team := .GSW, salary := 27678571, tradableOn := 20261215 }
@@ -273,7 +263,6 @@ def jordanMiller : Player := { name := "Jordan Miller", team := .LAC, salary := 
 def yanicKonanNiederhauser : Player := { name := "Yanic Konan Niederhäuser", team := .LAC, salary := 2880960 }
 def kobeSanders : Player := { name := "Kobe Sanders", team := .LAC, salary := 2622139, tradableOn := 20261215 }
 def babaMiller : Player := { name := "Baba Miller", team := .LAC, salary := 1705630 }
-def johniBroome : Player := { name := "Johni Broome", team := .LAC, salary := 2150917 }
 def lukaDoncic : Player := { name := "Luka Dončić", team := .LAL, salary := 49800000 }
 def austinReaves : Player := { name := "Austin Reaves", team := .LAL, salary := 41240250, tradableOn := 20270115 }
 def walkerKessler : Player := { name := "Walker Kessler", team := .LAL, salary := 30232558, tradableOn := 20261215 }
@@ -289,7 +278,6 @@ def ziaireWilliams : Player := { name := "Ziaire Williams", team := .LAL, salary
 def matisseThybulle : Player := { name := "Matisse Thybulle", team := .LAL, salary := 2449421, tradableOn := 20261215, minContract := true }
 def bronnyJames : Player := { name := "Bronny James", team := .LAL, salary := 2296271 }
 def adouThiero : Player := { name := "Adou Thiero", team := .LAL, salary := 2150917 }
-def daltonKnecht : Player := { name := "Dalton Knecht", team := .LAL, salary := 4201080 }
 def jeramiGrant : Player := { name := "Jerami Grant", team := .MEM, salary := 34206898 }
 def isaiahStewart : Player := { name := "Isaiah Stewart", team := .MEM, salary := 15000000 }
 def cameronBoozer : Player := { name := "Cameron Boozer", team := .MEM, salary := 11849760 }
@@ -300,19 +288,11 @@ def zachEdey : Player := { name := "Zach Edey", team := .MEM, salary := 6332760 
 def cedricCoward : Player := { name := "Cedric Coward", team := .MEM, salary := 6001080 }
 def krisMurray : Player := { name := "Kris Murray", team := .MEM, salary := 5315004 }
 def karimLopez : Player := { name := "Karim López", team := .MEM, salary := 3746760 }
-def olivierMaxenceProsperMEM : Player := { name := "Olivier-Maxence Prosper", team := .MEM, salary := 2497812 }
+def olivierMaxenceProsper : Player := { name := "Olivier-Maxence Prosper", team := .MEM, salary := 2497812 }
 def scottyPippenJr : Player := { name := "Scotty Pippen Jr.", team := .MEM, salary := 2461462 }
 def camSpencer : Player := { name := "Cam Spencer", team := .MEM, salary := 2411090 }
 def gGJacksonII : Player := { name := "GG Jackson II", team := .MEM, salary := 2406205 }
 def jaylenWells : Player := { name := "Jaylen Wells", team := .MEM, salary := 2296271 }
-def lawsonLovering : Player := { name := "Lawson Lovering", team := .MEM, salary := 125581 }
-def kentaviousCaldwellPope : Player := { name := "Kentavious Caldwell-Pope", team := .MEM, salary := 17744971 }
-def jordanHawkins : Player := { name := "Jordan Hawkins", team := .MEM, salary := 7021895 }
-def dAngeloRussell : Player := { name := "D'Angelo Russell", team := .MEM, salary := 5969250 }
-def walterClayton : Player := { name := "Walter Clayton", team := .MEM, salary := 4190520 }
-def coleAnthony : Player := { name := "Cole Anthony", team := .MEM, salary := 3700000 }
-def micahPeavy : Player := { name := "Micah Peavy", team := .MEM, salary := 2150917 }
-def mamadiDiakite : Player := { name := "Mamadi Diakite", team := .MEM, salary := 464050 }
 def giannisAntetokounmpo : Player := { name := "Giannis Antetokounmpo", team := .MIA, salary := 58456566 }
 def bamAdebayo : Player := { name := "Bam Adebayo", team := .MIA, salary := 49800000 }
 def andrewWiggins : Player := { name := "Andrew Wiggins", team := .MIA, salary := 30169644 }
@@ -320,7 +300,7 @@ def nikolaJovic : Player := { name := "Nikola Jović", team := .MIA, salary := 1
 def bobbyPortis : Player := { name := "Bobby Portis", team := .MIA, salary := 14521414 }
 def davionMitchell : Player := { name := "Davion Mitchell", team := .MIA, salary := 12400000 }
 def timHardawayJr : Player := { name := "Tim Hardaway Jr.", team := .MIA, salary := 6500000, tradableOn := 20261215 }
-def klayThompsonMIA : Player := { name := "Klay Thompson", team := .MIA, salary := 5600000, tradableOn := 20261215 }
+def klayThompson : Player := { name := "Klay Thompson", team := .MIA, salary := 5600000, tradableOn := 20261215 }
 def druSmith : Player := { name := "Dru Smith", team := .MIA, salary := 2584539 }
 def simoneFontecchio : Player := { name := "Simone Fontecchio", team := .MIA, salary := 2449421, tradableOn := 20261215, minContract := true }
 def nickRichards : Player := { name := "Nick Richards", team := .MIA, salary := 2449421, tradableOn := 20261215, minContract := true }
@@ -343,9 +323,6 @@ def kasparasJakucionis : Player := { name := "Kasparas Jakučionis", team := .MI
 def jerichoSims : Player := { name := "Jericho Sims", team := .MIL, salary := 2801346 }
 def peteNance : Player := { name := "Pete Nance", team := .MIL, salary := 2537526, minContract := true }
 def bogoljubMarkovic : Player := { name := "Bogoljub Markovic", team := .MIL, salary := 1357763 }
-def damianLillard : Player := { name := "Damian Lillard", team := .MIL, salary := 22516603 }
-def kevinPorterJr : Player := { name := "Kevin Porter Jr.", team := .MIL, salary := 5390700 }
-def vasilijeMicic : Player := { name := "Vasilije Micić", team := .MIL, salary := 666667 }
 def anthonyEdwards : Player := { name := "Anthony Edwards", team := .MIN, salary := 48924624 }
 def laMeloBall : Player := { name := "LaMelo Ball", team := .MIN, salary := 40770520 }
 def rudyGobert : Player := { name := "Rudy Gobert", team := .MIN, salary := 36500000 }
@@ -360,7 +337,6 @@ def bonesHyland : Player := { name := "Bones Hyland", team := .MIN, salary := 28
 def terrenceShannonJr : Player := { name := "Terrence Shannon Jr.", team := .MIN, salary := 2801640 }
 def treyLyles : Player := { name := "Trey Lyles", team := .MIN, salary := 2449421, tradableOn := 20261215, minContract := true }
 def isaiahEvans : Player := { name := "Isaiah Evans", team := .MIN, salary := 1357763 }
-def johnKonchar : Player := { name := "John Konchar", team := .MIN, salary := 2055000 }
 def zionWilliamson : Player := { name := "Zion Williamson", team := .NOP, salary := 42166510 }
 def jalenGreen : Player := { name := "Jalen Green", team := .NOP, salary := 36251166, aloneUntil := 20270203 }
 def jordanPoole : Player := { name := "Jordan Poole", team := .NOP, salary := 34044642 }
@@ -376,7 +352,6 @@ def aJJohnson : Player := { name := "AJ Johnson", team := .NOP, salary := 323712
 def bryceMcGowens : Player := { name := "Bryce McGowens", team := .NOP, salary := 2584539 }
 def trendonWatford : Player := { name := "Trendon Watford", team := .NOP, salary := 2449421, tradableOn := 20261215, minContract := true }
 def karloMatkovic : Player := { name := "Karlo Matković", team := .NOP, salary := 2296271 }
-def tajGibson : Player := { name := "Taj Gibson", team := .NOP, salary := 148828 }
 def karlAnthonyTowns : Player := { name := "Karl-Anthony Towns", team := .NYK, salary := 57078728 }
 def oGAnunoby : Player := { name := "OG Anunoby", team := .NYK, salary := 42500000 }
 def jalenBrunson : Player := { name := "Jalen Brunson", team := .NYK, salary := 37739521 }
@@ -419,7 +394,7 @@ def jaseRichardson : Player := { name := "Jase Richardson", team := .ORL, salary
 def jamalCain : Player := { name := "Jamal Cain", team := .ORL, salary := 2584539 }
 def jevonCarter : Player := { name := "Jevon Carter", team := .ORL, salary := 2449421, tradableOn := 20261215, minContract := true }
 def nikolaVucevic : Player := { name := "Nikola Vučević", team := .ORL, salary := 2449421, tradableOn := 20261215, minContract := true }
-def kevinPorterJrORL : Player := { name := "Kevin Porter Jr.", team := .ORL, salary := 2431769, tradableOn := 20270212 }
+def kevinPorterJr : Player := { name := "Kevin Porter Jr.", team := .ORL, salary := 2431769, tradableOn := 20270212 }
 def noahPenda : Player := { name := "Noah Penda", team := .ORL, salary := 2150917 }
 def joelEmbiid : Player := { name := "Joel Embiid", team := .PHI, salary := 58100000 }
 def jaylenBrown : Player := { name := "Jaylen Brown", team := .PHI, salary := 57078728 }
@@ -432,7 +407,7 @@ def labaronPhilonJr : Player := { name := "Labaron Philon Jr.", team := .PHI, sa
 def dominickBarlow : Player := { name := "Dominick Barlow", team := .PHI, salary := 3415000 }
 def arielHukporti : Player := { name := "Ariel Hukporti", team := .PHI, salary := 3400000, tradableOn := 20261215 }
 def jabariWalker : Player := { name := "Jabari Walker", team := .PHI, salary := 2584539 }
-def kentaviousCaldwellPopePHI : Player := { name := "Kentavious Caldwell-Pope", team := .PHI, salary := 2449421, tradableOn := 20261215, minContract := true }
+def kentaviousCaldwellPope : Player := { name := "Kentavious Caldwell-Pope", team := .PHI, salary := 2449421, tradableOn := 20261215, minContract := true }
 def justinEdwards : Player := { name := "Justin Edwards", team := .PHI, salary := 2411090 }
 def ademBona : Player := { name := "Adem Bona", team := .PHI, salary := 2296271 }
 def devinBooker : Player := { name := "Devin Booker", team := .PHX, salary := 57078728 }
@@ -449,17 +424,13 @@ def ryanDunn : Player := { name := "Ryan Dunn", team := .PHX, salary := 2784240 
 def jamareeBouyea : Player := { name := "Jamaree Bouyea", team := .PHX, salary := 2584539 }
 def osoIghodaro : Player := { name := "Oso Ighodaro", team := .PHX, salary := 2296271, tradableOn := 20270212 }
 def rasheerFleming : Player := { name := "Rasheer Fleming", team := .PHX, salary := 2150917 }
-def bradleyBealPHX : Player := { name := "Bradley Beal", team := .PHX, salary := 19383010 }
-def nassirLittle : Player := { name := "Nassir Little", team := .PHX, salary := 3107143 }
-def haywoodHighsmith : Player := { name := "Haywood Highsmith", team := .PHX, salary := 1000000 }
-def eJLiddell : Player := { name := "E.J. Liddell", team := .PHX, salary := 706898 }
 def jaMorant : Player := { name := "Ja Morant", team := .POR, salary := 42166510 }
 def jrueHoliday : Player := { name := "Jrue Holiday", team := .POR, salary := 34800000 }
 def shaedonSharpe : Player := { name := "Shaedon Sharpe", team := .POR, salary := 20089287 }
 def toumaniCamara : Player := { name := "Toumani Camara", team := .POR, salary := 18080358 }
 def robertWilliams : Player := { name := "Robert Williams", team := .POR, salary := 13968254 }
 def scootHenderson : Player := { name := "Scoot Henderson", team := .POR, salary := 13585523 }
-def damianLillardPOR : Player := { name := "Damian Lillard", team := .POR, salary := 13398800 }
+def damianLillard : Player := { name := "Damian Lillard", team := .POR, salary := 13398800 }
 def deniAvdija : Player := { name := "Deni Avdija", team := .POR, salary := 13125000 }
 def donovanClingan : Player := { name := "Donovan Clingan", team := .POR, salary := 7519920 }
 def yangHansen : Player := { name := "Yang Hansen", team := .POR, salary := 4643520 }
@@ -467,7 +438,6 @@ def micahPotter : Player := { name := "Micah Potter", team := .POR, salary := 28
 def vitKrejci : Player := { name := "Vít Krejčí", team := .POR, salary := 2667944 }
 def sidyCissoko : Player := { name := "Sidy Cissoko", team := .POR, salary := 2497812 }
 def brandenCarlson : Player := { name := "Branden Carlson", team := .POR, salary := 2449421, tradableOn := 20261215, minContract := true }
-def didiLouzada : Player := { name := "Didi Louzada", team := .POR, salary := 268032 }
 def zachLaVine : Player := { name := "Zach LaVine", team := .SAC, salary := 48967380 }
 def domantasSabonis : Player := { name := "Domantas Sabonis", team := .SAC, salary := 45472000 }
 def deAndreHunter : Player := { name := "De'Andre Hunter", team := .SAC, salary := 24910714 }
@@ -525,7 +495,6 @@ def moBamba : Player := { name := "Mo Bamba", team := .UTA, salary := 3286399, t
 def kyleFilipowski : Player := { name := "Kyle Filipowski", team := .UTA, salary := 3000000 }
 def isaiahCollier : Player := { name := "Isaiah Collier", team := .UTA, salary := 2763960 }
 def camThomas : Player := { name := "Cam Thomas", team := .UTA, salary := 2175301, tradableOn := 20270212 }
-def tonyBradley : Player := { name := "Tony Bradley", team := .UTA, salary := 2449421, tradableOn := 20261230, minContract := true }
 def anthonyDavis : Player := { name := "Anthony Davis", team := .WAS, salary := 58456566 }
 def traeYoung : Player := { name := "Trae Young", team := .WAS, salary := 49488300, tradableOn := 20261215 }
 def aJDybantsa : Player := { name := "AJ Dybantsa", team := .WAS, salary := 14748000 }
@@ -543,35 +512,35 @@ def anthonyGill : Player := { name := "Anthony Gill", team := .WAS, salary := 24
 
 /-- Every team's roster. -/
 def roster : Team → List Player
-  | .ATL => [jalenJohnson, dysonDaniels, cJMcCollum, luguentzDort, onyekaOkongwu, nickeilAlexanderWalker, jockLandale, coreyKispert, dorianFinneySmith, aaronWiggins, kingstonFlemings, zubyEjiofor, asaNewell, mouhamedGueye, henriVeesaar, devinCarter]
+  | .ATL => [jalenJohnson, dysonDaniels, cJMcCollum, luguentzDort, onyekaOkongwu, nickeilAlexanderWalker, jockLandale, coreyKispert, dorianFinneySmith, aaronWiggins, kingstonFlemings, zubyEjiofor, asaNewell, mouhamedGueye, henriVeesaar]
   | .BOS => [jaysonTatum, paulGeorge, derrickWhite, mitchellRobinson, samHauser, paytonPritchard, ronHarperJr, chrisCenacJr, hugoGonzalez, lukaGarza, baylorScheierman, neemiasQueta, mikeConley, jordanWalsh]
   | .BKN => [michaelPorterJr, juliusRandle, teranceMann, dayRonSharpe, moritzWagner, mikelBrownJr, keonEllis, egorDemin, noahClowney, joshMinott, nolanTraore, drakePowell, benSaraf, joshuaJefferson, dannyWolf]
-  | .CHA => [nazReid, cobyWhite, graysonAllen, brandonMiller, dennisSchroder, grantWilliams, royceONeale, konKnueppel, tidjaneSalaun, hannesSteinbach, christianAndersonJr, liamMcNeeley, moussaDiabate, sionJames, ryanKalkbrenner, robDillingham, patConnaughton, ryanNembhard]
+  | .CHA => [nazReid, cobyWhite, graysonAllen, brandonMiller, dennisSchroder, grantWilliams, royceONeale, konKnueppel, tidjaneSalaun, hannesSteinbach, christianAndersonJr, liamMcNeeley, moussaDiabate, sionJames, ryanKalkbrenner]
   | .CHI => [joshGiddey, nicClaxton, normanPowell, patrickWilliams, isaacOkoro, calebWilson, buddyHield, jalenSmith, zachCollins, treJones, matasBuzelis, noaEssengue, dailynSwain, leonardMiller]
-  | .CLE => [donovanMitchell, evanMobley, jamesHarden, jarrettAllen, peytonWatson, samMerrill, jaylonTyson, thomasBryant, marioHezonja, naeQwanTomlin, craigPorterJr, tyreseProctor, khalifaDiop, meleekThomas, camWhitmore, rickyRubio]
-  | .DAL => [kyrieIrving, pJWashington, danielGafford, santiAldama, cooperFlagg, zaccharieRisacher, calebMartin, najiMarshall, maxChristie, dereckLivelyII, morezJohnsonJr, marcusSasser, sergioDeLarrea, tarikBiberovic, moussaCisse, klayThompson, jaValeMcGee, olivierMaxenceProsper]
+  | .CLE => [donovanMitchell, evanMobley, jamesHarden, jarrettAllen, peytonWatson, samMerrill, jaylonTyson, thomasBryant, marioHezonja, naeQwanTomlin, craigPorterJr, tyreseProctor, khalifaDiop, meleekThomas]
+  | .DAL => [kyrieIrving, pJWashington, danielGafford, santiAldama, cooperFlagg, zaccharieRisacher, calebMartin, najiMarshall, maxChristie, dereckLivelyII, morezJohnsonJr, marcusSasser, sergioDeLarrea, tarikBiberovic, moussaCisse]
   | .DEN => [nikolaJokic, jamalMurray, aaronGordon, cameronJohnson, christianBraun, zekeNnaji, spencerJones, julianStrawther, daRonHolmes, deMarDeRozan, tyusJones, marvinBagleyIII, alphaDiallo, trevonBrazile]
-  | .DET => [cadeCunningham, jalenDuren, johnCollins, duncanRobinson, isaiahJoe, ausarThompson, ronHolland, kevinHuerter, paulReed, ebukaOkorie, danissJenkins, javonteGreen, taureanPrince, toluSmith, chazLanier, garyHarris]
+  | .DET => [cadeCunningham, jalenDuren, johnCollins, duncanRobinson, isaiahJoe, ausarThompson, ronHolland, kevinHuerter, paulReed, ebukaOkorie, danissJenkins, javonteGreen, taureanPrince, toluSmith, chazLanier]
   | .GSW => [stephenCurry, jimmyButler, draymondGreen, kristapsPorzingis, mosesMoody, alHorford, yaxelLendeborg, brandinPodziemski, deAnthonyMelton, guiSantos, charlesBassey, georgesNiang, garyPaytonII, brandonWilliams, willRichard]
   | .HOU => [kevinDurant, alperenSengun, fredVanVleet, jabariSmithJr, tariEason, stevenAdams, amenThompson, reedSheppard, clintCapela, marcusSmart, isaiahCrawford, bogdanBogdanovic, jaeSeanTate, bruceThornton]
   | .IND => [tyreseHaliburton, pascalSiakam, ivicaZubac, andrewNembhard, obiToppin, aaronNesmith, tJMcConnell, jaraceWalker, kellyOubreJr, benSheppard, jayHuff, larryNanceJr, johnnyFurphy]
-  | .LAC => [dariusGarland, brandonIngram, maxStrus, ruiHachimura, derrickJonesJr, keatonWagler, brookLopez, gradeyDick, isaiahJackson, bradleyBeal, nicolasBatum, krisDunn, jordanMiller, yanicKonanNiederhauser, kobeSanders, babaMiller, johniBroome]
-  | .LAL => [lukaDoncic, austinReaves, walkerKessler, quentinGrimes, sandroMamukelashvili, jarredVanderbilt, collinSexton, jadenHardy, jakeLaRavia, cameronCarr, kevonLooney, ziaireWilliams, matisseThybulle, bronnyJames, adouThiero, daltonKnecht]
-  | .MEM => [jeramiGrant, isaiahStewart, cameronBoozer, tyJerome, quintenPost, taylorHendricks, zachEdey, cedricCoward, krisMurray, karimLopez, olivierMaxenceProsperMEM, scottyPippenJr, camSpencer, gGJacksonII, jaylenWells, lawsonLovering, kentaviousCaldwellPope, jordanHawkins, dAngeloRussell, walterClayton, coleAnthony, micahPeavy, mamadiDiakite]
-  | .MIA => [giannisAntetokounmpo, bamAdebayo, andrewWiggins, nikolaJovic, bobbyPortis, davionMitchell, timHardawayJr, klayThompsonMIA, druSmith, simoneFontecchio, nickRichards, pelleLarsson, myronGardner, ryanConwell]
-  | .MIL => [tylerHerro, mylesTurner, kyleKuzma, garyTrentJr, carisLeVert, aJGreen, braydenBurries, jaimeJaquezJr, ousmaneDieng, nateAment, kelElWare, ryanRollins, kasparasJakucionis, jerichoSims, peteNance, bogoljubMarkovic, damianLillard, kevinPorterJr, vasilijeMicic]
-  | .MIN => [anthonyEdwards, laMeloBall, rudyGobert, jadenMcDaniels, ayoDosunmu, donteDiVincenzo, jonathanKuminga, codyWilliams, joanBeringer, jaylenClark, bonesHyland, terrenceShannonJr, treyLyles, isaiahEvans, johnKonchar]
-  | .NOP => [zionWilliamson, jalenGreen, jordanPoole, treyMurphyIII, herbertJones, jeremiahFears, bennedictMathurin, saddiqBey, derikQueen, deAndreJordan, yvesMissi, aJJohnson, bryceMcGowens, trendonWatford, karloMatkovic, tajGibson]
+  | .LAC => [dariusGarland, brandonIngram, maxStrus, ruiHachimura, derrickJonesJr, keatonWagler, brookLopez, gradeyDick, isaiahJackson, bradleyBeal, nicolasBatum, krisDunn, jordanMiller, yanicKonanNiederhauser, kobeSanders, babaMiller]
+  | .LAL => [lukaDoncic, austinReaves, walkerKessler, quentinGrimes, sandroMamukelashvili, jarredVanderbilt, collinSexton, jadenHardy, jakeLaRavia, cameronCarr, kevonLooney, ziaireWilliams, matisseThybulle, bronnyJames, adouThiero]
+  | .MEM => [jeramiGrant, isaiahStewart, cameronBoozer, tyJerome, quintenPost, taylorHendricks, zachEdey, cedricCoward, krisMurray, karimLopez, olivierMaxenceProsper, scottyPippenJr, camSpencer, gGJacksonII, jaylenWells]
+  | .MIA => [giannisAntetokounmpo, bamAdebayo, andrewWiggins, nikolaJovic, bobbyPortis, davionMitchell, timHardawayJr, klayThompson, druSmith, simoneFontecchio, nickRichards, pelleLarsson, myronGardner, ryanConwell]
+  | .MIL => [tylerHerro, mylesTurner, kyleKuzma, garyTrentJr, carisLeVert, aJGreen, braydenBurries, jaimeJaquezJr, ousmaneDieng, nateAment, kelElWare, ryanRollins, kasparasJakucionis, jerichoSims, peteNance, bogoljubMarkovic]
+  | .MIN => [anthonyEdwards, laMeloBall, rudyGobert, jadenMcDaniels, ayoDosunmu, donteDiVincenzo, jonathanKuminga, codyWilliams, joanBeringer, jaylenClark, bonesHyland, terrenceShannonJr, treyLyles, isaiahEvans]
+  | .NOP => [zionWilliamson, jalenGreen, jordanPoole, treyMurphyIII, herbertJones, jeremiahFears, bennedictMathurin, saddiqBey, derikQueen, deAndreJordan, yvesMissi, aJJohnson, bryceMcGowens, trendonWatford, karloMatkovic]
   | .NYK => [karlAnthonyTowns, oGAnunoby, jalenBrunson, mikalBridges, joshHart, landryShamet, joseAlvarado, milesMcBride, pacomeDadiet, jamesWiseman, andreDrummond, jordanClarkson, tylerKolek, mohamedDiawara]
   | .OKC => [jalenWilliams, chetHolmgren, shaiGilgeousAlexander, isaiahHartenstein, alexCaruso, jaylinWilliams, casonWallace, adayMara, nikolaTopic, kenrichWilliams, thomasSorber, bennettStirtz, jaredMcCain, niqueClifford, ajayMitchell]
-  | .ORL => [franzWagner, paoloBanchero, desmondBane, jalenSuggs, wendellCarterJr, jonathanIsaac, anthonyBlack, gogaBitadze, tristanDaSilva, jaseRichardson, jamalCain, jevonCarter, nikolaVucevic, kevinPorterJrORL, noahPenda]
-  | .PHI => [joelEmbiid, jaylenBrown, tyreseMaxey, vJEdgecombe, deanWade, anferneeSimons, leBronJames, labaronPhilonJr, dominickBarlow, arielHukporti, jabariWalker, kentaviousCaldwellPopePHI, justinEdwards, ademBona]
-  | .PHX => [devinBooker, dejounteMurray, milesBridges, dillonBrooks, markWilliams, collinGillespie, khamanMaluach, lukeKennard, jordanGoodwin, koaPeat, ryanDunn, jamareeBouyea, osoIghodaro, rasheerFleming, bradleyBealPHX, nassirLittle, haywoodHighsmith, eJLiddell]
-  | .POR => [jaMorant, jrueHoliday, shaedonSharpe, toumaniCamara, robertWilliams, scootHenderson, damianLillardPOR, deniAvdija, donovanClingan, yangHansen, micahPotter, vitKrejci, sidyCissoko, brandenCarlson, didiLouzada]
+  | .ORL => [franzWagner, paoloBanchero, desmondBane, jalenSuggs, wendellCarterJr, jonathanIsaac, anthonyBlack, gogaBitadze, tristanDaSilva, jaseRichardson, jamalCain, jevonCarter, nikolaVucevic, kevinPorterJr, noahPenda]
+  | .PHI => [joelEmbiid, jaylenBrown, tyreseMaxey, vJEdgecombe, deanWade, anferneeSimons, leBronJames, labaronPhilonJr, dominickBarlow, arielHukporti, jabariWalker, kentaviousCaldwellPope, justinEdwards, ademBona]
+  | .PHX => [devinBooker, dejounteMurray, milesBridges, dillonBrooks, markWilliams, collinGillespie, khamanMaluach, lukeKennard, jordanGoodwin, koaPeat, ryanDunn, jamareeBouyea, osoIghodaro, rasheerFleming]
+  | .POR => [jaMorant, jrueHoliday, shaedonSharpe, toumaniCamara, robertWilliams, scootHenderson, damianLillard, deniAvdija, donovanClingan, yangHansen, micahPotter, vitKrejci, sidyCissoko, brandenCarlson]
   | .SAC => [zachLaVine, domantasSabonis, deAndreHunter, keeganMurray, malikMonk, dariusAcuffJr, preciousAchiuwa, alexKaraban, daeqwonPlowden, benSimmons, maximeRaynaud, masonPlumlee, gabeVincent, emanuelSharp]
   | .SAS => [deAaronFox, devinVassell, keldonJohnson, victorWembanyama, tobiasHarris, julianChampagnie, dylanHarper, lukeKornet, stephonCastle, harrisonBarnes, carterBryant, jaydenQuaintance, tarrisReedJr, jordanMcLaughlin]
   | .TOR => [kawhiLeonard, scottieBarnes, immanuelQuickley, rJBarrett, jakobPoeltl, collinMurrayBoyles, allenGraves, jaKobeWalter, kyleAnderson, trayceJacksonDavis, jamisonBattle, jamalShead, alijahMartin, jadenBradley]
-  | .UTA => [jarenJacksonJr, lauriMarkkanen, joshGreen, darrynPeterson, jusufNurkic, aceBailey, keyonteGeorge, joshOkogie, jaxsonHayes, briceSensabaugh, sviMykhailiuk, moBamba, kyleFilipowski, isaiahCollier, camThomas, tonyBradley]
+  | .UTA => [jarenJacksonJr, lauriMarkkanen, joshGreen, darrynPeterson, jusufNurkic, aceBailey, keyonteGeorge, joshOkogie, jaxsonHayes, briceSensabaugh, sviMykhailiuk, moBamba, kyleFilipowski, isaiahCollier, camThomas]
   | .WAS => [anthonyDavis, traeYoung, aJDybantsa, alexSarr, bilalCoulibaly, treJohnson, deandreAyton, treMann, khrisMiddleton, bubCarrington, willRiley, kyshawnGeorge, justinChampagnie, anthonyGill]
 
 end CapLab.Data

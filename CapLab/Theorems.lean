@@ -79,11 +79,12 @@ theorem over_apron_trades_match_exactly (S : Season) (a b : Side)
   rw [hma] at ma; rw [hmb] at mb
   omega
 
-/-- A team that would end a trade above the second apron can only send one salary in it. -/
+/-- A team that would end a trade above the second apron can't combine salaries: if it sends
+    two or more players and some incoming player needs two outgoing salaries, the trade fails. -/
 theorem apron2_no_aggregation (S : Season) (s : Side)
-    (h : S.apron2 < s.after) (hn : 2 ≤ s.nOut) : s.legal S = false := by
+    (h : S.apron2 < s.after) (hn : 2 ≤ s.nOut) (hfit : s.fitsAlone S = false) : s.legal S = false := by
   have h2 : s.overApron2 S = true := by simp [overApron2, h]
-  simp [Side.legal, aggOK, h2]
+  simp [Side.legal, aggOK, h2, hfit]
   omega
 
 /-- The 2026-27 numbers satisfy the theorems' assumptions. -/

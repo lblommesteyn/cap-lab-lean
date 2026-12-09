@@ -30,7 +30,7 @@
   },
   "CLE": {
    "payroll": 207150518,
-   "hardCap": 221686000
+   "hardCap": 209015000
   },
   "DAL": {
    "payroll": 180405778,
@@ -74,7 +74,7 @@
   },
   "MIL": {
    "payroll": 192348473,
-   "hardCap": null
+   "hardCap": 209015000
   },
   "MIN": {
    "payroll": 213272416,
@@ -82,7 +82,7 @@
   },
   "NOP": {
    "payroll": 196525927,
-   "hardCap": null
+   "hardCap": 209015000
   },
   "NYK": {
    "payroll": 218412232,
@@ -261,15 +261,6 @@
    "name": "Henri Veesaar",
    "team": "ATL",
    "salary": 1357763,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
-   "id": "devinCarter",
-   "name": "Devin Carter",
-   "team": "ATL",
-   "salary": 5158080,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false
@@ -671,33 +662,6 @@
    "min": false
   },
   {
-   "id": "robDillingham",
-   "name": "Rob Dillingham",
-   "team": "CHA",
-   "salary": 6889320,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
-   "id": "patConnaughton",
-   "name": "Pat Connaughton",
-   "team": "CHA",
-   "salary": 3815861,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
-   "id": "ryanNembhard",
-   "name": "Ryan Nembhard",
-   "team": "CHA",
-   "salary": 2150917,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
    "id": "joshGiddey",
    "name": "Josh Giddey",
    "team": "CHI",
@@ -950,24 +914,6 @@
    "min": false
   },
   {
-   "id": "camWhitmore",
-   "name": "Cam Whitmore",
-   "team": "CLE",
-   "salary": 1819437,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
-   "id": "rickyRubio",
-   "name": "Ricky Rubio",
-   "team": "CLE",
-   "salary": 424672,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
    "id": "kyrieIrving",
    "name": "Kyrie Irving",
    "team": "DAL",
@@ -1101,33 +1047,6 @@
    "tradableOn": 20261215,
    "aloneUntil": 0,
    "min": true
-  },
-  {
-   "id": "klayThompson",
-   "name": "Klay Thompson",
-   "team": "DAL",
-   "salary": 7660317,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
-   "id": "jaValeMcGee",
-   "name": "JaVale McGee",
-   "team": "DAL",
-   "salary": 2208856,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
-   "id": "olivierMaxenceProsper",
-   "name": "Olivier-Maxence Prosper",
-   "team": "DAL",
-   "salary": 1002360,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
   },
   {
    "id": "nikolaJokic",
@@ -1386,15 +1305,6 @@
    "name": "Chaz Lanier",
    "team": "DET",
    "salary": 2150917,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
-   "id": "garyHarris",
-   "name": "Gary Harris",
-   "team": "DET",
-   "salary": 3815861,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false
@@ -1922,15 +1832,6 @@
    "min": false
   },
   {
-   "id": "johniBroome",
-   "name": "Johni Broome",
-   "team": "LAC",
-   "salary": 2150917,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
    "id": "lukaDoncic",
    "name": "Luka Dončić",
    "team": "LAL",
@@ -2066,15 +1967,6 @@
    "min": false
   },
   {
-   "id": "daltonKnecht",
-   "name": "Dalton Knecht",
-   "team": "LAL",
-   "salary": 4201080,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
    "id": "jeramiGrant",
    "name": "Jerami Grant",
    "team": "MEM",
@@ -2165,7 +2057,7 @@
    "min": false
   },
   {
-   "id": "olivierMaxenceProsperMEM",
+   "id": "olivierMaxenceProsper",
    "name": "Olivier-Maxence Prosper",
    "team": "MEM",
    "salary": 2497812,
@@ -2205,78 +2097,6 @@
    "name": "Jaylen Wells",
    "team": "MEM",
    "salary": 2296271,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
-   "id": "lawsonLovering",
-   "name": "Lawson Lovering",
-   "team": "MEM",
-   "salary": 125581,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
-   "id": "kentaviousCaldwellPope",
-   "name": "Kentavious Caldwell-Pope",
-   "team": "MEM",
-   "salary": 17744971,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
-   "id": "jordanHawkins",
-   "name": "Jordan Hawkins",
-   "team": "MEM",
-   "salary": 7021895,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
-   "id": "dAngeloRussell",
-   "name": "D'Angelo Russell",
-   "team": "MEM",
-   "salary": 5969250,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
-   "id": "walterClayton",
-   "name": "Walter Clayton",
-   "team": "MEM",
-   "salary": 4190520,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
-   "id": "coleAnthony",
-   "name": "Cole Anthony",
-   "team": "MEM",
-   "salary": 3700000,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
-   "id": "micahPeavy",
-   "name": "Micah Peavy",
-   "team": "MEM",
-   "salary": 2150917,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
-   "id": "mamadiDiakite",
-   "name": "Mamadi Diakite",
-   "team": "MEM",
-   "salary": 464050,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false
@@ -2345,7 +2165,7 @@
    "min": false
   },
   {
-   "id": "klayThompsonMIA",
+   "id": "klayThompson",
    "name": "Klay Thompson",
    "team": "MIA",
    "salary": 5600000,
@@ -2552,33 +2372,6 @@
    "min": false
   },
   {
-   "id": "damianLillard",
-   "name": "Damian Lillard",
-   "team": "MIL",
-   "salary": 22516603,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
-   "id": "kevinPorterJr",
-   "name": "Kevin Porter Jr.",
-   "team": "MIL",
-   "salary": 5390700,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
-   "id": "vasilijeMicic",
-   "name": "Vasilije Micić",
-   "team": "MIL",
-   "salary": 666667,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
    "id": "anthonyEdwards",
    "name": "Anthony Edwards",
    "team": "MIN",
@@ -2700,15 +2493,6 @@
    "name": "Isaiah Evans",
    "team": "MIN",
    "salary": 1357763,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
-   "id": "johnKonchar",
-   "name": "John Konchar",
-   "team": "MIN",
-   "salary": 2055000,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false
@@ -2844,15 +2628,6 @@
    "name": "Karlo Matković",
    "team": "NOP",
    "salary": 2296271,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
-   "id": "tajGibson",
-   "name": "Taj Gibson",
-   "team": "NOP",
-   "salary": 148828,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false
@@ -3236,7 +3011,7 @@
    "min": true
   },
   {
-   "id": "kevinPorterJrORL",
+   "id": "kevinPorterJr",
    "name": "Kevin Porter Jr.",
    "team": "ORL",
    "salary": 2431769,
@@ -3353,7 +3128,7 @@
    "min": false
   },
   {
-   "id": "kentaviousCaldwellPopePHI",
+   "id": "kentaviousCaldwellPope",
    "name": "Kentavious Caldwell-Pope",
    "team": "PHI",
    "salary": 2449421,
@@ -3506,42 +3281,6 @@
    "min": false
   },
   {
-   "id": "bradleyBealPHX",
-   "name": "Bradley Beal",
-   "team": "PHX",
-   "salary": 19383010,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
-   "id": "nassirLittle",
-   "name": "Nassir Little",
-   "team": "PHX",
-   "salary": 3107143,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
-   "id": "haywoodHighsmith",
-   "name": "Haywood Highsmith",
-   "team": "PHX",
-   "salary": 1000000,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
-   "id": "eJLiddell",
-   "name": "E.J. Liddell",
-   "team": "PHX",
-   "salary": 706898,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
-  },
-  {
    "id": "jaMorant",
    "name": "Ja Morant",
    "team": "POR",
@@ -3596,7 +3335,7 @@
    "min": false
   },
   {
-   "id": "damianLillardPOR",
+   "id": "damianLillard",
    "name": "Damian Lillard",
    "team": "POR",
    "salary": 13398800,
@@ -3666,15 +3405,6 @@
    "tradableOn": 20261215,
    "aloneUntil": 0,
    "min": true
-  },
-  {
-   "id": "didiLouzada",
-   "name": "Didi Louzada",
-   "team": "POR",
-   "salary": 268032,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false
   },
   {
    "id": "zachLaVine",
@@ -4190,15 +3920,6 @@
    "min": false
   },
   {
-   "id": "tonyBradley",
-   "name": "Tony Bradley",
-   "team": "UTA",
-   "salary": 2449421,
-   "tradableOn": 20261230,
-   "aloneUntil": 0,
-   "min": true
-  },
-  {
    "id": "anthonyDavis",
    "name": "Anthony Davis",
    "team": "WAS",
@@ -4331,7 +4052,7 @@
    "https://www.hoopsrumors.com/2026/08/players-who-cant-be-traded-until-january-15-10.html",
    "https://www.hoopsrumors.com/2026/11/special-trade-eligibility-dates-for-2026-27.html"
   ],
-  "hard_caps": "https://jjnba.com/cba/hard-cap/ (updated 2026-12-07); Hoops Rumors disagrees on CLE (1st), MIL and NOP (1st)",
+  "hard_caps": "https://www.hoopsrumors.com/2026/07/nba-teams-with-hard-caps-for-2026-27.html",
   "repeaters": "https://www.hoopsrumors.com/2026/04/projected-nba-taxpayers-for-2025-26-2.html",
   "tax": "https://www.hoopsrumors.com/2024/11/hoops-rumors-glossary-luxury-tax-penalties-4.html",
   "matching": "https://www.hoopsrumors.com/2024/06/hoops-rumors-glossary-traded-player-exception-5.html"

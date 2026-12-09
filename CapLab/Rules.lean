@@ -53,6 +53,15 @@ structure Player where
   minContract : Bool := false
   deriving Repr
 
+/-- Can every incoming salary be covered by ONE outgoing allowance (each allowance may cover
+    several players), without combining two allowances for one player? Combining is what the
+    CBA calls aggregation. Exhaustive search. -/
+def assignAll : List Nat → List Nat → Bool
+  | [], _ => true
+  | x :: xs, caps =>
+    (List.range caps.length).any fun j =>
+      decide (x ≤ caps.getD j 0) && assignAll xs (caps.set j (caps.getD j 0 - x))
+
 /-- One player going to one team. A trade is a list of these. -/
 structure Move where
   player : Player
@@ -73,6 +82,8 @@ structure Side where
   inn     : Nat          -- salary taken in
   innM    : Nat          -- salary taken in that must be matched (minimum contracts excluded)
   nOut    : Nat          -- players sent out
+  outs    : List Nat     -- each outgoing salary
+  insM    : List Nat     -- each incoming salary that must be matched
   hardCap : Option Nat
   deriving Repr
 
@@ -99,8 +110,13 @@ def allowance (S : Season) (s : Side) : Nat :=
 /-- Salary matching (minimum contracts come in under their own exception). -/
 def matchOK (S : Season) (s : Side) : Bool := s.absorbs S || s.innM ≤ s.allowance S
 
-/-- A team that ends a trade above the second apron may not aggregate (combine) salaries. -/
-def aggOK (S : Season) (s : Side) : Bool := !(s.overApron2 S) || s.nOut ≤ 1
+/-- Each incoming player is covered by a single outgoing salary's own allowance. -/
+def fitsAlone (S : Season) (s : Side) : Bool :=
+  assignAll s.insM (s.outs.map fun o => if s.overApron1 S then o else tiered o S.tpeBuffer)
+
+/-- A team that ends a trade above the second apron may not aggregate (combine) salaries:
+    sending several players is fine as long as no incoming player needs two of them. -/
+def aggOK (S : Season) (s : Side) : Bool := !(s.overApron2 S) || s.nOut ≤ 1 || s.fitsAlone S
 
 /-- A hard-capped team may not end above its hard cap. -/
 def hardCapOK (s : Side) : Bool :=
@@ -131,12 +147,14 @@ def side (B : Books) (t : Trade) (team : Team) : Side :=
     inn := takesIn t team
     innM := ((t.filter (fun m => m.dest == team && !m.player.minContract)).map (·.player.salary)).sum
     nOut := (sends t team).length
+    outs := (sends t team).map (·.salary)
+    insM := (t.filter (fun m => m.dest == team && !m.player.minContract)).map (·.player.salary)
     hardCap := B.hardCap team }
 
-/-- Trade eligibility on `today`: the player can be traded at all, and is either
-    allowed to be combined with others or is sent alone. -/
-def eligible (today : Nat) (p : Player) (nOut : Nat) : Bool :=
-  p.tradableOn ≤ today && (p.aloneUntil ≤ today || nOut ≤ 1)
+/-- Trade eligibility on `today`: the player can be traded at all, and if he may not yet be
+    aggregated, either he goes alone or nothing is combined in the trade (`fits`). -/
+def eligible (today : Nat) (p : Player) (nOut : Nat) (fits : Bool := false) : Bool :=
+  p.tradableOn ≤ today && (p.aloneUntil ≤ today || nOut ≤ 1 || fits)
 
 /-- Why a trade fails. -/
 inductive Problem
@@ -161,7 +179,7 @@ def problems (S : Season) (B : Books) (today : Nat) (t : Trade) : List Problem :
     let ps := sends t tm
     ps.flatMap fun p =>
       (if p.tradableOn ≤ today then [] else [.notTradableYet p.name p.tradableOn]) ++
-      (if p.aloneUntil ≤ today || ps.length ≤ 1 then [] else [.mustGoAlone p.name p.aloneUntil])
+      (if p.aloneUntil ≤ today || ps.length ≤ 1 || (side B t tm).fitsAlone S then [] else [.mustGoAlone p.name p.aloneUntil])
   let self := t.filterMap fun m => if m.dest == m.player.team then some (.sentToOwnTeam m.player.name) else none
   let window := if S.deadline < today && today < S.reopen then [Problem.pastDeadline] else []
   let dup := if (t.map (·.player.name)).Nodup then [] else [Problem.duplicatePlayer]
@@ -170,7 +188,7 @@ def problems (S : Season) (B : Books) (today : Nat) (t : Trade) : List Problem :
 /-- A trade is legal on `today` when it breaks no rule. -/
 def legal (S : Season) (B : Books) (today : Nat) (t : Trade) : Bool :=
   (teams t).all (fun tm =>
-      (side B t tm).legal S && (sends t tm).all (fun p => eligible today p (sends t tm).length))
+      (side B t tm).legal S && (sends t tm).all (fun p => eligible today p (sends t tm).length ((side B t tm).fitsAlone S)))
     && t.all (fun m => m.dest != m.player.team)
     && !(S.deadline < today && today < S.reopen)
     && decide (t.map (·.player.name)).Nodup

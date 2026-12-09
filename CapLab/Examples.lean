@@ -19,7 +19,8 @@ theorem mem_sends_of_mem {t : Trade} {m : Move} (hm : m ∈ t) : m.player ∈ se
 /-- A legal trade is legal for every team in it, and every player sent is eligible. -/
 theorem legal_side {S : Season} {B : Books} {today : Nat} {t : Trade} {tm : Team}
     (h : legal S B today t = true) (htm : tm ∈ teams t) :
-    (side B t tm).legal S = true ∧ ∀ p ∈ sends t tm, eligible today p (sends t tm).length = true := by
+    (side B t tm).legal S = true ∧
+      ∀ p ∈ sends t tm, eligible today p (sends t tm).length ((side B t tm).fitsAlone S) = true := by
   simp only [legal, Bool.and_eq_true, List.all_eq_true] at h
   exact h.1.1.1 tm htm
 
@@ -85,14 +86,17 @@ theorem denver_can_combine_salaries_to_get_under :
 theorem denver_ends_under_first_apron :
     (side books denverGetsUnder .DEN).after < season2026.apron1 := by decide +kernel
 
-/-- But any trade that leaves Denver above the second apron can only send one Denver player. -/
-theorem denver_one_salary_if_still_over (t : Trade) (h2 : 2 ≤ (sends t .DEN).length)
-    (hden : Team.DEN ∈ teams t) (hover : season2026.apron2 < (side books t .DEN).after) :
+/-- But in any trade that leaves Denver above the second apron, Denver can't combine
+    salaries: if it sends two or more players and an incoming player needs two of them, the
+    trade is illegal. -/
+theorem denver_no_combining_if_still_over (t : Trade) (h2 : 2 ≤ (sends t .DEN).length)
+    (hden : Team.DEN ∈ teams t) (hover : season2026.apron2 < (side books t .DEN).after)
+    (hfit : (side books t .DEN).fitsAlone season2026 = false) :
     legal season2026 books today t = false := by
   cases hl : legal season2026 books today t
   · rfl
   · have hs := (legal_side hl hden).1
-    have := apron2_no_aggregation season2026 (side books t .DEN) hover (by simp [side]; omega)
+    have := apron2_no_aggregation season2026 (side books t .DEN) hover (by simp [side]; omega) hfit
     rw [this] at hs
     exact absurd hs (by decide)
 
