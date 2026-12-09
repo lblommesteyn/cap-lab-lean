@@ -13,5 +13,5 @@ jobs:
       - name: Regenerate from the pinned engine
         run: |
           node tools/export.mjs site 300
-          git diff --exit-code -- CapLab/Data.lean CapLab/CrossCheck.lean data/
+          git diff --exit-code -- CapLab/Data.lean CapLab/CrossCheck.lean CapLab/MatchCheck.lean data/
       - uses: leanprover/lean-action@v1

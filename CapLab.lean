@@ -4,3 +4,4 @@ import CapLab.Data
 import CapLab.Examples
 import CapLab.CrossCheck
 import CapLab.Fixtures
+import CapLab.MatchCheck

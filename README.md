@@ -16,6 +16,7 @@ This is the formal core of **[Cap Lab](https://lblommesteyn.github.io/cap-lab/)*
 | [`CapLab/Examples.lean`](CapLab/Examples.lean) | Real trades and claims about the league on Dec 8, 2026. |
 | [`CapLab/Data.lean`](CapLab/Data.lean) | Generated: all 30 payrolls, 25 hard caps, 435 player contracts (waived contracts excluded) and the trade restrictions. |
 | [`CapLab/CrossCheck.lean`](CapLab/CrossCheck.lean) | Generated: 300 trades judged by the website's engine (about 30% built near the matching boundary, spread over six dates from Dec 8 to after the Finals). The file only compiles if Lean reaches the same verdict on every one. This shows agreement, not correctness; that's what the fixtures are for. |
+| [`CapLab/MatchCheck.lean`](CapLab/MatchCheck.lean) | Generated: 200 random salary-matching problems (exact-dollar boundaries, minimum contracts, every combination of limits) judged by the website's fast partition search. Lean's own `matchable` must reach the same verdict on each. |
 | [`site/`](site) | The pinned copy of the website's engine and data that CI regenerates the two generated files from. |
 
 ## Proved
@@ -89,6 +90,13 @@ A fourth audit (Dec 8) found these, now fixed:
 - **Testing:** a differential test compares the website's fast matching search with a brute-force transcription of the Lean spec on thousands of random cases (exact-dollar boundaries, minimum contracts, every combination of limits) on every deploy.
 
 The website's get-under search is now labelled a heuristic: every deal it shows is legal, but its pruning can miss the cheapest.
+
+A fifth audit (Dec 8) found these, now fixed:
+
+- **The website's whole-trade validator** accepted a one-team "trade", a player sent to nobody, and a team that doesn't exist. A trade now needs two or more real teams, every team listing who it gets, and every player going to exactly one other team; single-team what-ifs use a separate mode.
+- **z3's search** moved its lower bound on a timeout as well as on a proof, which could wrongly rule out deals. Now only a proof moves it, and a timeout ends the search as unproven. Outgoing players can also be left out of every matching group, as in Lean.
+
+Testing is now three-way: the website's matching search against a brute-force copy of the Lean spec (thousands of cases on every deploy), against Lean itself (`MatchCheck.lean`), and the z3 encoding against the engine (random trades on every deploy).
 
 Found another? Open an issue.
 
