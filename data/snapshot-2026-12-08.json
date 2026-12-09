@@ -12,181 +12,211 @@
    "payroll": 196261991,
    "apronPayroll": 196261991,
    "hardCap": 209015000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "BOS": {
    "payroll": 198722406,
    "apronPayroll": 198722406,
    "hardCap": 209015000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "BKN": {
    "payroll": 160056358,
    "apronPayroll": 160056358,
    "hardCap": null,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "CHA": {
    "payroll": 171530614,
    "apronPayroll": 171530614,
    "hardCap": 209015000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "CHI": {
    "payroll": 163000867,
    "apronPayroll": 163000867,
    "hardCap": 209015000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "CLE": {
    "payroll": 207150518,
    "apronPayroll": 207150518,
    "hardCap": 209015000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "DAL": {
    "payroll": 180405778,
    "apronPayroll": 180405778,
    "hardCap": 209015000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "DEN": {
    "payroll": 221909933,
    "apronPayroll": 221909933,
    "hardCap": null,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "DET": {
    "payroll": 194498178,
    "apronPayroll": 194498178,
    "hardCap": 209015000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "GSW": {
    "payroll": 220838432,
    "apronPayroll": 220838432,
    "hardCap": 221686000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": true
   },
   "HOU": {
    "payroll": 200413923,
    "apronPayroll": 200413923,
    "hardCap": 221686000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": true
   },
   "IND": {
    "payroll": 206299934,
    "apronPayroll": 206299934,
    "hardCap": 209015000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "LAC": {
    "payroll": 188531313,
    "apronPayroll": 188531313,
    "hardCap": 209015000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "LAL": {
    "payroll": 200897322,
    "apronPayroll": 200897322,
    "hardCap": 209015000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "MEM": {
    "payroll": 161792655,
    "apronPayroll": 161792655,
    "hardCap": 209015000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "MIA": {
    "payroll": 206622878,
    "apronPayroll": 206622878,
    "hardCap": 209015000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "MIL": {
    "payroll": 192348473,
    "apronPayroll": 192348473,
    "hardCap": 209015000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "MIN": {
    "payroll": 213272416,
    "apronPayroll": 213272416,
    "hardCap": 221686000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "NOP": {
    "payroll": 196525927,
    "apronPayroll": 196525927,
    "hardCap": 209015000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "NYK": {
    "payroll": 218412232,
    "apronPayroll": 218412232,
    "hardCap": null,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "OKC": {
    "payroll": 214279492,
    "apronPayroll": 214279492,
    "hardCap": null,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "ORL": {
    "payroll": 217865321,
    "apronPayroll": 217865321,
    "hardCap": null,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "PHI": {
    "payroll": 207186472,
    "apronPayroll": 207186472,
    "hardCap": 209015000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "PHX": {
    "payroll": 216225506,
    "apronPayroll": 216225506,
    "hardCap": 221686000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "POR": {
    "payroll": 192092673,
    "apronPayroll": 192092673,
    "hardCap": 209015000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "SAC": {
    "payroll": 200483645,
    "apronPayroll": 200483645,
    "hardCap": 209015000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "SAS": {
    "payroll": 198279967,
    "apronPayroll": 198279967,
    "hardCap": 209015000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "TOR": {
    "payroll": 196662636,
    "apronPayroll": 196662636,
    "hardCap": 209015000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "UTA": {
    "payroll": 180515680,
    "apronPayroll": 180515680,
    "hardCap": 209015000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   },
   "WAS": {
    "payroll": 192013104,
    "apronPayroll": 192013104,
    "hardCap": 209015000,
-   "seasonOver": 20270624
+   "seasonOver": 20270624,
+   "taxpayerMLE": false
   }
  },
  "players": [
@@ -4985,6 +5015,7 @@
   "hard_caps": "https://www.hoopsrumors.com/2026/07/nba-teams-with-hard-caps-for-2026-27.html",
   "repeaters": "https://www.hoopsrumors.com/2026/04/projected-nba-taxpayers-for-2025-26-2.html",
   "tax": "https://www.hoopsrumors.com/2024/11/hoops-rumors-glossary-luxury-tax-penalties-4.html",
-  "matching": "https://www.hoopsrumors.com/2024/06/hoops-rumors-glossary-traded-player-exception-5.html"
+  "matching": "https://www.hoopsrumors.com/2024/06/hoops-rumors-glossary-traded-player-exception-5.html",
+  "taxpayer_mle": "https://www.hoopsrumors.com/2026/07/nba-teams-with-hard-caps-for-2026-27.html (July 10: GSW signed De'Anthony Melton, HOU signed Marcus Smart with the taxpayer MLE)"
  }
 }

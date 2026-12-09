@@ -606,5 +606,36 @@ def books : Books where
     | .TOR => 20270624
     | .UTA => 20270624
     | .WAS => 20270624
+  taxpayerMLE
+    | .ATL => false
+    | .BOS => false
+    | .BKN => false
+    | .CHA => false
+    | .CHI => false
+    | .CLE => false
+    | .DAL => false
+    | .DEN => false
+    | .DET => false
+    | .GSW => true
+    | .HOU => true
+    | .IND => false
+    | .LAC => false
+    | .LAL => false
+    | .MEM => false
+    | .MIA => false
+    | .MIL => false
+    | .MIN => false
+    | .NOP => false
+    | .NYK => false
+    | .OKC => false
+    | .ORL => false
+    | .PHI => false
+    | .PHX => false
+    | .POR => false
+    | .SAC => false
+    | .SAS => false
+    | .TOR => false
+    | .UTA => false
+    | .WAS => false
 
 end CapLab.Data

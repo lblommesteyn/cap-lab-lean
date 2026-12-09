@@ -208,14 +208,14 @@ theorem inn_le_out (S : Season) (tm : Team) (s : Side) (h1 : s.overApron1 S = tr
     every side built by `side`), and no minimum contracts come in (`hmin`). -/
 theorem over_apron1_cannot_add_salary (S : Season) (tm : Team) (s : Side)
     (hcap : S.cap + S.roomCushion ≤ S.apron1) (hover : S.apron1 < s.beforeApron) (hsame : s.beforeApron = s.before)
-    (hout : s.out ≤ s.before) (hsum : (s.outs.map (·.salary)).sum = s.out) (hin : (s.ins.map (·.salary)).sum = s.inn) (hmin : ∀ x ∈ s.ins, x.minOK = false)
+    (hout : s.out ≤ s.before) (hsum : (s.outs.map (·.salary)).sum = s.out) (hin : (s.ins.map (·.salary)).sum = s.inn) (hmin : ∀ x ∈ s.ins, x.minOK = false) (hroom : s.roomIn = s.inn)
     (hm : matchProblems S tm s = []) : s.after ≤ s.before := by
   by_cases h : S.apron1 < s.afterApron
   · -- still over after the trade: 100% matching in every group
     have h1 : s.overApron1 S = true := by simp [overApron1, h]
     have hna : s.absorbs S = false := by
       unfold afterApron at h
-      unfold absorbs after
+      unfold absorbs
       simp only [decide_eq_false_iff_not]
       omega
     have := inn_le_out S tm s h1 hna hsum hin hmin hm
@@ -230,14 +230,14 @@ theorem over_apron1_cannot_add_salary (S : Season) (tm : Team) (s : Side)
 theorem hard_cap_never_crossed (S : Season) (tm : Team) (s : Side) (line : Nat)
     (hcap : S.cap + S.roomCushion ≤ S.apron1) (hline : S.apron1 ≤ line) (hsame : s.beforeApron = s.before)
     (hstart : s.beforeApron ≤ line) (hout : s.out ≤ s.before)
-    (hsum : (s.outs.map (·.salary)).sum = s.out) (hin : (s.ins.map (·.salary)).sum = s.inn) (hmin : ∀ x ∈ s.ins, x.minOK = false)
+    (hsum : (s.outs.map (·.salary)).sum = s.out) (hin : (s.ins.map (·.salary)).sum = s.inn) (hmin : ∀ x ∈ s.ins, x.minOK = false) (hroom : s.roomIn = s.inn)
     (hm : matchProblems S tm s = []) : s.afterApron ≤ line := by
   by_cases h : s.afterApron ≤ S.apron1
   · omega
   · have h1 : s.overApron1 S = true := by simp [overApron1]; omega
     have hna : s.absorbs S = false := by
       unfold afterApron at h
-      unfold absorbs after
+      unfold absorbs
       simp only [decide_eq_false_iff_not]
       omega
     have := inn_le_out S tm s h1 hna hsum hin hmin hm
@@ -248,17 +248,17 @@ theorem hard_cap_never_crossed (S : Season) (tm : Team) (s : Side) (line : Nat)
 theorem hard_cap_check_redundant (S : Season) (tm : Team) (s : Side) (line : Nat)
     (hcap : S.cap + S.roomCushion ≤ S.apron1) (hline : S.apron1 ≤ line) (hsame : s.beforeApron = s.before)
     (hstart : s.beforeApron ≤ line) (hout : s.out ≤ s.before)
-    (hsum : (s.outs.map (·.salary)).sum = s.out) (hin : (s.ins.map (·.salary)).sum = s.inn) (hmin : ∀ x ∈ s.ins, x.minOK = false)
+    (hsum : (s.outs.map (·.salary)).sum = s.out) (hin : (s.ins.map (·.salary)).sum = s.inn) (hmin : ∀ x ∈ s.ins, x.minOK = false) (hroom : s.roomIn = s.inn)
     (hc : s.hardCap = some line) (hm : matchProblems S tm s = []) : s.hardCapOK = true := by
-  have := hard_cap_never_crossed S tm s line hcap hline hsame hstart hout hsum hin hmin hm
+  have := hard_cap_never_crossed S tm s line hcap hline hsame hstart hout hsum hin hmin hroom hm
   simp [hardCapOK, hc, this]
 
 /-- A side over the first apron before the trade takes in no more than it sends. -/
 theorem over_inn_le_out (S : Season) (tm : Team) (s : Side)
     (hcap : S.cap + S.roomCushion ≤ S.apron1) (hover : S.apron1 < s.beforeApron) (hsame : s.beforeApron = s.before)
-    (hout : s.out ≤ s.before) (hsum : (s.outs.map (·.salary)).sum = s.out) (hin : (s.ins.map (·.salary)).sum = s.inn) (hmin : ∀ x ∈ s.ins, x.minOK = false)
+    (hout : s.out ≤ s.before) (hsum : (s.outs.map (·.salary)).sum = s.out) (hin : (s.ins.map (·.salary)).sum = s.inn) (hmin : ∀ x ∈ s.ins, x.minOK = false) (hroom : s.roomIn = s.inn)
     (hm : matchProblems S tm s = []) : s.inn ≤ s.out := by
-  have := over_apron1_cannot_add_salary S tm s hcap hover hsame hout hsum hin hmin hm
+  have := over_apron1_cannot_add_salary S tm s hcap hover hsame hout hsum hin hmin hroom hm
   unfold after at this; omega
 
 /-- **Two teams over the first apron can only trade if the salaries match to the dollar**
@@ -273,9 +273,10 @@ theorem over_apron_trades_match_exactly (S : Season) (ta tb : Team) (a b : Side)
     (hua : (a.outs.map (·.salary)).sum = a.out) (hub : (b.outs.map (·.salary)).sum = b.out)
     (hia : (a.ins.map (·.salary)).sum = a.inn) (hib : (b.ins.map (·.salary)).sum = b.inn)
     (hma : ∀ x ∈ a.ins, x.minOK = false) (hmb : ∀ x ∈ b.ins, x.minOK = false)
+    (hra : a.roomIn = a.inn) (hrb : b.roomIn = b.inn)
     (ma : matchProblems S ta a = []) (mb : matchProblems S tb b = []) : a.out = b.out := by
-  have := over_inn_le_out S ta a hcap ha hsa hao hua hia hma ma
-  have := over_inn_le_out S tb b hcap hb hsb hbo hub hib hmb mb
+  have := over_inn_le_out S ta a hcap ha hsa hao hua hia hma hra ma
+  have := over_inn_le_out S tb b hcap hb hsb hbo hub hib hmb hrb mb
   omega
 
 /-- A team that would end a trade above the second apron can't aggregate: if the trade has

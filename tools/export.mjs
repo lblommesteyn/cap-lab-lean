@@ -35,7 +35,7 @@ for (const t of TEAMS) for (const p of R[t]) {
 }
 if (new Set(players.map((p) => p.id)).size !== players.length) throw new Error("duplicate player ids");
 const books = Object.fromEntries(TEAMS.map((t) => [t, { payroll: Math.round(E.teamSalary(t)), apronPayroll: Math.round(E.apronSalary(t)),
-  hardCap: E.hardCapLine(t) ?? null, seasonOver: ymd(E.seasonOver(t)) }]));
+  hardCap: E.hardCapLine(t) ?? null, seasonOver: ymd(E.seasonOver(t)), taxpayerMLE: E.usedTaxpayerMLE(t) }]));
 fs.mkdirSync("data", { recursive: true });
 fs.writeFileSync(`data/snapshot-${TODAY}.json`, JSON.stringify({ season: "2026-27", asOf: TODAY, season_lines: { cap: E.S.cap, tax: E.S.tax, apron1: E.S.apron1, apron2: E.S.apron2 }, books,
   players: players.map(({ ref, ident, ...p }) => p), sources: RULES.sources }, null, 1));
@@ -69,6 +69,8 @@ ${TEAMS.map((t) => `    | .${t} => ${books[t].apronPayroll}`).join("\n")}
 ${TEAMS.map((t) => `    | .${t} => ${books[t].hardCap ? `some ${books[t].hardCap}` : "none"}`).join("\n")}
   seasonOver
 ${TEAMS.map((t) => `    | .${t} => ${books[t].seasonOver}`).join("\n")}
+  taxpayerMLE
+${TEAMS.map((t) => `    | .${t} => ${books[t].taxpayerMLE}`).join("\n")}
 
 end CapLab.Data
 `;

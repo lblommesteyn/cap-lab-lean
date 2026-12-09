@@ -88,6 +88,8 @@ structure Books where
   apronPayroll  : Team → Nat
   hardCap       : Team → Option Nat
   seasonOver    : Team → Nat
+  /-- Signed someone with the taxpayer MLE this season: no expanded matching (2(e)(2)(iii)(B)). -/
+  taxpayerMLE   : Team → Bool
 
 /-! ## Salary matching, group by group
 
@@ -180,6 +182,8 @@ structure Side where
   inn         : Nat          -- salary taken in
   outs        : List Out     -- each outgoing player
   ins         : List In      -- each incoming player
+  roomIn      : Nat          -- incoming salary cap room must cover (minimum contracts can use 6(i))
+  expandedOK  : Bool         -- may use the expanded exception (didn't use the taxpayer MLE)
   hardCap     : Option Nat
   minRuleOn   : Bool         -- 6(j)(4)(ii) applies today
   deriving Repr
@@ -196,12 +200,15 @@ def overApron1 (S : Season) (s : Side) : Bool := S.apron1 < s.afterApron
 /-- Above the second apron after the trade. -/
 def overApron2 (S : Season) (s : Side) : Bool := S.apron2 < s.afterApron
 
-/-- Ends the trade at most $250K over the cap: it fits in cap room, no matching needed. -/
-def absorbs (S : Season) (s : Side) : Bool := s.after ≤ S.cap + S.roomCushion
+/-- Cap room (6(j)(1)(v)): what it takes in, minimum contracts aside, fits in room + $250K.
+    Minimum contracts can come in on top under the minimum exception (6(i)), which
+    6(j)(1)(v) doesn't rule out combining with room. -/
+def absorbs (S : Season) (s : Side) : Bool := s.before - s.out + s.roomIn ≤ S.cap + S.roomCushion
 
-/-- A group's allowance: 100% once over the first apron (6(j)(3)), the tiered amount otherwise. -/
+/-- A group's allowance: 100% once over the first apron (6(j)(3)); otherwise the expanded
+    amount, or 100% + $250K for a team that used the taxpayer MLE and so can't use it. -/
 def allow (S : Season) (s : Side) (o : Nat) : Nat :=
-  if s.overApron1 S then o else tiered o S.tpeBuffer
+  if s.overApron1 S then o else if s.expandedOK then tiered o S.tpeBuffer else o + 250000
 
 /-- The restrictions, added one at a time so a failure names the rule that blocks it. -/
 def rules0 (S : Season) (s : Side) : MatchRules := { allow := s.allow S }
@@ -241,6 +248,8 @@ def side (S : Season) (B : Books) (today : Nat) (t : Trade) (team : Team) : Side
     outs := (sends t team).map fun p =>
       { name := p.name, salary := p.salary, until_ := p.aloneUntil, noagg := noaggToday S today p, ms := p.minSalary }
     ins := (gets t team).map fun p => { salary := p.salary, minOK := p.minContract }
+    roomIn := (((gets t team).filter (!·.minContract)).map (·.salary)).sum
+    expandedOK := !B.taxpayerMLE team
     hardCap := B.hardCap team
     minRuleOn := !(decide (S.minAggOpen ≤ today) && decide (today ≤ S.deadline)) }
 

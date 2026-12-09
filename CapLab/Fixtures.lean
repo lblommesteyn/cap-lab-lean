@@ -28,6 +28,11 @@ def b19 := pl 13 "B19" .BKN 19000000
 def d1 := pl 11 "D1" .DEN 10000000
 def d2 := pl 12 "D2" .DEN 10000000
 def n1 := pl 14 "N1" .NYK 10000000
+def h30 := pl 30 "H30" .HOU 30000000
+def k30 := pl 31 "K30+250K" .BKN 30250000
+def k30plus := pl 32 "K30+250K+1" .BKN 30250001
+def w4 := pl 33 "W4" .ATL 4000000
+def w1m : Player := { id := 34, name := "W1m", team := .ATL, salary := 1357763, minSalary := true, minContract := true }
 def x40 := pl 20 "X40" .NYK 40000000
 def y20 : Player := { id := 21, name := "Y20", team := .NYK, salary := 20000000, aloneUntil := 20270108 }
 def p26 := pl 22 "P26" .BKN 26000000
@@ -38,18 +43,21 @@ def e2m : Player := { id := 26, name := "E2m", team := .BKN, salary := 1357763, 
 
 def fbooks : Books where
   roster
-    | .ATL => [a1, a2, c3, m1, m2, r1, e1]
-    | .BKN => [b1, b2, b9, b10, b10plus, b15, b19, p26, q24, b13, e1m, e2m]
+    | .ATL => [a1, a2, c3, m1, m2, r1, e1, w4, w1m]
+    | .BKN => [b1, b2, b9, b10, b10plus, b15, b19, p26, q24, b13, e1m, e2m, k30, k30plus]
     | .DEN => [d1, d2]
     | .NYK => [n1, x40, y20]
+    | .HOU => [h30]
     | _ => []
   payroll
-    | .ATL => 180000000 | .BKN => 100000000 | .DEN => 230000000 | .NYK => 215000000 | _ => 150000000
+    | .ATL => 180000000 | .BKN => 100000000 | .DEN => 230000000 | .NYK => 215000000 | .HOU => 195000000 | .CHA => 160000000 | _ => 150000000
   apronPayroll
-    | .ATL => 180000000 | .BKN => 100000000 | .DEN => 230000000 | .NYK => 215000000 | _ => 150000000
+    | .ATL => 180000000 | .BKN => 100000000 | .DEN => 230000000 | .NYK => 215000000 | .HOU => 195000000 | .CHA => 160000000 | _ => 150000000
   hardCap _ := none
   seasonOver
     | .ATL => 20270412 | .BKN => 20270412 | _ => 20270624
+  taxpayerMLE
+    | .HOU => true | _ => false
 
 def S := season2026
 def dec8 := 20261208
@@ -106,6 +114,20 @@ example : legal S fbooks dec8 [⟨x40, .BKN⟩, ⟨y20, .BKN⟩, ⟨p26, .NYK⟩
     group would be three for one and break 6(j)(4)(ii) on Dec 8; taking all three in the
     traded player exception makes it three for three. Legal. -/
 example : legal S fbooks dec8 [⟨m1, .BKN⟩, ⟨m2, .BKN⟩, ⟨c3, .BKN⟩, ⟨b13, .ATL⟩, ⟨e1m, .ATL⟩, ⟨e2m, .ATL⟩] = true := by decide
+
+/-! ### 2(e)(2)(iii)(B): a team that used the taxpayer MLE can't use expanded matching -/
+
+/-- Houston ($195M, under the first apron) used the taxpayer MLE, so a $30M player brings back
+    at most 100% + $250K, not the expanded $39,096,000. -/
+example : legal S fbooks dec8 [⟨h30, .BKN⟩, ⟨k30, .HOU⟩] = true := by decide
+example : problems S fbooks dec8 [⟨h30, .BKN⟩, ⟨k30plus, .HOU⟩] = [.salaryMatching .HOU] := by decide
+
+/-! ### 6(j)(1)(v) with 6(i): cap room plus the minimum exception -/
+
+/-- Charlotte ($160M) has $4,961,000 of room plus $250K. It absorbs a $4M player into room and
+    a rookie-minimum player under the minimum exception, ending at $165,357,763, over the cap
+    and the room allowance. Legal: room covers only the $4M player. -/
+example : legal S fbooks dec8 [⟨w4, .CHA⟩, ⟨w1m, .CHA⟩] = true := by decide
 
 /-! ### The calendar: the deadline, each team's season, and 8(c) -/
 
