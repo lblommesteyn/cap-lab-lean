@@ -98,6 +98,10 @@ A fifth audit (Dec 8) found these, now fixed:
 
 Testing is now three-way: the website's matching search against a brute-force copy of the Lean spec (thousands of cases on every deploy), against Lean itself (`MatchCheck.lean`), and the z3 encoding against the engine (random trades on every deploy).
 
+A sixth audit (Dec 8) judged this ready to publish as a bounded formalization of salary matching, and found small gaps, now fixed: the website rejects hostile team codes (e.g. `toString`) and impossible dates instead of crashing or accepting them; the z3 agreement test fails on a timeout or solver error instead of counting it as agreement, and z3 is now required (the website repo's CI installs it and runs every test); and z3's "best deal for you" is confirmed by asking for a strictly better one and getting a proof that none exists.
+
+The natural next step it suggests, and the biggest gap left: modelling how each trade changes the league (rosters, payrolls, hard caps, exceptions used, new trade restrictions), so whole sequences of moves can be checked, not just single trades.
+
 Found another? Open an issue.
 
 ## Data
