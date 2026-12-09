@@ -27,7 +27,7 @@ const players = [];
 for (const t of TEAMS) for (const p of R[t]) {
   const r = RULES.restrict[t + "|" + p.player];
   players.push({ id: ident(p.player, t), name: p.player, team: t, salary: Math.round(p.salary),
-    tradableOn: r && r.kind === "ban" ? ymd(r.until) : 0, aloneUntil: r && r.kind === "noagg" ? ymd(r.until) : 0 });
+    tradableOn: r && r.kind === "ban" ? ymd(r.until) : 0, aloneUntil: r && r.kind === "noagg" ? ymd(r.until) : 0, min: !!p.min });
 }
 const books = Object.fromEntries(TEAMS.map((t) => [t, { payroll: Math.round(E.teamSalary(t)), hardCap: E.hardCapLine(t) ?? null }]));
 fs.mkdirSync("data", { recursive: true });
@@ -54,21 +54,23 @@ ${TEAMS.map((t) => `    | .${t} => ${books[t].hardCap ? `some ${books[t].hardCap
 
 `;
 for (const p of players)
-  lean += `def ${p.id} : Player := { name := ${q(p.name)}, team := .${p.team}, salary := ${p.salary}${p.tradableOn ? `, tradableOn := ${p.tradableOn}` : ""}${p.aloneUntil ? `, aloneUntil := ${p.aloneUntil}` : ""} }\n`;
+  lean += `def ${p.id} : Player := { name := ${q(p.name)}, team := .${p.team}, salary := ${p.salary}${p.tradableOn ? `, tradableOn := ${p.tradableOn}` : ""}${p.aloneUntil ? `, aloneUntil := ${p.aloneUntil}` : ""}${p.min ? ", minContract := true" : ""} }\n`;
 lean += `\n/-- Every team's roster. -/\ndef roster : Team → List Player\n${TEAMS.map((t) => `  | .${t} => [${players.filter((p) => p.team === t).map((p) => p.id).join(", ")}]`).join("\n")}\n\nend CapLab.Data\n`;
 fs.writeFileSync("CapLab/Data.lean", lean);
 
 // ---------- cross-check cases ----------
-let seed = 20261208; const rnd = () => ((seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648);
+// mulberry32: a 32-bit PRNG with integer math (the old LCG overflowed float precision and cycled)
+let seed = 20261208 >>> 0;
+const rnd = () => { seed = (seed + 0x6D2B79F5) >>> 0; let t = seed; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
 const pick = (a) => a[Math.floor(rnd() * a.length)];
 const byTeam = (t) => players.filter((p) => p.team === t);
 const engineLegal = (moves) => {
   const ts = [...new Set(moves.flatMap((m) => [m.p.team, m.dest]))];
   const sides = ts.map((t) => ({ abbr: t, outgoing: moves.filter((m) => m.p.team === t).map((m) => ({ player: m.p.name, salary: m.p.salary })),
-    incomingTotal: moves.filter((m) => m.dest === t).reduce((a, m) => a + m.p.salary, 0) }));
+    incoming: moves.filter((m) => m.dest === t).map((m) => ({ player: m.p.name, salary: m.p.salary, min: m.p.min })) }));
   return E.validateTrade(sides).legal;
 };
-const cases = []; let legalCount = 0;
+const cases = []; let legalCount = 0; const seen = new Set();
 while (cases.length < N) {
   const three = rnd() < 0.25;
   const ts = [pick(TEAMS)]; while (ts.length < (three ? 3 : 2)) { const t = pick(TEAMS); if (!ts.includes(t)) ts.push(t); }
@@ -81,6 +83,9 @@ while (cases.length < N) {
   // keep a healthy mix of legal and illegal trades
   const legal = engineLegal(moves);
   if (!legal && legalCount < cases.length / 2 && rnd() < 0.85) continue;
+  const sig = moves.map((m) => m.p.id + '>' + m.dest).sort().join(',');
+  if (seen.has(sig)) continue;
+  seen.add(sig);
   if (legal) legalCount++;
   cases.push({ moves, legal });
 }

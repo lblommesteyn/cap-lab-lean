@@ -20,19 +20,24 @@ structure Season where
   tax    : Nat
   apron1 : Nat
   apron2 : Nat
+  /-- A team may end a trade this far over the cap and still use cap room (no matching). -/
+  roomCushion : Nat := 250000
+  /-- Buffer in the middle matching formula: $7.5M in 2023-24, grown with the cap. -/
+  tpeBuffer : Nat := 9096000
+  /-- Trades are not allowed after the deadline until the end of the Finals. -/
+  deadline : Nat := 20270211
+  reopen   : Nat := 20270625
   deriving Repr
 
 /-- 2026-27: salary cap, luxury tax, first and second apron. -/
 def season2026 : Season :=
   { cap := 164961000, tax := 200428000, apron1 := 209015000, apron2 := 221686000 }
 
-/-- Salary matching for a team below the first apron (CBA Art. VII §8(e)), 2026-27 breakpoints:
-    up to $9.1M sent, take back 200% + $250K; up to $35.2M, what you send + $9.1M;
-    above that, 125% + $250K. -/
-def tiered (out : Nat) : Nat :=
-  if out ≤ 9100000 then 2 * out + 250000
-  else if out ≤ 35200000 then out + 9100000
-  else out * 5 / 4 + 250000
+/-- Salary matching for a team that ends a trade below the first apron (CBA Art. VII §8(e)):
+    the greater of (a) the lesser of 200% of outgoing + $250K and outgoing + the buffer
+    ($7.5M indexed to the cap, $9,096,000 in 2026-27), and (b) 125% of outgoing + $250K. -/
+def tiered (out : Nat) (buffer : Nat := 9096000) : Nat :=
+  max (min (2 * out + 250000) (out + buffer)) (out * 5 / 4 + 250000)
 
 /-- A player under contract. -/
 structure Player where
@@ -43,6 +48,9 @@ structure Player where
   tradableOn : Nat := 0
   /-- May not be combined with other salaries before this date (recently acquired players). -/
   aloneUntil : Nat := 0
+  /-- On a minimum contract of two years or fewer: can be acquired with the minimum-salary
+      exception, without salary matching. -/
+  minContract : Bool := false
   deriving Repr
 
 /-- One player going to one team. A trade is a list of these. -/
@@ -63,6 +71,7 @@ structure Side where
   before  : Nat          -- cap salary before the trade
   out     : Nat          -- salary sent out
   inn     : Nat          -- salary taken in
+  innM    : Nat          -- salary taken in that must be matched (minimum contracts excluded)
   nOut    : Nat          -- players sent out
   hardCap : Option Nat
   deriving Repr
@@ -79,16 +88,16 @@ def overApron1 (S : Season) (s : Side) : Bool := S.apron1 < s.before || S.apron1
     it below the apron (and is then hard-capped there). -/
 def overApron2 (S : Season) (s : Side) : Bool := S.apron2 < s.after
 
-/-- Ends the trade under the cap: the salary fits in cap room, no matching needed. -/
-def absorbs (S : Season) (s : Side) : Bool := s.after ≤ S.cap
+/-- Ends the trade at most $250K over the cap: it fits in cap room, no matching needed. -/
+def absorbs (S : Season) (s : Side) : Bool := s.after ≤ S.cap + S.roomCushion
 
 /-- Most salary this team may take back: 100% of what it sends once it is at the
     first apron (CBA Art. VII §8(e)(2)), the tiered amount otherwise. -/
 def allowance (S : Season) (s : Side) : Nat :=
-  if s.overApron1 S then s.out else tiered s.out
+  if s.overApron1 S then s.out else tiered s.out S.tpeBuffer
 
-/-- Salary matching. -/
-def matchOK (S : Season) (s : Side) : Bool := s.absorbs S || s.inn ≤ s.allowance S
+/-- Salary matching (minimum contracts come in under their own exception). -/
+def matchOK (S : Season) (s : Side) : Bool := s.absorbs S || s.innM ≤ s.allowance S
 
 /-- A team that ends a trade above the second apron may not aggregate (combine) salaries. -/
 def aggOK (S : Season) (s : Side) : Bool := !(s.overApron2 S) || s.nOut ≤ 1
@@ -120,6 +129,7 @@ def side (B : Books) (t : Trade) (team : Team) : Side :=
   { before := B.payroll team
     out := ((sends t team).map (·.salary)).sum
     inn := takesIn t team
+    innM := ((t.filter (fun m => m.dest == team && !m.player.minContract)).map (·.player.salary)).sum
     nOut := (sends t team).length
     hardCap := B.hardCap team }
 
@@ -136,6 +146,8 @@ inductive Problem
   | notTradableYet (player : String) (from_ : Nat)
   | mustGoAlone (player : String) (until_ : Nat)
   | sentToOwnTeam (player : String)
+  | pastDeadline
+  | duplicatePlayer
   deriving Repr, DecidableEq
 
 /-- Every rule a trade breaks on `today` (empty = legal). -/
@@ -151,12 +163,16 @@ def problems (S : Season) (B : Books) (today : Nat) (t : Trade) : List Problem :
       (if p.tradableOn ≤ today then [] else [.notTradableYet p.name p.tradableOn]) ++
       (if p.aloneUntil ≤ today || ps.length ≤ 1 then [] else [.mustGoAlone p.name p.aloneUntil])
   let self := t.filterMap fun m => if m.dest == m.player.team then some (.sentToOwnTeam m.player.name) else none
-  cap ++ dates ++ self
+  let window := if S.deadline < today && today < S.reopen then [Problem.pastDeadline] else []
+  let dup := if (t.map (·.player.name)).Nodup then [] else [Problem.duplicatePlayer]
+  cap ++ dates ++ self ++ window ++ dup
 
 /-- A trade is legal on `today` when it breaks no rule. -/
 def legal (S : Season) (B : Books) (today : Nat) (t : Trade) : Bool :=
   (teams t).all (fun tm =>
       (side B t tm).legal S && (sends t tm).all (fun p => eligible today p (sends t tm).length))
     && t.all (fun m => m.dest != m.player.team)
+    && !(S.deadline < today && today < S.reopen)
+    && decide (t.map (·.player.name)).Nodup
 
 end CapLab

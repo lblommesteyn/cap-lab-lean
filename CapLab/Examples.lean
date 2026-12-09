@@ -21,7 +21,7 @@ theorem legal_side {S : Season} {B : Books} {today : Nat} {t : Trade} {tm : Team
     (h : legal S B today t = true) (htm : tm ∈ teams t) :
     (side B t tm).legal S = true ∧ ∀ p ∈ sends t tm, eligible today p (sends t tm).length = true := by
   simp only [legal, Bool.and_eq_true, List.all_eq_true] at h
-  exact h.1 tm htm
+  exact h.1.1.1 tm htm
 
 /-- **Any** trade that includes a player before his trade date is illegal,
     whatever else is in it and wherever he is going. -/

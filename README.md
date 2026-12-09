@@ -10,20 +10,20 @@ This is the formal core of **[Cap Lab](https://lblommesteyn.github.io/cap-lab/)*
 
 | File | What it is |
 |---|---|
-| [`CapLab/Rules.lean`](CapLab/Rules.lean) | The rules: salary matching with the 2026-27 tiers, cap-room absorption, the first-apron 100% rule, the second-apron aggregation ban, hard caps, trade-eligibility dates and the no-aggregation window for recently acquired players. `legal` decides a trade; `problems` lists every rule it breaks. |
+| [`CapLab/Rules.lean`](CapLab/Rules.lean) | The rules: salary matching, cap-room absorption (with the $250K cushion), the minimum-salary exception, the first-apron 100% rule, the second-apron aggregation ban (judged after the trade), hard caps, trade-eligibility dates, the no-aggregation window for recently acquired players and the trade deadline. `legal` decides a trade; `problems` lists every rule it breaks. |
 | [`CapLab/Theorems.lean`](CapLab/Theorems.lean) | Proofs about the rules themselves, for every possible trade. |
 | [`CapLab/Examples.lean`](CapLab/Examples.lean) | Real trades and claims about the league on Dec 8, 2026. |
 | [`CapLab/Data.lean`](CapLab/Data.lean) | Generated: all 30 payrolls, 23 hard caps, 466 contracts and 118 trade restrictions. |
-| [`CapLab/CrossCheck.lean`](CapLab/CrossCheck.lean) | Generated: 300 random trades judged by the website's engine. The file only compiles if Lean's rules reach the same verdict on every one. |
+| [`CapLab/CrossCheck.lean`](CapLab/CrossCheck.lean) | Generated: 300 distinct random trades judged by the website's engine. The file only compiles if Lean's rules reach the same verdict on every one. |
 
 ## Proved
 
 **About the rules** (for every trade, not just the ones we tried):
 
-- **The matching rule has cliffs.** Sending $9,100,000 lets a team below the apron take back $18,450,000. Sending one dollar more allows only $18,200,001. Same at $35.2M (by $50,000). So "send more, take back more" is false (`matching_not_monotone`).
+- **The matching allowance never goes down.** Below the first apron a team may take back the greater of (the lesser of 200% + $250K and what it sends + $9.1M) and 125% + $250K, so sending more salary never lets it take back less (`tiered_monotone`). The formula reproduces the Pacers' Siakam trade exactly (`siakam_example`).
 - **A team over the first apron can't add salary in a trade** (`over_apron1_cannot_add_salary`).
-- **No trade can push a team over its hard cap.** Crossing the first apron already triggers 100% matching, so for trades the hard-cap check is redundant (`hard_cap_never_crossed`, `hard_cap_check_redundant`).
-- **Two teams over the first apron can only trade if the salaries match to the dollar** (`over_apron_trades_match_exactly`). Each can take back at most what it sends, so each side's outgoing salary bounds the other's.
+- **No matched trade can push a team over its hard cap.** Crossing the first apron already triggers 100% matching, so the hard-cap check only matters when a team takes in minimum contracts, which need no matching (`hard_cap_never_crossed`, `hard_cap_check_redundant`).
+- **Two teams over the first apron can only trade if the salaries match to the dollar**, apart from minimum contracts (`over_apron_trades_match_exactly`). Each can take back at most what it sends, so each side's outgoing salary bounds the other's.
 - **A team that would end a trade above the second apron can only send one salary in it** (`apron2_no_aggregation`). The test is post-trade salary, so a team above the apron can still aggregate in a deal that takes it below.
 
 **About the league on Dec 8, 2026:**
@@ -42,9 +42,22 @@ lake build
 
 `lake build` succeeding means every theorem above is proved and all 300 cross-checks agree. There is no `sorry`. Every theorem is checked by Lean's kernel using only Lean's standard axioms, except `six_teams_cannot_trade_for_jokic`: it searches about 11,000 packages, so it uses `native_decide` (compiled evaluation), which additionally trusts Lean's compiler. Run `#print axioms` on any theorem to see exactly what it relies on.
 
+## Corrections
+
+Formalising the rules is only as good as the reading of the CBA behind them. An independent audit against the Hoops Rumors CBA glossaries found these errors in the first version (Dec 8, 2026), all now fixed in the Lean rules, the website engine and the z3 encoding:
+
+- **Matching formula.** It was encoded as three tiers by outgoing salary. The CBA's rule is "the greater of (the lesser of 200% + $250K and outgoing + $7.5M indexed) and 125% + $250K". The tiered version produced a $250K "cliff" at $9.1M that does not exist in the CBA, so the earlier `matching_not_monotone` theorem was a fact about the encoding, not the rules. It is replaced by `tiered_monotone`.
+- **Second-apron aggregation** was tested on salary before or after the trade; the ban applies to salary after it. `denver_cannot_combine_salaries` was false and is replaced by `denver_can_combine_salaries_to_get_under`.
+- **Minimum contracts** can be acquired without salary matching; this was missing. The hard-cap and apron-matching theorems now say so explicitly.
+- **Cap room** allows ending up to $250K over the cap; this was missing.
+- **Trade deadline**: trades after Feb 11, 2027 were not blocked.
+- **Cross-checks**: the random-trade generator cycled, so the original 300 cases contained only 65 distinct trades. They are now 300 distinct trades.
+
+Found another? Open an issue.
+
 ## Data
 
-`data/snapshot-2026-12-08.json` is the exact snapshot the website used. Regenerate `Data.lean` and `CrossCheck.lean` with:
+`data/snapshot-2026-12-08.json` is the exact snapshot the website used. A contract counts as a minimum contract when its salary is exactly on the 2026-27 minimum scale and it runs two years or fewer. Regenerate `Data.lean` and `CrossCheck.lean` with:
 
 ```sh
 node tools/export.mjs <path-to-cap-lab-site> 300
@@ -54,4 +67,4 @@ Sources: contracts from Basketball-Reference; official cap totals and dead money
 
 ## What's not modelled
 
-Draft picks and cash, trade exceptions, sign-and-trades, roster limits, no-trade clauses, minimum-salary exceptions to aggregation, and in-season changes after Dec 8. The matching breakpoints ($9.1M, $35.2M) are the 2026-27 figures used across public trade tools; the rules are written from the CBA's structure, not copied from its text.
+Draft picks and cash; existing trade exceptions and absorbing players into the non-taxpayer MLE or room exception; sign-and-trades; trade kickers and the poison-pill rule; the ban on reacquiring a traded player; hard caps triggered by a trade itself; roster limits; no-trade clauses. The second-apron aggregation ban counts any two or more outgoing players, which may be stricter than the CBA in some multi-team deals (sources are ambiguous). The $9.1M matching buffer is the $7.5M figure grown with the cap, not a published number. The rules are written from the CBA's structure as described by Hoops Rumors, not copied from its text.
