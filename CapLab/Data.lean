@@ -394,7 +394,7 @@ def jaseRichardson : Player := { name := "Jase Richardson", team := .ORL, salary
 def jamalCain : Player := { name := "Jamal Cain", team := .ORL, salary := 2584539 }
 def jevonCarter : Player := { name := "Jevon Carter", team := .ORL, salary := 2449421, tradableOn := 20261215, minContract := true }
 def nikolaVucevic : Player := { name := "Nikola Vučević", team := .ORL, salary := 2449421, tradableOn := 20261215, minContract := true }
-def kevinPorterJr : Player := { name := "Kevin Porter Jr.", team := .ORL, salary := 2431769, tradableOn := 20270212 }
+def kevinPorterJr : Player := { name := "Kevin Porter Jr.", team := .ORL, salary := 2431769, tradableOn := 20270212, minContract := true }
 def noahPenda : Player := { name := "Noah Penda", team := .ORL, salary := 2150917 }
 def joelEmbiid : Player := { name := "Joel Embiid", team := .PHI, salary := 58100000 }
 def jaylenBrown : Player := { name := "Jaylen Brown", team := .PHI, salary := 57078728 }
@@ -449,8 +449,8 @@ def alexKaraban : Player := { name := "Alex Karaban", team := .SAC, salary := 29
 def daeqwonPlowden : Player := { name := "Daeqwon Plowden", team := .SAC, salary := 2449421, tradableOn := 20261215, minContract := true }
 def benSimmons : Player := { name := "Ben Simmons", team := .SAC, salary := 2449421, tradableOn := 20261215, minContract := true }
 def maximeRaynaud : Player := { name := "Maxime Raynaud", team := .SAC, salary := 2150917 }
-def masonPlumlee : Player := { name := "Mason Plumlee", team := .SAC, salary := 2139724 }
-def gabeVincent : Player := { name := "Gabe Vincent", team := .SAC, salary := 1970799, tradableOn := 20270212 }
+def masonPlumlee : Player := { name := "Mason Plumlee", team := .SAC, salary := 2139724, minContract := true }
+def gabeVincent : Player := { name := "Gabe Vincent", team := .SAC, salary := 1970799, tradableOn := 20270212, minContract := true }
 def emanuelSharp : Player := { name := "Emanuel Sharp", team := .SAC, salary := 1357763 }
 def deAaronFox : Player := { name := "De'Aaron Fox", team := .SAS, salary := 49800000 }
 def devinVassell : Player := { name := "Devin Vassell", team := .SAS, salary := 27000000 }
@@ -494,7 +494,7 @@ def sviMykhailiuk : Player := { name := "Svi Mykhailiuk", team := .UTA, salary :
 def moBamba : Player := { name := "Mo Bamba", team := .UTA, salary := 3286399, tradableOn := 20261215, minContract := true }
 def kyleFilipowski : Player := { name := "Kyle Filipowski", team := .UTA, salary := 3000000 }
 def isaiahCollier : Player := { name := "Isaiah Collier", team := .UTA, salary := 2763960 }
-def camThomas : Player := { name := "Cam Thomas", team := .UTA, salary := 2175301, tradableOn := 20270212 }
+def camThomas : Player := { name := "Cam Thomas", team := .UTA, salary := 2175301, tradableOn := 20270212, minContract := true }
 def anthonyDavis : Player := { name := "Anthony Davis", team := .WAS, salary := 58456566 }
 def traeYoung : Player := { name := "Trae Young", team := .WAS, salary := 49488300, tradableOn := 20261215 }
 def aJDybantsa : Player := { name := "AJ Dybantsa", team := .WAS, salary := 14748000 }

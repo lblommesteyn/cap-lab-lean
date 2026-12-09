@@ -60,7 +60,7 @@ Found another? Open an issue.
 
 ## Data
 
-`data/snapshot-2026-12-08.json` is the exact snapshot the website used. A contract counts as a minimum contract when its salary is exactly on the 2026-27 minimum scale and it runs two years or fewer. Regenerate `Data.lean` and `CrossCheck.lean` with:
+`data/snapshot-2026-12-08.json` is the exact snapshot the website used. A contract counts as a minimum contract when it runs two years or fewer and either its salary is exactly on the 2026-27 minimum scale, or the player signed after opening night (a prorated minimum, from Basketball-Reference's transactions page) at no more than the top minimum salary. Regenerate `Data.lean` and `CrossCheck.lean` with:
 
 ```sh
 node tools/export.mjs <path-to-cap-lab-site> 300
@@ -70,4 +70,4 @@ Sources: contracts from Basketball-Reference (including which contracts are waiv
 
 ## What's not modelled
 
-Draft picks and cash; prorated minimum contracts signed mid-season (not detected as minimum deals); existing trade exceptions and absorbing players into the non-taxpayer MLE or room exception; sign-and-trades; trade kickers and the poison-pill rule; the ban on reacquiring a traded player; hard caps triggered by a trade itself; roster limits; no-trade clauses. The $9.1M matching buffer is the $7.5M figure grown with the cap, not a published number. The rules are written from the CBA's structure as described by Hoops Rumors, not copied from its text.
+Draft picks and cash; existing trade exceptions and absorbing players into the non-taxpayer MLE or room exception; sign-and-trades; trade kickers and the poison-pill rule; the ban on reacquiring a traded player; hard caps triggered by a trade itself; roster limits; no-trade clauses. The $9.1M matching buffer is the $7.5M figure grown with the cap, not a published number. The rules are written from the CBA's structure as described by Hoops Rumors, not copied from its text.

@@ -3017,7 +3017,7 @@
    "salary": 2431769,
    "tradableOn": 20270212,
    "aloneUntil": 0,
-   "min": false
+   "min": true
   },
   {
    "id": "noahPenda",
@@ -3512,7 +3512,7 @@
    "salary": 2139724,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": true
   },
   {
    "id": "gabeVincent",
@@ -3521,7 +3521,7 @@
    "salary": 1970799,
    "tradableOn": 20270212,
    "aloneUntil": 0,
-   "min": false
+   "min": true
   },
   {
    "id": "emanuelSharp",
@@ -3917,7 +3917,7 @@
    "salary": 2175301,
    "tradableOn": 20270212,
    "aloneUntil": 0,
-   "min": false
+   "min": true
   },
   {
    "id": "anthonyDavis",
