@@ -13,7 +13,7 @@ This is the formal core of **[Cap Lab](https://lblommesteyn.github.io/cap-lab/)*
 | [`CapLab/Rules.lean`](CapLab/Rules.lean) | The rules: salary matching, cap-room absorption (with the $250K cushion), the minimum-salary exception, the first-apron 100% rule, the second-apron aggregation ban (judged after the trade; sending several players is fine as long as no incoming player needs two outgoing salaries combined), hard caps, trade-eligibility dates, the no-aggregation window for recently acquired players and the trade deadline. `legal` decides a trade; `problems` lists every rule it breaks. |
 | [`CapLab/Theorems.lean`](CapLab/Theorems.lean) | Proofs about the rules themselves, for every possible trade. |
 | [`CapLab/Examples.lean`](CapLab/Examples.lean) | Real trades and claims about the league on Dec 8, 2026. |
-| [`CapLab/Data.lean`](CapLab/Data.lean) | Generated: all 30 payrolls, 23 hard caps, 466 contracts and 118 trade restrictions. |
+| [`CapLab/Data.lean`](CapLab/Data.lean) | Generated: all 30 payrolls, 25 hard caps, 435 player contracts (waived contracts excluded) and the trade restrictions. |
 | [`CapLab/CrossCheck.lean`](CapLab/CrossCheck.lean) | Generated: 300 distinct random trades judged by the website's engine. The file only compiles if Lean's rules reach the same verdict on every one. |
 
 ## Proved
