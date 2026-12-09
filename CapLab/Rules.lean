@@ -74,8 +74,10 @@ def after (s : Side) : Nat := s.before - s.out + s.inn
 /-- At or over the first apron, before or after the trade. -/
 def overApron1 (S : Season) (s : Side) : Bool := S.apron1 < s.before || S.apron1 < s.after
 
-/-- At or over the second apron, before or after the trade. -/
-def overApron2 (S : Season) (s : Side) : Bool := S.apron2 < s.before || S.apron2 < s.after
+/-- Above the second apron after the trade. The aggregation ban looks only at post-trade
+    salary: a team above the second apron may still combine salaries in a trade that takes
+    it below the apron (and is then hard-capped there). -/
+def overApron2 (S : Season) (s : Side) : Bool := S.apron2 < s.after
 
 /-- Ends the trade under the cap: the salary fits in cap room, no matching needed. -/
 def absorbs (S : Season) (s : Side) : Bool := s.after ≤ S.cap
@@ -88,7 +90,7 @@ def allowance (S : Season) (s : Side) : Nat :=
 /-- Salary matching. -/
 def matchOK (S : Season) (s : Side) : Bool := s.absorbs S || s.inn ≤ s.allowance S
 
-/-- A team at the second apron may not aggregate (combine) salaries (CBA Art. VII §8(e)(3)). -/
+/-- A team that ends a trade above the second apron may not aggregate (combine) salaries. -/
 def aggOK (S : Season) (s : Side) : Bool := !(s.overApron2 S) || s.nOut ≤ 1
 
 /-- A hard-capped team may not end above its hard cap. -/

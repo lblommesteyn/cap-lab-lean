@@ -24,13 +24,13 @@ This is the formal core of **[Cap Lab](https://lblommesteyn.github.io/cap-lab/)*
 - **A team over the first apron can't add salary in a trade** (`over_apron1_cannot_add_salary`).
 - **No trade can push a team over its hard cap.** Crossing the first apron already triggers 100% matching, so for trades the hard-cap check is redundant (`hard_cap_never_crossed`, `hard_cap_check_redundant`).
 - **Two teams over the first apron can only trade if the salaries match to the dollar** (`over_apron_trades_match_exactly`). Each can take back at most what it sends, so each side's outgoing salary bounds the other's.
-- **A team at the second apron can only send one salary per trade** (`apron2_no_aggregation`).
+- **A team that would end a trade above the second apron can only send one salary in it** (`apron2_no_aggregation`). The test is post-trade salary, so a team above the apron can still aggregate in a deal that takes it below.
 
 **About the league on Dec 8, 2026:**
 
 - **Nobody can trade for Steph Curry this season.** Any trade that includes him, on any day up to the Feb 11 deadline, in any package, is illegal (`nobody_can_trade_for_curry_this_season`).
 - **Tatum for Thybulle breaks three rules at once**: Lakers salary matching, the Lakers' hard cap, and Thybulle can't be traded until Dec 15. Tatum for Vanderbilt is still illegal. Add Luka Dončić and it's legal.
-- **Denver can't combine salaries** in any trade, because it's over the second apron (`denver_cannot_combine_salaries`).
+- **Denver can combine salaries, but only to get under.** It starts above the second apron, and the aggregation ban looks at salary *after* the trade: a three-team deal sending five Denver players out is legal because it takes Denver below both aprons (`denver_can_combine_salaries_to_get_under`). Any trade that leaves Denver above the second apron can send only one Denver player (`denver_one_salary_if_still_over`).
 - **Exactly six teams have no legal two-team trade for Nikola Jokić** sending up to four players: the Warriors, Timberwolves, Knicks, Thunder, Magic and Suns (`six_teams_cannot_trade_for_jokic`). All six are over the first apron, like Denver, so they'd need a package worth exactly $59,033,114.
 
 ## Build

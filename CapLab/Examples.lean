@@ -71,14 +71,28 @@ theorem add_luka_and_it_is_legal :
 
 theorem denver_over_second_apron : season2026.apron2 < books.payroll .DEN := by decide
 
-/-- Denver can't send two players in one trade, so it can't combine salaries to get
-    under the first apron. -/
-theorem denver_cannot_combine_salaries (t : Trade) (h2 : 2 ≤ (sends t .DEN).length)
-    (hden : Team.DEN ∈ teams t) : legal season2026 books today t = false := by
+/-- Denver starts above the second apron, but the aggregation ban looks at salary after the
+    trade. This three-team deal combines five Denver salaries and is legal, because it takes
+    Denver below the second apron (and the first): Gordon, Strawther and Holmes to Milwaukee
+    for Herro; Nnaji and Brazile to Brooklyn for Traoré. -/
+def denverGetsUnder : Trade :=
+  [⟨aaronGordon, .MIL⟩, ⟨julianStrawther, .MIL⟩, ⟨daRonHolmes, .MIL⟩, ⟨tylerHerro, .DEN⟩,
+   ⟨zekeNnaji, .BKN⟩, ⟨trevonBrazile, .BKN⟩, ⟨nolanTraore, .DEN⟩]
+
+theorem denver_can_combine_salaries_to_get_under :
+    legal season2026 books today denverGetsUnder = true := by decide +kernel
+
+theorem denver_ends_under_first_apron :
+    (side books denverGetsUnder .DEN).after < season2026.apron1 := by decide +kernel
+
+/-- But any trade that leaves Denver above the second apron can only send one Denver player. -/
+theorem denver_one_salary_if_still_over (t : Trade) (h2 : 2 ≤ (sends t .DEN).length)
+    (hden : Team.DEN ∈ teams t) (hover : season2026.apron2 < (side books t .DEN).after) :
+    legal season2026 books today t = false := by
   cases hl : legal season2026 books today t
   · rfl
   · have hs := (legal_side hl hden).1
-    have := apron2_no_aggregation season2026 (side books t .DEN) (by simp [side]; decide) (by simp [side]; omega)
+    have := apron2_no_aggregation season2026 (side books t .DEN) hover (by simp [side]; omega)
     rw [this] at hs
     exact absurd hs (by decide)
 
