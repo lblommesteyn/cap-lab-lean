@@ -5,8 +5,9 @@ import CapLab.Examples
 # Prototypes: trade certificates and league-state updates
 
 Two early sketches of the next milestones the audits suggested. Neither changes what
-`legal` means. Certificates are now connected to the website: `CertCheck.lean` checks the
-website's own plans, and `legal_iff_cert` proves a checked certificate is the same as `legal`.
+`legal` means. Certificates are now checked against the website's engine (pinned copy in
+`site/`): `CertCheck.lean` checks the plans that engine reports for the exported cross-check
+trades, and `legal_iff_cert` proves a checked certificate is the same as `legal`.
 
 1. **Certificates.** Deciding salary matching by search (`matchable`) is exponential in the
    number of players. A certificate is the plan itself: a group label for every player, as
