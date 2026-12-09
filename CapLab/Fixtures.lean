@@ -1,0 +1,105 @@
+import CapLab.Theorems
+/-
+  Hand-built cases, independent of the website. A small made-up league where each case
+  isolates one rule; the expected answer comes from the CBA text (cited), not from running
+  either implementation. These catch mistakes the website and Lean could share.
+-/
+namespace CapLab.Fixtures
+open CapLab
+
+def pl (id : Nat) (name : String) (team : Team) (salary : Nat) : Player := { id, name, team, salary }
+
+-- Atlanta: $180M payroll, below the first apron. Brooklyn: $100M, lots of cap room.
+def a1 := pl 1 "A1" .ATL 10000000
+def a2 := pl 2 "A2" .ATL 10000000
+def c3 := pl 7 "C3" .ATL 4000000
+def m1 : Player := { id := 5, name := "M1", team := .ATL, salary := 2000000, minSalary := true }
+def m2 : Player := { id := 6, name := "M2", team := .ATL, salary := 2000000, minSalary := true }
+def r1 : Player := { id := 9, name := "R1", team := .ATL, salary := 3000000, aloneUntil := 20270108 }
+def e1 : Player := { id := 10, name := "E1", team := .ATL, salary := 10000000, expiring := true }
+def b1 := pl 3 "B1" .BKN 18000000
+def b2 := pl 4 "B2" .BKN 18000000
+def b9 := pl 17 "B9" .BKN 9000000
+def b10 := pl 16 "B10" .BKN 10000000
+def b10plus := pl 15 "B10+1" .BKN 10000001
+def b15 := pl 8 "B15" .BKN 15000000
+def b19 := pl 13 "B19" .BKN 19000000
+-- Denver: $230M, above the second apron. New York: $215M, above the first.
+def d1 := pl 11 "D1" .DEN 10000000
+def d2 := pl 12 "D2" .DEN 10000000
+def n1 := pl 14 "N1" .NYK 10000000
+
+def fbooks : Books where
+  roster
+    | .ATL => [a1, a2, c3, m1, m2, r1, e1]
+    | .BKN => [b1, b2, b9, b10, b10plus, b15, b19]
+    | .DEN => [d1, d2]
+    | .NYK => [n1]
+    | _ => []
+  payroll
+    | .ATL => 180000000 | .BKN => 100000000 | .DEN => 230000000 | .NYK => 215000000 | _ => 150000000
+  apronPayroll
+    | .ATL => 180000000 | .BKN => 100000000 | .DEN => 230000000 | .NYK => 215000000 | _ => 150000000
+  hardCap _ := none
+  seasonOver
+    | .ATL => 20270412 | .BKN => 20270412 | _ => 20270624
+
+def S := season2026
+def dec8 := 20261208
+
+/-! ### 6(j)(1)(i): each outgoing player can be its own exception -/
+
+/-- Two $10M players for two $18M players. Pooled, $20M allows $29,096,000 < $36M; but each
+    $10M player separately allows $19,096,000 ≥ $18M. Legal. -/
+example : tiered 20000000 < 36000000 := by decide
+example : tiered 10000000 ≥ 18000000 := by decide
+example : legal S fbooks dec8 [⟨a1, .BKN⟩, ⟨a2, .BKN⟩, ⟨b1, .ATL⟩, ⟨b2, .ATL⟩] = true := by decide
+/-- One $10M player can't cover both. -/
+example : problems S fbooks dec8 [⟨a1, .BKN⟩, ⟨b1, .ATL⟩, ⟨b2, .ATL⟩] = [.salaryMatching .ATL] := by decide
+
+/-! ### 6(j)(4)(ii): minimum contracts in a 3-for-1, outside Dec 15 to the deadline -/
+
+/-- Two $2M minimum contracts and a $4M contract for a $15M player. Only all three together
+    cover it ($8M allows $16.25M; $6M allows only $12.25M), and two are minimum contracts. -/
+example : problems S fbooks dec8 [⟨m1, .BKN⟩, ⟨m2, .BKN⟩, ⟨c3, .BKN⟩, ⟨b15, .ATL⟩] = [.minimumAggregation .ATL] := by decide
+/-- From Dec 15 to the deadline the limit is off. -/
+example : legal S fbooks 20261215 [⟨m1, .BKN⟩, ⟨m2, .BKN⟩, ⟨c3, .BKN⟩, ⟨b15, .ATL⟩] = true := by decide
+
+/-! ### 6(j)(4)(i): a recently acquired player's salary can't be aggregated -/
+
+/-- R1 (acquired by trade, restricted until Jan 8) goes along unaggregated: A1 alone covers
+    the $18M player ($19,096,000), R1 sits in no group. Legal. -/
+example : legal S fbooks dec8 [⟨a1, .BKN⟩, ⟨r1, .BKN⟩, ⟨b1, .ATL⟩] = true := by decide
+/-- Here R1's salary is needed: $4M allows $8.25M, $3M + $4M allows $14.25M, so the $9M
+    player needs R1 aggregated. -/
+example : problems S fbooks dec8 [⟨r1, .BKN⟩, ⟨c3, .BKN⟩, ⟨b9, .ATL⟩] = [.cannotCombine "R1" 20270108] := by decide
+example : legal S fbooks 20270108 [⟨r1, .BKN⟩, ⟨c3, .BKN⟩, ⟨b9, .ATL⟩] = true := by decide
+
+/-! ### 2(e) row H: no aggregation above the second apron after the trade -/
+
+/-- Denver ($230M) sends two $10M players for a $19M player and stays above the second
+    apron, so it can't aggregate; each $10M alone allows only $10M at 100%. -/
+example : problems S fbooks dec8 [⟨d1, .BKN⟩, ⟨d2, .BKN⟩, ⟨b19, .DEN⟩] = [.aggregation .DEN] := by decide
+
+/-! ### 6(j)(3): over the first apron, 100% and no $250K -/
+
+example : problems S fbooks dec8 [⟨n1, .BKN⟩, ⟨b10plus, .NYK⟩] = [.salaryMatching .NYK] := by decide
+example : legal S fbooks dec8 [⟨n1, .BKN⟩, ⟨b10, .NYK⟩] = true := by decide
+
+/-! ### The calendar: the deadline, each team's season, and 8(c) -/
+
+/-- The day after the deadline: neither team's season is over, and E1's contract is expiring. -/
+example : problems S fbooks 20270212 [⟨e1, .BKN⟩, ⟨b10, .ATL⟩] =
+    [.expiringAfterDeadline "E1", .pastDeadline .ATL, .pastDeadline .BKN] := by decide
+/-- After both seasons end (Apr 12), they can trade, but still not E1. -/
+example : problems S fbooks 20270420 [⟨e1, .BKN⟩, ⟨b10, .ATL⟩] = [.expiringAfterDeadline "E1"] := by decide
+example : legal S fbooks 20270420 [⟨a1, .BKN⟩, ⟨b10, .ATL⟩] = true := by decide
+
+/-! ### Records must be the league's -/
+
+/-- A1 with a made-up $1 salary is not on Atlanta's books. -/
+example : (problems S fbooks dec8 [⟨{ a1 with salary := 1 }, .BKN⟩]).contains (.unknownPlayer "A1") = true := by decide
+example : (problems S fbooks dec8 [⟨a1, .BKN⟩, ⟨a1, .BKN⟩]).contains .duplicatePlayer = true := by decide
+example : problems S fbooks dec8 [] = [.emptyTrade] := by decide
+
+end CapLab.Fixtures

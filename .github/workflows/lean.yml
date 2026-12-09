@@ -5,4 +5,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # Regenerate the data and cross-checks from the pinned copy of the website's engine
+      # (site/) and fail if they differ from what is committed.
+      - name: Regenerate from the pinned engine
+        run: |
+          node tools/export.mjs site 300
+          git diff --exit-code -- CapLab/Data.lean CapLab/CrossCheck.lean data/
       - uses: leanprover/lean-action@v1

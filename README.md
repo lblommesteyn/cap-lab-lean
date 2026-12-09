@@ -4,33 +4,39 @@
 
 The NBA's 2026-27 trade rules, formalised in [Lean 4](https://lean-lang.org), with machine-checked proofs about them and real trades checked against them.
 
-This is the formal core of **[Cap Lab](https://lblommesteyn.github.io/cap-lab/)**, a site that finds every legal trade for any player. The website runs a JavaScript engine; this repo states the same rules in Lean and proves that the two agree on hundreds of trades.
+This is the formal core of **[Cap Lab](https://lblommesteyn.github.io/cap-lab/)**, a site that finds every legal trade for any player. The website runs a JavaScript engine; this repo states the same rules in Lean, proves facts about them, checks hand-built cases taken from the CBA text, and checks that the two implementations agree on hundreds of trades.
 
 ## What's in it
 
 | File | What it is |
 |---|---|
-| [`CapLab/Rules.lean`](CapLab/Rules.lean) | The rules: salary matching, cap-room absorption (with the $250K cushion), the minimum-salary exception, the first-apron 100% rule, the second-apron aggregation ban (judged after the trade; sending several players is fine as long as no incoming player needs two outgoing salaries combined), hard caps, trade-eligibility dates, the no-aggregation window for recently acquired players and the trade deadline. `legal` decides a trade; `problems` lists every rule it breaks. |
-| [`CapLab/Theorems.lean`](CapLab/Theorems.lean) | Proofs about the rules themselves, for every possible trade. |
+| [`CapLab/Rules.lean`](CapLab/Rules.lean) | The rules. Salary matching is group by group: a team's outgoing players split into separate traded player exceptions, each covering the incoming players assigned to it, and the aggregation limits (second apron, recently acquired players, minimum contracts) apply to each group. Plus cap room with the $250K cushion, the minimum-salary exception, first-apron 100% matching, hard caps, trade-eligibility dates, the deadline (each team can trade again once its season ends; expiring contracts can't), and checks that every player is the league's own record. `problems` lists every rule a trade breaks; `legal` means the list is empty. |
+| [`CapLab/Theorems.lean`](CapLab/Theorems.lean) | Proofs about the rules themselves, for every possible trade, including that the matching search is sound and complete. |
+| [`CapLab/Fixtures.lean`](CapLab/Fixtures.lean) | Hand-built cases in a small made-up league, one rule each, with answers worked out from the CBA text rather than from either implementation. |
 | [`CapLab/Examples.lean`](CapLab/Examples.lean) | Real trades and claims about the league on Dec 8, 2026. |
 | [`CapLab/Data.lean`](CapLab/Data.lean) | Generated: all 30 payrolls, 25 hard caps, 435 player contracts (waived contracts excluded) and the trade restrictions. |
-| [`CapLab/CrossCheck.lean`](CapLab/CrossCheck.lean) | Generated: 300 distinct random trades judged by the website's engine. The file only compiles if Lean's rules reach the same verdict on every one. |
+| [`CapLab/CrossCheck.lean`](CapLab/CrossCheck.lean) | Generated: 300 trades judged by the website's engine (about 30% built near the matching boundary, spread over six dates from Dec 8 to after the Finals). The file only compiles if Lean reaches the same verdict on every one. This shows agreement, not correctness; that's what the fixtures are for. |
+| [`site/`](site) | The pinned copy of the website's engine and data that CI regenerates the two generated files from. |
 
 ## Proved
 
 **About the rules** (for every trade, not just the ones we tried):
 
-- **The matching allowance never goes down.** Below the first apron a team may take back the greater of (the lesser of 200% + $250K and what it sends + $9.1M) and 125% + $250K, so sending more salary never lets it take back less (`tiered_monotone`). The formula reproduces the Pacers' Siakam trade exactly (`siakam_example`).
-- **A team over the first apron can't add salary in a trade** (`over_apron1_cannot_add_salary`).
-- **No matched trade can push a team over its hard cap.** Crossing the first apron already triggers 100% matching, so the hard-cap check only matters when a team takes in minimum contracts, which need no matching (`hard_cap_never_crossed`, `hard_cap_check_redundant`).
-- **Two teams over the first apron can only trade if the salaries match to the dollar**, apart from minimum contracts (`over_apron_trades_match_exactly`). Each can take back at most what it sends, so each side's outgoing salary bounds the other's.
-- **A team that would end a trade above the second apron can't combine salaries** (`apron2_no_aggregation`): it can send several players, but each incoming player must be covered by a single outgoing salary. The test is post-trade salary, so a team above the apron can still combine salaries in a deal that takes it below.
+- **The matching search is exactly the rule** (`matchable_iff`). The rule is stated as "some way of splitting the trade into exceptions works" (`Matchable`); the checker tries every split, and is proved to say yes exactly when such a split exists.
+- **The matching allowance never goes down** (`tiered_monotone`), and **matching salaries separately never allows less than matching them together** (`tiered_split`). The formula reproduces the Pacers' Siakam trade exactly (`siakam_example`), and the $9,096,000 buffer is derived from the cap with the same rounding that gives the published 2025-26 figure (`buffer_2026_27`, `buffer_2025_26`).
+- **At 100% matching, however a trade is split, a team takes back no more than it sends** (`plan_100`). From it:
+  - **A team over the first apron can't add salary in a trade** (`over_apron1_cannot_add_salary`).
+  - **No matched trade can push a team over its hard cap**, so the hard-cap check only matters when minimum contracts come in (`hard_cap_never_crossed`, `hard_cap_check_redundant`).
+  - **Two teams over the first apron can only trade if the salaries match to the dollar**, apart from minimum contracts (`over_apron_trades_match_exactly`).
+- **A team that would end a trade above the second apron can't aggregate** (`apron2_no_aggregation`).
+- **`legal` means no problems** (`legal_iff_no_problems`); **any trade with a player before his trade date is illegal** (`not_tradable_blocks`); **made-up player records are rejected** (`unknown_player_blocks`); **the empty trade is illegal** (`empty_trade_illegal`).
 
 **About the league on Dec 8, 2026:**
 
-- **Nobody can trade for Steph Curry this season.** Any trade that includes him, on any day up to the Feb 11 deadline, in any package, is illegal (`nobody_can_trade_for_curry_this_season`).
+- **Nobody can trade for Steph Curry this season.** Any trade that includes him, on any day up to the Feb 11 deadline, in any package, is illegal (`nobody_can_trade_for_curry_this_season`). This holds for any player record named Stephen Curry, not just the official one: a made-up record (say, Curry at $1) is rejected as unknown (`no_record_named_curry_is_tradable`).
 - **Tatum for Thybulle breaks three rules at once**: Lakers salary matching, the Lakers' hard cap, and Thybulle can't be traded until Dec 15. Tatum for Vanderbilt is still illegal. Add Luka Dončić and it's legal.
 - **Denver can combine salaries, but only to get under.** It starts above the second apron, and the aggregation ban looks at salary *after* the trade: a three-team deal sending five Denver players out is legal because it takes Denver below both aprons (`denver_can_combine_salaries_to_get_under`). In any trade that leaves Denver above the second apron, no incoming player can be paid for with two Denver salaries combined (`denver_no_combining_if_still_over`).
+- **Matching in separate groups opens real trades**: Atlanta can send Dyson Daniels and Dorian Finney-Smith to Brooklyn for Julius Randle and Terance Mann, which fails if the salaries are pooled (`atlanta_split_is_legal`, `atlanta_pooled_would_fail`). Oklahoma City's recently acquired Nique Clifford doesn't stop it combining Jalen Williams and Alex Caruso for Jayson Tatum (`clifford_does_not_block_okc`).
 - **Exactly six teams have no legal two-team trade for Nikola Jokić** sending up to four players: the Warriors, Timberwolves, Knicks, Thunder, Magic and Suns (`six_teams_cannot_trade_for_jokic`). All six are over the first apron, like Denver, so they'd need a package worth exactly $59,033,114.
 
 ## Build
@@ -40,7 +46,7 @@ This is the formal core of **[Cap Lab](https://lblommesteyn.github.io/cap-lab/)*
 lake build
 ```
 
-`lake build` succeeding means every theorem above is proved and all 300 cross-checks agree. There is no `sorry`. Every theorem is checked by Lean's kernel using only Lean's standard axioms, except `six_teams_cannot_trade_for_jokic`: it searches about 11,000 packages, so it uses `native_decide` (compiled evaluation), which additionally trusts Lean's compiler. Run `#print axioms` on any theorem to see exactly what it relies on.
+`lake build` succeeding means every theorem above is proved, every fixture gives the CBA's answer and all 300 cross-checks agree. CI also regenerates the generated files from `site/` and fails if they differ from the committed ones. There is no `sorry`. Every theorem is checked by Lean's kernel using only Lean's standard axioms, except `six_teams_cannot_trade_for_jokic`: it searches about 11,000 packages and every way of splitting each, so it uses `native_decide` (compiled evaluation), which additionally trusts Lean's compiler. Run `#print axioms` on any theorem to see exactly what it relies on.
 
 ## Corrections
 
@@ -56,6 +62,17 @@ Formalising the rules is only as good as the reading of the CBA behind them. An 
 - **Hard caps** now follow the Hoops Rumors 2026/27 tracker (25 teams): Milwaukee and New Orleans added, Cleveland at the first apron.
 - **Cross-checks**: the random-trade generator cycled, so the original 300 cases contained only 65 distinct trades. They are now 300 distinct trades.
 
+A second audit (also Dec 8) checked the rules against the CBA text itself and found:
+
+- **Pooled matching.** All outgoing salary was matched as one exception. The CBA lets a team use several at once (6(j)(1)(i), one per outgoing player, or aggregated groups), which allows more: Atlanta's Daniels + Finney-Smith for Randle + Mann was wrongly rejected. Matching is now a search over every split, proved sound and complete (`matchable_iff`).
+- **Recently acquired players** blocked aggregation for the whole trade. The CBA restricts only that player's own salary (6(j)(4)(i)); the rest of the team can still aggregate.
+- **Minimum contracts in aggregation** (6(j)(4)(ii)) were missing: outside Dec 15 to the deadline, three or more salaries aggregated for fewer players may include only one minimum contract. "Minimum salary" (any length) and "minimum contract you can acquire without matching" (two years or fewer) are now separate fields.
+- **Apron salary vs cap salary.** The aprons and hard caps read Apron Team Salary, which differs from Team Salary (2(e)(1)). They are now separate fields; our sources publish only Team Salary, so the data uses it for both.
+- **Made-up records, empty trades, duplicates by name, sending more than a team's payroll**: all accepted before. Trades now must use the league's records, duplicates are checked by player ID, and the rest are problems.
+- **Calendar.** After the deadline every team waited for the end of the Finals. Each team can trade once its own season ends, except players in the last year of their contract (8(c)). The two-month aggregation limit lifts from the day before the deadline for players acquired by Dec 16.
+- **The buffer** is now derived from the cap (it was a hardcoded number). It was already right.
+- **Cross-checks** used a biased shuffle, one date, and nothing near the matching boundary, and CI didn't regenerate them. All fixed, and hand-built fixtures now check the rules against the CBA independently.
+
 Found another? Open an issue.
 
 ## Data
@@ -70,4 +87,4 @@ Sources: contracts from Basketball-Reference (including which contracts are waiv
 
 ## What's not modelled
 
-Draft picks and cash; existing trade exceptions and absorbing players into the non-taxpayer MLE or room exception; sign-and-trades; trade kickers and the poison-pill rule; the ban on reacquiring a traded player; hard caps triggered by a trade itself; roster limits; no-trade clauses. The $9.1M matching buffer is the $7.5M figure grown with the cap, not a published number. The rules are written from the CBA's structure as described by Hoops Rumors, not copied from its text.
+Draft picks and cash; Apron Team Salary adjustments (unlikely incentives and the like; we use Team Salary for both); trade salary that differs from cap salary (non-guaranteed money, trade kickers); which teams' seasons have ended (until known, every team is assumed to play to the Finals); existing trade exceptions and absorbing players into the non-taxpayer MLE or room exception; sign-and-trades; trade kickers and the poison-pill rule; the ban on reacquiring a traded player; hard caps triggered by a trade itself; roster limits; no-trade clauses. The rules are written from the CBA's structure as described by Hoops Rumors, not copied from its text.

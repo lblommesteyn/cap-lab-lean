@@ -6,34 +6,6 @@ import CapLab.Data
 namespace CapLab
 open CapLab.Data
 
-/-! ## From a legal trade to its sides -/
-
-theorem mem_teams_of_mem {t : Trade} {m : Move} (hm : m ∈ t) : m.player.team ∈ teams t := by
-  simp only [teams, List.mem_eraseDups, List.mem_append, List.mem_map]
-  exact Or.inl ⟨m, hm, rfl⟩
-
-theorem mem_sends_of_mem {t : Trade} {m : Move} (hm : m ∈ t) : m.player ∈ sends t m.player.team := by
-  simp only [sends, List.mem_map, List.mem_filter]
-  exact ⟨m, ⟨hm, by simp⟩, rfl⟩
-
-/-- A legal trade is legal for every team in it, and every player sent is eligible. -/
-theorem legal_side {S : Season} {B : Books} {today : Nat} {t : Trade} {tm : Team}
-    (h : legal S B today t = true) (htm : tm ∈ teams t) :
-    (side B t tm).legal S = true ∧
-      ∀ p ∈ sends t tm, eligible today p (sends t tm).length ((side B t tm).fitsAlone S) = true := by
-  simp only [legal, Bool.and_eq_true, List.all_eq_true] at h
-  exact h.1.1.1 tm htm
-
-/-- **Any** trade that includes a player before his trade date is illegal,
-    whatever else is in it and wherever he is going. -/
-theorem not_tradable_blocks (S : Season) (B : Books) (today : Nat) (t : Trade) (m : Move)
-    (hm : m ∈ t) (hd : today < m.player.tradableOn) : legal S B today t = false := by
-  cases hl : legal S B today t
-  · rfl
-  · have := (legal_side hl (mem_teams_of_mem hm)).2 _ (mem_sends_of_mem hm)
-    simp only [eligible, Bool.and_eq_true, decide_eq_true_eq] at this
-    omega
-
 /-! ## Steph Curry -/
 
 /-- His extension makes him ineligible until Feb 12, 2027, the day after the Feb 11 deadline. -/
@@ -45,6 +17,33 @@ theorem nobody_can_trade_for_curry_this_season (t : Trade) (dest : Team) (day : 
     (hday : day ≤ 20270211) (hm : ⟨stephenCurry, dest⟩ ∈ t) :
     legal season2026 books day t = false :=
   not_tradable_blocks _ _ _ t _ hm (by simp [stephenCurry]; omega)
+
+/-- Every team, listed. -/
+def allTeams : List Team :=
+  [.ATL, .BOS, .BKN, .CHA, .CHI, .CLE, .DAL, .DEN, .DET, .GSW, .HOU, .IND, .LAC, .LAL, .MEM,
+   .MIA, .MIL, .MIN, .NOP, .NYK, .OKC, .ORL, .PHI, .PHX, .POR, .SAC, .SAS, .TOR, .UTA, .WAS]
+
+theorem mem_allTeams (t : Team) : t ∈ allTeams := by cases t <;> decide
+
+/-- The only "Stephen Curry" on any roster is the real record. -/
+theorem only_one_curry :
+    allTeams.all (fun tm => (books.roster tm).all (fun p => p.name != "Stephen Curry" || p == stephenCurry)) = true := by
+  decide +kernel
+
+/-- **Stronger**: no trade can move any player record named Stephen Curry before the
+    deadline. A record that isn't the league's (say, Curry at $1 with no restriction) is
+    rejected as unknown; the real one isn't tradable until Feb 12. -/
+theorem no_record_named_curry_is_tradable (t : Trade) (m : Move) (day : Nat)
+    (hday : day ≤ 20270211) (hm : m ∈ t) (hname : m.player.name = "Stephen Curry") :
+    legal season2026 books day t = false := by
+  cases hc : (books.roster m.player.team).contains m.player
+  · exact unknown_player_blocks _ _ _ t m hm hc
+  · have hin : m.player ∈ books.roster m.player.team := by simpa using hc
+    have hall := only_one_curry
+    simp only [List.all_eq_true] at hall
+    have := hall m.player.team (mem_allTeams _) m.player hin
+    have heq : m.player = stephenCurry := by simpa [hname] using this
+    exact not_tradable_blocks _ _ _ t m hm (by rw [heq]; simp [stephenCurry]; omega)
 
 /-! ## Tatum, Thybulle, Vanderbilt and Luka -/
 
@@ -84,21 +83,39 @@ theorem denver_can_combine_salaries_to_get_under :
     legal season2026 books today denverGetsUnder = true := by decide +kernel
 
 theorem denver_ends_under_first_apron :
-    (side books denverGetsUnder .DEN).after < season2026.apron1 := by decide +kernel
+    (side season2026 books today denverGetsUnder .DEN).afterApron < season2026.apron1 := by decide +kernel
 
-/-- But in any trade that leaves Denver above the second apron, Denver can't combine
-    salaries: if it sends two or more players and an incoming player needs two of them, the
-    trade is illegal. -/
-theorem denver_no_combining_if_still_over (t : Trade) (h2 : 2 ≤ (sends t .DEN).length)
-    (hden : Team.DEN ∈ teams t) (hover : season2026.apron2 < (side books t .DEN).after)
-    (hfit : (side books t .DEN).fitsAlone season2026 = false) :
+/-- But in any trade that leaves Denver above the second apron, Denver can't aggregate:
+    `rules1` is salary matching with the second-apron ban switched on exactly when Denver
+    ends above that apron. If no plan passes it (and Denver can't fit in cap room), the trade
+    is illegal. -/
+theorem denver_no_combining_if_still_over (t : Trade) (hden : Team.DEN ∈ teams t)
+    (hna : (side season2026 books today t .DEN).absorbs season2026 = false)
+    (hfit : matchable ((side season2026 books today t .DEN).rules1 season2026)
+      (side season2026 books today t .DEN).outs (side season2026 books today t .DEN).insM = false) :
     legal season2026 books today t = false := by
-  cases hl : legal season2026 books today t
-  · rfl
-  · have hs := (legal_side hl hden).1
-    have := apron2_no_aggregation season2026 (side books t .DEN) hover (by simp [side]; omega) hfit
-    rw [this] at hs
-    exact absurd hs (by decide)
+  have hne := apron2_no_aggregation season2026 .DEN _ hna hfit
+  obtain ⟨x, hx⟩ := List.exists_mem_of_ne_nil _ hne
+  exact side_problem_blocks hden (x := x) (by simp only [sideProblems, List.mem_append]; exact Or.inl (Or.inl hx))
+
+/-! ## Separate matching (the Dec 8 audit's counterexamples) -/
+
+/-- Atlanta sends Daniels ($25M) and Finney-Smith ($13.3M) for Randle ($33.3M) and Mann
+    ($15.5M). Pooled, the allowance is $48,168,750, short of $48,833,334; matched separately
+    (Daniels for Randle, Finney-Smith for Mann) it works. -/
+def atlantaSplit : Trade :=
+  [⟨dysonDaniels, .BKN⟩, ⟨dorianFinneySmith, .BKN⟩, ⟨juliusRandle, .ATL⟩, ⟨teranceMann, .ATL⟩]
+
+theorem atlanta_pooled_would_fail : tiered (25000000 + 13335000) < 33333334 + 15500000 := by decide
+theorem atlanta_split_is_legal : legal season2026 books today atlantaSplit = true := by decide +kernel
+
+/-- Oklahoma City sends Jalen Williams, Caruso and Clifford (acquired by trade, can't be
+    aggregated until Jan 8) to Boston for Tatum. Williams and Caruso cover Tatum together;
+    Clifford goes in a group of his own, so the restriction doesn't block the trade. -/
+theorem clifford_does_not_block_okc :
+    matchProblems season2026 .OKC (side season2026 books today
+      [⟨jalenWilliams, .BOS⟩, ⟨alexCaruso, .BOS⟩, ⟨niqueClifford, .BOS⟩, ⟨jaysonTatum, .OKC⟩] .OKC) = [] := by
+  decide +kernel
 
 /-! ## Who can trade for Jokić? -/
 
@@ -113,10 +130,6 @@ def anyDeal (acq : Team) (target : Player) (k : Nat) : Bool :=
   (packages (roster acq) k).any fun pkg =>
     !pkg.isEmpty && legal season2026 books today (⟨target, acq⟩ :: pkg.map (fun p => ⟨p, target.team⟩))
 
-def allTeams : List Team :=
-  [.ATL, .BOS, .BKN, .CHA, .CHI, .CLE, .DAL, .DEN, .DET, .GSW, .HOU, .IND, .LAC, .LAL, .MEM,
-   .MIA, .MIL, .MIN, .NOP, .NYK, .OKC, .ORL, .PHI, .PHX, .POR, .SAC, .SAS, .TOR, .UTA, .WAS]
-
 /-- Denver and these six teams are all over the first apron, so by
     `over_apron_trades_match_exactly` they could only swap Jokić ($59,033,114) for a
     package worth exactly that much. -/
@@ -127,7 +140,8 @@ theorem jokic_suitors_over_apron :
 /-- Exactly six teams have no legal two-team trade for Jokić with up to four players:
     the Warriors, Timberwolves, Knicks, Thunder, Magic and Suns.
 
-    This searches every package (about 1,940 per team), so it is checked by compiled
+    This searches every package (about 1,940 per team) and, for each, every way of
+    splitting the salary matching into groups, so it is checked by compiled
     evaluation (`native_decide`), which also trusts Lean's compiler. Everything else in
     this repo is checked by Lean's kernel. -/
 theorem six_teams_cannot_trade_for_jokic :

@@ -10,4040 +10,4970 @@
  "books": {
   "ATL": {
    "payroll": 196261991,
-   "hardCap": 209015000
+   "apronPayroll": 196261991,
+   "hardCap": 209015000,
+   "seasonOver": 20270624
   },
   "BOS": {
    "payroll": 198722406,
-   "hardCap": 209015000
+   "apronPayroll": 198722406,
+   "hardCap": 209015000,
+   "seasonOver": 20270624
   },
   "BKN": {
    "payroll": 160056358,
-   "hardCap": null
+   "apronPayroll": 160056358,
+   "hardCap": null,
+   "seasonOver": 20270624
   },
   "CHA": {
    "payroll": 171530614,
-   "hardCap": 209015000
+   "apronPayroll": 171530614,
+   "hardCap": 209015000,
+   "seasonOver": 20270624
   },
   "CHI": {
    "payroll": 163000867,
-   "hardCap": 209015000
+   "apronPayroll": 163000867,
+   "hardCap": 209015000,
+   "seasonOver": 20270624
   },
   "CLE": {
    "payroll": 207150518,
-   "hardCap": 209015000
+   "apronPayroll": 207150518,
+   "hardCap": 209015000,
+   "seasonOver": 20270624
   },
   "DAL": {
    "payroll": 180405778,
-   "hardCap": 209015000
+   "apronPayroll": 180405778,
+   "hardCap": 209015000,
+   "seasonOver": 20270624
   },
   "DEN": {
    "payroll": 221909933,
-   "hardCap": null
+   "apronPayroll": 221909933,
+   "hardCap": null,
+   "seasonOver": 20270624
   },
   "DET": {
    "payroll": 194498178,
-   "hardCap": 209015000
+   "apronPayroll": 194498178,
+   "hardCap": 209015000,
+   "seasonOver": 20270624
   },
   "GSW": {
    "payroll": 220838432,
-   "hardCap": 221686000
+   "apronPayroll": 220838432,
+   "hardCap": 221686000,
+   "seasonOver": 20270624
   },
   "HOU": {
    "payroll": 200413923,
-   "hardCap": 221686000
+   "apronPayroll": 200413923,
+   "hardCap": 221686000,
+   "seasonOver": 20270624
   },
   "IND": {
    "payroll": 206299934,
-   "hardCap": 209015000
+   "apronPayroll": 206299934,
+   "hardCap": 209015000,
+   "seasonOver": 20270624
   },
   "LAC": {
    "payroll": 188531313,
-   "hardCap": 209015000
+   "apronPayroll": 188531313,
+   "hardCap": 209015000,
+   "seasonOver": 20270624
   },
   "LAL": {
    "payroll": 200897322,
-   "hardCap": 209015000
+   "apronPayroll": 200897322,
+   "hardCap": 209015000,
+   "seasonOver": 20270624
   },
   "MEM": {
    "payroll": 161792655,
-   "hardCap": 209015000
+   "apronPayroll": 161792655,
+   "hardCap": 209015000,
+   "seasonOver": 20270624
   },
   "MIA": {
    "payroll": 206622878,
-   "hardCap": 209015000
+   "apronPayroll": 206622878,
+   "hardCap": 209015000,
+   "seasonOver": 20270624
   },
   "MIL": {
    "payroll": 192348473,
-   "hardCap": 209015000
+   "apronPayroll": 192348473,
+   "hardCap": 209015000,
+   "seasonOver": 20270624
   },
   "MIN": {
    "payroll": 213272416,
-   "hardCap": 221686000
+   "apronPayroll": 213272416,
+   "hardCap": 221686000,
+   "seasonOver": 20270624
   },
   "NOP": {
    "payroll": 196525927,
-   "hardCap": 209015000
+   "apronPayroll": 196525927,
+   "hardCap": 209015000,
+   "seasonOver": 20270624
   },
   "NYK": {
    "payroll": 218412232,
-   "hardCap": null
+   "apronPayroll": 218412232,
+   "hardCap": null,
+   "seasonOver": 20270624
   },
   "OKC": {
    "payroll": 214279492,
-   "hardCap": null
+   "apronPayroll": 214279492,
+   "hardCap": null,
+   "seasonOver": 20270624
   },
   "ORL": {
    "payroll": 217865321,
-   "hardCap": null
+   "apronPayroll": 217865321,
+   "hardCap": null,
+   "seasonOver": 20270624
   },
   "PHI": {
    "payroll": 207186472,
-   "hardCap": 209015000
+   "apronPayroll": 207186472,
+   "hardCap": 209015000,
+   "seasonOver": 20270624
   },
   "PHX": {
    "payroll": 216225506,
-   "hardCap": 221686000
+   "apronPayroll": 216225506,
+   "hardCap": 221686000,
+   "seasonOver": 20270624
   },
   "POR": {
    "payroll": 192092673,
-   "hardCap": 209015000
+   "apronPayroll": 192092673,
+   "hardCap": 209015000,
+   "seasonOver": 20270624
   },
   "SAC": {
    "payroll": 200483645,
-   "hardCap": 209015000
+   "apronPayroll": 200483645,
+   "hardCap": 209015000,
+   "seasonOver": 20270624
   },
   "SAS": {
    "payroll": 198279967,
-   "hardCap": 209015000
+   "apronPayroll": 198279967,
+   "hardCap": 209015000,
+   "seasonOver": 20270624
   },
   "TOR": {
    "payroll": 196662636,
-   "hardCap": 209015000
+   "apronPayroll": 196662636,
+   "hardCap": 209015000,
+   "seasonOver": 20270624
   },
   "UTA": {
    "payroll": 180515680,
-   "hardCap": 209015000
+   "apronPayroll": 180515680,
+   "hardCap": 209015000,
+   "seasonOver": 20270624
   },
   "WAS": {
    "payroll": 192013104,
-   "hardCap": 209015000
+   "apronPayroll": 192013104,
+   "hardCap": 209015000,
+   "seasonOver": 20270624
   }
  },
  "players": [
   {
-   "id": "jalenJohnson",
+   "id": 1630552,
    "name": "Jalen Johnson",
    "team": "ATL",
    "salary": 30000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "dysonDaniels",
+   "id": 1630700,
    "name": "Dyson Daniels",
    "team": "ATL",
    "salary": 25000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "cJMcCollum",
+   "id": 203468,
    "name": "CJ McCollum",
    "team": "ATL",
    "salary": 21000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "luguentzDort",
+   "id": 1629652,
    "name": "Luguentz Dort",
    "team": "ATL",
    "salary": 18222222,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "onyekaOkongwu",
+   "id": 1630168,
    "name": "Onyeka Okongwu",
    "team": "ATL",
    "salary": 16120000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "nickeilAlexanderWalker",
+   "id": 1629638,
    "name": "Nickeil Alexander-Walker",
    "team": "ATL",
    "salary": 14403710,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jockLandale",
+   "id": 1629111,
    "name": "Jock Landale",
    "team": "ATL",
    "salary": 14100000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "coreyKispert",
+   "id": 1630557,
    "name": "Corey Kispert",
    "team": "ATL",
    "salary": 13975000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "dorianFinneySmith",
+   "id": 1627827,
    "name": "Dorian Finney-Smith",
    "team": "ATL",
    "salary": 13335000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "aaronWiggins",
+   "id": 1630598,
    "name": "Aaron Wiggins",
    "team": "ATL",
    "salary": 9224300,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "kingstonFlemings",
+   "id": 1643412,
    "name": "Kingston Flemings",
    "team": "ATL",
    "salary": 7348680,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "zubyEjiofor",
+   "id": 1643544,
    "name": "Zuby Ejiofor",
    "team": "ATL",
    "salary": 3453360,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "asaNewell",
+   "id": 1642854,
    "name": "Asa Newell",
    "team": "ATL",
    "salary": 3399480,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "mouhamedGueye",
+   "id": 1631243,
    "name": "Mouhamed Gueye",
    "team": "ATL",
    "salary": 2406205,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "henriVeesaar",
+   "id": 900000,
    "name": "Henri Veesaar",
    "team": "ATL",
    "salary": 1357763,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": true,
+   "expiring": false
   },
   {
-   "id": "jaysonTatum",
+   "id": 1628369,
    "name": "Jayson Tatum",
    "team": "BOS",
    "salary": 58456566,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "paulGeorge",
+   "id": 202331,
    "name": "Paul George",
    "team": "BOS",
    "salary": 54126380,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "derrickWhite",
+   "id": 1628401,
    "name": "Derrick White",
    "team": "BOS",
    "salary": 30348000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "mitchellRobinson",
+   "id": 1629011,
    "name": "Mitchell Robinson",
    "team": "BOS",
    "salary": 15044000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "samHauser",
+   "id": 1630573,
    "name": "Sam Hauser",
    "team": "BOS",
    "salary": 10848215,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "paytonPritchard",
+   "id": 1630202,
    "name": "Payton Pritchard",
    "team": "BOS",
    "salary": 7767857,
    "tradableOn": 20270212,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "ronHarperJr",
+   "id": 1631199,
    "name": "Ron Harper Jr.",
    "team": "BOS",
    "salary": 3150752,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "chrisCenacJr",
+   "id": 1643416,
    "name": "Chris Cenac Jr.",
    "team": "BOS",
    "salary": 2988120,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "hugoGonzalez",
+   "id": 1642864,
    "name": "Hugo González",
    "team": "BOS",
    "salary": 2923560,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "lukaGarza",
+   "id": 1630568,
    "name": "Luka Garza",
    "team": "BOS",
    "salary": 2801346,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "baylorScheierman",
+   "id": 1631248,
    "name": "Baylor Scheierman",
    "team": "BOS",
    "salary": 2744040,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "neemiasQueta",
+   "id": 1629674,
    "name": "Neemias Queta",
    "team": "BOS",
    "salary": 2667944,
    "tradableOn": 20270106,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "mikeConley",
+   "id": 201144,
    "name": "Mike Conley",
    "team": "BOS",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "jordanWalsh",
+   "id": 1641775,
    "name": "Jordan Walsh",
    "team": "BOS",
    "salary": 2406205,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "michaelPorterJr",
+   "id": 1629008,
    "name": "Michael Porter Jr.",
    "team": "BKN",
    "salary": 40806150,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "juliusRandle",
+   "id": 203944,
    "name": "Julius Randle",
    "team": "BKN",
    "salary": 33333334,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "teranceMann",
+   "id": 1629611,
    "name": "Terance Mann",
    "team": "BKN",
    "salary": 15500000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "dayRonSharpe",
+   "id": 1630549,
    "name": "Day'Ron Sharpe",
    "team": "BKN",
    "salary": 10000000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "moritzWagner",
+   "id": 1629021,
    "name": "Moritz Wagner",
    "team": "BKN",
    "salary": 9268293,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "mikelBrownJr",
+   "id": 1643414,
    "name": "Mikel Brown Jr.",
    "team": "BKN",
    "salary": 8787000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "keonEllis",
+   "id": 1631165,
    "name": "Keon Ellis",
    "team": "BKN",
    "salary": 8780488,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "egorDemin",
+   "id": 1642856,
    "name": "Egor Dëmin",
    "team": "BKN",
    "salary": 7233720,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "noahClowney",
+   "id": 1641730,
    "name": "Noah Clowney",
    "team": "BKN",
    "salary": 5414034,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "joshMinott",
+   "id": 1631169,
    "name": "Josh Minott",
    "team": "BKN",
    "salary": 4500000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "nolanTraore",
+   "id": 1642849,
    "name": "Nolan Traoré",
    "team": "BKN",
    "salary": 4002000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "drakePowell",
+   "id": 1642962,
    "name": "Drake Powell",
    "team": "BKN",
    "salary": 3540600,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "benSaraf",
+   "id": 1642879,
    "name": "Ben Saraf",
    "team": "BKN",
    "salary": 3028560,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "joshuaJefferson",
+   "id": 1643538,
    "name": "Joshua Jefferson",
    "team": "BKN",
    "salary": 2969520,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "dannyWolf",
+   "id": 1642874,
    "name": "Danny Wolf",
    "team": "BKN",
    "salary": 2941440,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "nazReid",
+   "id": 1629675,
    "name": "Naz Reid",
    "team": "CHA",
    "salary": 23275862,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "cobyWhite",
+   "id": 1629632,
    "name": "Coby White",
    "team": "CHA",
    "salary": 22839506,
    "tradableOn": 20270115,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "graysonAllen",
+   "id": 1628960,
    "name": "Grayson Allen",
    "team": "CHA",
    "salary": 18125000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "brandonMiller",
+   "id": 1641706,
    "name": "Brandon Miller",
    "team": "CHA",
    "salary": 15104626,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "dennisSchroder",
+   "id": 203471,
    "name": "Dennis Schröder",
    "team": "CHA",
    "salary": 14809200,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "grantWilliams",
+   "id": 1629684,
    "name": "Grant Williams",
    "team": "CHA",
    "salary": 14265750,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "royceONeale",
+   "id": 1626220,
    "name": "Royce O'Neale",
    "team": "CHA",
    "salary": 10875000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "konKnueppel",
+   "id": 1642851,
    "name": "Kon Knueppel",
    "team": "CHA",
    "salary": 10516560,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "tidjaneSalaun",
+   "id": 1642275,
    "name": "Tidjane Salaün",
    "team": "CHA",
    "salary": 8237880,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "hannesSteinbach",
+   "id": 1643419,
    "name": "Hannes Steinbach",
    "team": "CHA",
    "salary": 5227200,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "christianAndersonJr",
+   "id": 1643515,
    "name": "Christian Anderson Jr.",
    "team": "CHA",
    "salary": 4257480,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "liamMcNeeley",
+   "id": 1642862,
    "name": "Liam McNeeley",
    "team": "CHA",
    "salary": 2902080,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "moussaDiabate",
+   "id": 1631217,
    "name": "Moussa Diabaté",
    "team": "CHA",
    "salary": 2461462,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "sionJames",
+   "id": 1642883,
    "name": "Sion James",
    "team": "CHA",
    "salary": 2411090,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "ryanKalkbrenner",
+   "id": 1641750,
    "name": "Ryan Kalkbrenner",
    "team": "CHA",
    "salary": 2411090,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "joshGiddey",
+   "id": 1630581,
    "name": "Josh Giddey",
    "team": "CHI",
    "salary": 25000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "nicClaxton",
+   "id": 1629651,
    "name": "Nic Claxton",
    "team": "CHI",
    "salary": 23147727,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "normanPowell",
+   "id": 1626181,
    "name": "Norman Powell",
    "team": "CHI",
    "salary": 21500000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "patrickWilliams",
+   "id": 1630172,
    "name": "Patrick Williams",
    "team": "CHI",
    "salary": 18000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "isaacOkoro",
+   "id": 1630171,
    "name": "Isaac Okoro",
    "team": "CHI",
    "salary": 11814814,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "calebWilson",
+   "id": 1643410,
    "name": "Caleb Wilson",
    "team": "CHI",
    "salary": 10683720,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "buddyHield",
+   "id": 1627741,
    "name": "Buddy Hield",
    "team": "CHI",
    "salary": 9658536,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jalenSmith",
+   "id": 1630188,
    "name": "Jalen Smith",
    "team": "CHI",
    "salary": 9428571,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "zachCollins",
+   "id": 1628380,
    "name": "Zach Collins",
    "team": "CHI",
    "salary": 8292683,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "treJones",
+   "id": 1630200,
    "name": "Tre Jones",
    "team": "CHI",
    "salary": 8000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "matasBuzelis",
+   "id": 1641824,
    "name": "Matas Buzelis",
    "team": "CHI",
    "salary": 5715360,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "noaEssengue",
+   "id": 1642855,
    "name": "Noa Essengue",
    "team": "CHI",
    "salary": 5701200,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "dailynSwain",
+   "id": 1643517,
    "name": "Dailyn Swain",
    "team": "CHI",
    "salary": 4965480,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "leonardMiller",
+   "id": 1631159,
    "name": "Leonard Miller",
    "team": "CHI",
    "salary": 2406205,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "donovanMitchell",
+   "id": 1628378,
    "name": "Donovan Mitchell",
    "team": "CLE",
    "salary": 50105628,
    "tradableOn": 20270108,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "evanMobley",
+   "id": 1630596,
    "name": "Evan Mobley",
    "team": "CLE",
    "salary": 50105628,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jamesHarden",
+   "id": 201935,
    "name": "James Harden",
    "team": "CLE",
    "salary": 30647619,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jarrettAllen",
+   "id": 1628386,
    "name": "Jarrett Allen",
    "team": "CLE",
    "salary": 28000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "peytonWatson",
+   "id": 1631212,
    "name": "Peyton Watson",
    "team": "CLE",
    "salary": 20465116,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "samMerrill",
+   "id": 1630241,
    "name": "Sam Merrill",
    "team": "CLE",
    "salary": 9160715,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jaylonTyson",
+   "id": 1642281,
    "name": "Jaylon Tyson",
    "team": "CLE",
    "salary": 3658560,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "thomasBryant",
+   "id": 1628418,
    "name": "Thomas Bryant",
    "team": "CLE",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "marioHezonja",
+   "id": 1626209,
    "name": "Mario Hezonja",
    "team": "CLE",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "naeQwanTomlin",
+   "id": 1641772,
    "name": "Nae'Qwan Tomlin",
    "team": "CLE",
    "salary": 2411090,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "craigPorterJr",
+   "id": 1641854,
    "name": "Craig Porter Jr.",
    "team": "CLE",
    "salary": 2406205,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "tyreseProctor",
+   "id": 1642878,
    "name": "Tyrese Proctor",
    "team": "CLE",
    "salary": 2150917,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "khalifaDiop",
+   "id": 1631215,
    "name": "Khalifa Diop",
    "team": "CLE",
    "salary": 1357763,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": true,
+   "expiring": false
   },
   {
-   "id": "meleekThomas",
+   "id": 1643509,
    "name": "Meleek Thomas",
    "team": "CLE",
    "salary": 1357763,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": true,
+   "expiring": false
   },
   {
-   "id": "kyrieIrving",
+   "id": 202681,
    "name": "Kyrie Irving",
    "team": "DAL",
    "salary": 39491282,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "pJWashington",
+   "id": 1629023,
    "name": "P.J. Washington",
    "team": "DAL",
    "salary": 19813044,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "danielGafford",
+   "id": 1629655,
    "name": "Daniel Gafford",
    "team": "DAL",
    "salary": 17263584,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "santiAldama",
+   "id": 1630583,
    "name": "Santi Aldama",
    "team": "DAL",
    "salary": 17007043,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "cooperFlagg",
+   "id": 1642843,
    "name": "Cooper Flagg",
    "team": "DAL",
    "salary": 14517480,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "zaccharieRisacher",
+   "id": 1642258,
    "name": "Zaccharie Risacher",
    "team": "DAL",
    "salary": 13826040,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "calebMartin",
+   "id": 1628997,
    "name": "Caleb Martin",
    "team": "DAL",
    "salary": 10001493,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "najiMarshall",
+   "id": 1630230,
    "name": "Naji Marshall",
    "team": "DAL",
    "salary": 9428571,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "maxChristie",
+   "id": 1631108,
    "name": "Max Christie",
    "team": "DAL",
    "salary": 8285714,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "dereckLivelyII",
+   "id": 1641726,
    "name": "Dereck Lively II",
    "team": "DAL",
    "salary": 7239131,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "morezJohnsonJr",
+   "id": 1643516,
    "name": "Morez Johnson Jr.",
    "team": "DAL",
    "salary": 6754800,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "marcusSasser",
+   "id": 1631204,
    "name": "Marcus Sasser",
    "team": "DAL",
    "salary": 5198983,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "sergioDeLarrea",
+   "id": 1643547,
    "name": "Sergio de Larrea",
    "team": "DAL",
    "salary": 3182280,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "tarikBiberovic",
+   "id": 900001,
    "name": "Tarik Biberovic",
    "team": "DAL",
    "salary": 3000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "moussaCisse",
+   "id": 1630619,
    "name": "Moussa Cissé",
    "team": "DAL",
    "salary": 2185116,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": false
   },
   {
-   "id": "nikolaJokic",
+   "id": 203999,
    "name": "Nikola Jokić",
    "team": "DEN",
    "salary": 59033114,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jamalMurray",
+   "id": 1627750,
    "name": "Jamal Murray",
    "team": "DEN",
    "salary": 50105628,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "aaronGordon",
+   "id": 203932,
    "name": "Aaron Gordon",
    "team": "DEN",
    "salary": 33658037,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "cameronJohnson",
+   "id": 1629661,
    "name": "Cameron Johnson",
    "team": "DEN",
    "salary": 23062500,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "christianBraun",
+   "id": 1631128,
    "name": "Christian Braun",
    "team": "DEN",
    "salary": 21551726,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "zekeNnaji",
+   "id": 1630192,
    "name": "Zeke Nnaji",
    "team": "DEN",
    "salary": 7466667,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "spencerJones",
+   "id": 1642461,
    "name": "Spencer Jones",
    "team": "DEN",
    "salary": 6000000,
    "tradableOn": 20270115,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "julianStrawther",
+   "id": 1631124,
    "name": "Julian Strawther",
    "team": "DEN",
    "salary": 4826931,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "daRonHolmes",
+   "id": 1641747,
    "name": "DaRon Holmes",
    "team": "DEN",
    "salary": 3372120,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "deMarDeRozan",
+   "id": 201942,
    "name": "DeMar DeRozan",
    "team": "DEN",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "tyusJones",
+   "id": 1626145,
    "name": "Tyus Jones",
    "team": "DEN",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "marvinBagleyIII",
+   "id": 1628963,
    "name": "Marvin Bagley III",
    "team": "DEN",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "alphaDiallo",
+   "id": 1643813,
    "name": "Alpha Diallo",
    "team": "DEN",
    "salary": 1357763,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "trevonBrazile",
+   "id": 1642350,
    "name": "Trevon Brazile",
    "team": "DEN",
    "salary": 1357763,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "cadeCunningham",
+   "id": 1630595,
    "name": "Cade Cunningham",
    "team": "DET",
    "salary": 50105628,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jalenDuren",
+   "id": 1631105,
    "name": "Jalen Duren",
    "team": "DET",
    "salary": 40160643,
    "tradableOn": 20270115,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "johnCollins",
+   "id": 1628381,
    "name": "John Collins",
    "team": "DET",
    "salary": 17000000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "duncanRobinson",
+   "id": 1629130,
    "name": "Duncan Robinson",
    "team": "DET",
    "salary": 15992957,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "isaiahJoe",
+   "id": 1630198,
    "name": "Isaiah Joe",
    "team": "DET",
    "salary": 11323006,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "ausarThompson",
+   "id": 1641709,
    "name": "Ausar Thompson",
    "team": "DET",
    "salary": 11117925,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "ronHolland",
+   "id": 900002,
    "name": "Ron Holland",
    "team": "DET",
    "salary": 9069600,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "kevinHuerter",
+   "id": 1628989,
    "name": "Kevin Huerter",
    "team": "DET",
    "salary": 8333333,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "paulReed",
+   "id": 1630194,
    "name": "Paul Reed",
    "team": "DET",
    "salary": 5602689,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "ebukaOkorie",
+   "id": 1643536,
    "name": "Ebuka Okorie",
    "team": "DET",
    "salary": 4481280,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "danissJenkins",
+   "id": 1642450,
    "name": "Daniss Jenkins",
    "team": "DET",
    "salary": 4000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "javonteGreen",
+   "id": 1629750,
    "name": "Javonte Green",
    "team": "DET",
    "salary": 3943679,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "taureanPrince",
+   "id": 1627752,
    "name": "Taurean Prince",
    "team": "DET",
    "salary": 3815861,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "toluSmith",
+   "id": 1642449,
    "name": "Tolu Smith",
    "team": "DET",
    "salary": 2411090,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "chazLanier",
+   "id": 1642404,
    "name": "Chaz Lanier",
    "team": "DET",
    "salary": 2150917,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "stephenCurry",
+   "id": 201939,
    "name": "Stephen Curry",
    "team": "GSW",
    "salary": 62587158,
    "tradableOn": 20270212,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jimmyButler",
+   "id": 202710,
    "name": "Jimmy Butler",
    "team": "GSW",
    "salary": 56832773,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "draymondGreen",
+   "id": 203110,
    "name": "Draymond Green",
    "team": "GSW",
    "salary": 27678571,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "kristapsPorzingis",
+   "id": 204001,
    "name": "Kristaps Porziņģis",
    "team": "GSW",
    "salary": 19512195,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "mosesMoody",
+   "id": 1630541,
    "name": "Moses Moody",
    "team": "GSW",
    "salary": 12500000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "alHorford",
+   "id": 201143,
    "name": "Al Horford",
    "team": "GSW",
    "salary": 6822000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "yaxelLendeborg",
+   "id": 1642865,
    "name": "Yaxel Lendeborg",
    "team": "GSW",
    "salary": 6096240,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "brandinPodziemski",
+   "id": 1641764,
    "name": "Brandin Podziemski",
    "team": "GSW",
    "salary": 5679459,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "deAnthonyMelton",
+   "id": 1629001,
    "name": "De'Anthony Melton",
    "team": "GSW",
    "salary": 5477000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "guiSantos",
+   "id": 1630611,
    "name": "Gui Santos",
    "team": "GSW",
    "salary": 4629630,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "charlesBassey",
+   "id": 1629646,
    "name": "Charles Bassey",
    "team": "GSW",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "georgesNiang",
+   "id": 1627777,
    "name": "Georges Niang",
    "team": "GSW",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "garyPaytonII",
+   "id": 1627780,
    "name": "Gary Payton II",
    "team": "GSW",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "brandonWilliams",
+   "id": 1630314,
    "name": "Brandon Williams",
    "team": "GSW",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "willRichard",
+   "id": 1642954,
    "name": "Will Richard",
    "team": "GSW",
    "salary": 2150917,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "kevinDurant",
+   "id": 201142,
    "name": "Kevin Durant",
    "team": "HOU",
    "salary": 43902439,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "alperenSengun",
+   "id": 1630578,
    "name": "Alperen Şengün",
    "team": "HOU",
    "salary": 35642202,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "fredVanVleet",
+   "id": 1627832,
    "name": "Fred VanVleet",
    "team": "HOU",
    "salary": 25000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "jabariSmithJr",
+   "id": 1631095,
    "name": "Jabari Smith Jr.",
    "team": "HOU",
    "salary": 23643411,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "tariEason",
+   "id": 1631106,
    "name": "Tari Eason",
    "team": "HOU",
    "salary": 14051724,
    "tradableOn": 20270115,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "stevenAdams",
+   "id": 203500,
    "name": "Steven Adams",
    "team": "HOU",
    "salary": 13000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "amenThompson",
+   "id": 1641708,
    "name": "Amen Thompson",
    "team": "HOU",
    "salary": 12258609,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "reedSheppard",
+   "id": 1642263,
    "name": "Reed Sheppard",
    "team": "HOU",
    "salary": 11108880,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "clintCapela",
+   "id": 203991,
    "name": "Clint Capela",
    "team": "HOU",
    "salary": 7035000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "marcusSmart",
+   "id": 203935,
    "name": "Marcus Smart",
    "team": "HOU",
    "salary": 6064000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "isaiahCrawford",
+   "id": 1642384,
    "name": "Isaiah Crawford",
    "team": "HOU",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": false
   },
   {
-   "id": "bogdanBogdanovic",
+   "id": 203992,
    "name": "Bogdan Bogdanović",
    "team": "HOU",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "jaeSeanTate",
+   "id": 1630256,
    "name": "Jae'Sean Tate",
    "team": "HOU",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "bruceThornton",
+   "id": 1643570,
    "name": "Bruce Thornton",
    "team": "HOU",
    "salary": 1357763,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": true,
+   "expiring": false
   },
   {
-   "id": "tyreseHaliburton",
+   "id": 1630169,
    "name": "Tyrese Haliburton",
    "team": "IND",
    "salary": 48924624,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "pascalSiakam",
+   "id": 1627783,
    "name": "Pascal Siakam",
    "team": "IND",
    "salary": 48924624,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "ivicaZubac",
+   "id": 1627826,
    "name": "Ivica Zubac",
    "team": "IND",
    "salary": 20342140,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "andrewNembhard",
+   "id": 1629614,
    "name": "Andrew Nembhard",
    "team": "IND",
    "salary": 19550160,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "obiToppin",
+   "id": 1630167,
    "name": "Obi Toppin",
    "team": "IND",
    "salary": 15000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "aaronNesmith",
+   "id": 1630174,
    "name": "Aaron Nesmith",
    "team": "IND",
    "salary": 11000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "tJMcConnell",
+   "id": 204456,
    "name": "T.J. McConnell",
    "team": "IND",
    "salary": 11000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jaraceWalker",
+   "id": 1641716,
    "name": "Jarace Walker",
    "team": "IND",
    "salary": 8478542,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "kellyOubreJr",
+   "id": 1626162,
    "name": "Kelly Oubre Jr.",
    "team": "IND",
    "salary": 8050000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "benSheppard",
+   "id": 1641767,
    "name": "Ben Sheppard",
    "team": "IND",
    "salary": 5031669,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "jayHuff",
+   "id": 1630643,
    "name": "Jay Huff",
    "team": "IND",
    "salary": 2667944,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "larryNanceJr",
+   "id": 1626204,
    "name": "Larry Nance Jr.",
    "team": "IND",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "johnnyFurphy",
+   "id": 1642277,
    "name": "Johnny Furphy",
    "team": "IND",
    "salary": 2296271,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "dariusGarland",
+   "id": 1629636,
    "name": "Darius Garland",
    "team": "LAC",
    "salary": 42166510,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "brandonIngram",
+   "id": 1627742,
    "name": "Brandon Ingram",
    "team": "LAC",
    "salary": 40000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "maxStrus",
+   "id": 1629622,
    "name": "Max Strus",
    "team": "LAC",
    "salary": 16660836,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "ruiHachimura",
+   "id": 1629060,
    "name": "Rui Hachimura",
    "team": "LAC",
    "salary": 14000000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "derrickJonesJr",
+   "id": 1627884,
    "name": "Derrick Jones Jr.",
    "team": "LAC",
    "salary": 10476190,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "keatonWagler",
+   "id": 1643413,
    "name": "Keaton Wagler",
    "team": "LAC",
    "salary": 9674760,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "brookLopez",
+   "id": 201572,
    "name": "Brook Lopez",
    "team": "LAC",
    "salary": 9187500,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "gradeyDick",
+   "id": 1641711,
    "name": "Gradey Dick",
    "team": "LAC",
    "salary": 7131511,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "isaiahJackson",
+   "id": 1630543,
    "name": "Isaiah Jackson",
    "team": "LAC",
    "salary": 7000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "bradleyBeal",
+   "id": 203078,
    "name": "Bradley Beal",
    "team": "LAC",
    "salary": 6424800,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "nicolasBatum",
+   "id": 201587,
    "name": "Nicolas Batum",
    "team": "LAC",
    "salary": 5881680,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "krisDunn",
+   "id": 1627739,
    "name": "Kris Dunn",
    "team": "LAC",
    "salary": 5684800,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "jordanMiller",
+   "id": 1641757,
    "name": "Jordan Miller",
    "team": "LAC",
    "salary": 5300000,
    "tradableOn": 20270115,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "yanicKonanNiederhauser",
+   "id": 1642949,
    "name": "Yanic Konan Niederhäuser",
    "team": "LAC",
    "salary": 2880960,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "kobeSanders",
+   "id": 1642920,
    "name": "Kobe Sanders",
    "team": "LAC",
    "salary": 2622139,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "babaMiller",
+   "id": 1642394,
    "name": "Baba Miller",
    "team": "LAC",
    "salary": 1705630,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "lukaDoncic",
+   "id": 1629029,
    "name": "Luka Dončić",
    "team": "LAL",
    "salary": 49800000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "austinReaves",
+   "id": 1630559,
    "name": "Austin Reaves",
    "team": "LAL",
    "salary": 41240250,
    "tradableOn": 20270115,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "walkerKessler",
+   "id": 1631117,
    "name": "Walker Kessler",
    "team": "LAL",
    "salary": 30232558,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "quentinGrimes",
+   "id": 1629656,
    "name": "Quentin Grimes",
    "team": "LAL",
    "salary": 13953489,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "sandroMamukelashvili",
+   "id": 1630572,
    "name": "Sandro Mamukelashvili",
    "team": "LAL",
    "salary": 13000000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jarredVanderbilt",
+   "id": 1629020,
    "name": "Jarred Vanderbilt",
    "team": "LAL",
    "salary": 12428571,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "collinSexton",
+   "id": 1629012,
    "name": "Collin Sexton",
    "team": "LAL",
    "salary": 9366000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jadenHardy",
+   "id": 1630702,
    "name": "Jaden Hardy",
    "team": "LAL",
    "salary": 6000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jakeLaRavia",
+   "id": 1631222,
    "name": "Jake LaRavia",
    "team": "LAL",
    "salary": 6000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "cameronCarr",
+   "id": 1643418,
    "name": "Cameron Carr",
    "team": "LAL",
    "salary": 3315360,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "kevonLooney",
+   "id": 1626172,
    "name": "Kevon Looney",
    "team": "LAL",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "ziaireWilliams",
+   "id": 1630533,
    "name": "Ziaire Williams",
    "team": "LAL",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "matisseThybulle",
+   "id": 1629680,
    "name": "Matisse Thybulle",
    "team": "LAL",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "bronnyJames",
+   "id": 1642355,
    "name": "Bronny James",
    "team": "LAL",
    "salary": 2296271,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "adouThiero",
+   "id": 1642876,
    "name": "Adou Thiero",
    "team": "LAL",
    "salary": 2150917,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jeramiGrant",
+   "id": 203924,
    "name": "Jerami Grant",
    "team": "MEM",
    "salary": 34206898,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "isaiahStewart",
+   "id": 1630191,
    "name": "Isaiah Stewart",
    "team": "MEM",
    "salary": 15000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "cameronBoozer",
+   "id": 1643409,
    "name": "Cameron Boozer",
    "team": "MEM",
    "salary": 11849760,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "tyJerome",
+   "id": 1629660,
    "name": "Ty Jerome",
    "team": "MEM",
    "salary": 9220050,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "quintenPost",
+   "id": 1642366,
    "name": "Quinten Post",
    "team": "MEM",
    "salary": 8285714,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "taylorHendricks",
+   "id": 1641707,
    "name": "Taylor Hendricks",
    "team": "MEM",
    "salary": 7805900,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "zachEdey",
+   "id": 1641744,
    "name": "Zach Edey",
    "team": "MEM",
    "salary": 6332760,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "cedricCoward",
+   "id": 1642907,
    "name": "Cedric Coward",
    "team": "MEM",
    "salary": 6001080,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "krisMurray",
+   "id": 1631200,
    "name": "Kris Murray",
    "team": "MEM",
    "salary": 5315004,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "karimLopez",
+   "id": 1643510,
    "name": "Karim López",
    "team": "MEM",
    "salary": 3746760,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "olivierMaxenceProsper",
+   "id": 1641765,
    "name": "Olivier-Maxence Prosper",
    "team": "MEM",
    "salary": 2497812,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "scottyPippenJr",
+   "id": 1630590,
    "name": "Scotty Pippen Jr.",
    "team": "MEM",
    "salary": 2461462,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "camSpencer",
+   "id": 1642285,
    "name": "Cam Spencer",
    "team": "MEM",
    "salary": 2411090,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "gGJacksonII",
+   "id": 1641713,
    "name": "GG Jackson II",
    "team": "MEM",
    "salary": 2406205,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "jaylenWells",
+   "id": 1642377,
    "name": "Jaylen Wells",
    "team": "MEM",
    "salary": 2296271,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "giannisAntetokounmpo",
+   "id": 203507,
    "name": "Giannis Antetokounmpo",
    "team": "MIA",
    "salary": 58456566,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "bamAdebayo",
+   "id": 1628389,
    "name": "Bam Adebayo",
    "team": "MIA",
    "salary": 49800000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "andrewWiggins",
+   "id": 203952,
    "name": "Andrew Wiggins",
    "team": "MIA",
    "salary": 30169644,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "nikolaJovic",
+   "id": 1631107,
    "name": "Nikola Jović",
    "team": "MIA",
    "salary": 16200000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "bobbyPortis",
+   "id": 1626171,
    "name": "Bobby Portis",
    "team": "MIA",
    "salary": 14521414,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "davionMitchell",
+   "id": 1630558,
    "name": "Davion Mitchell",
    "team": "MIA",
    "salary": 12400000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "timHardawayJr",
+   "id": 203501,
    "name": "Tim Hardaway Jr.",
    "team": "MIA",
    "salary": 6500000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "klayThompson",
+   "id": 202691,
    "name": "Klay Thompson",
    "team": "MIA",
    "salary": 5600000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "druSmith",
+   "id": 1630696,
    "name": "Dru Smith",
    "team": "MIA",
    "salary": 2584539,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "simoneFontecchio",
+   "id": 1631323,
    "name": "Simone Fontecchio",
    "team": "MIA",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "nickRichards",
+   "id": 1630208,
    "name": "Nick Richards",
    "team": "MIA",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "pelleLarsson",
+   "id": 1641796,
    "name": "Pelle Larsson",
    "team": "MIA",
    "salary": 2296271,
    "tradableOn": 20270212,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "myronGardner",
+   "id": 1642066,
    "name": "Myron Gardner",
    "team": "MIA",
    "salary": 2150917,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "ryanConwell",
+   "id": 1643553,
    "name": "Ryan Conwell",
    "team": "MIA",
    "salary": 1357763,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": true,
+   "expiring": false
   },
   {
-   "id": "tylerHerro",
+   "id": 1629639,
    "name": "Tyler Herro",
    "team": "MIL",
    "salary": 33000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "mylesTurner",
+   "id": 1626167,
    "name": "Myles Turner",
    "team": "MIL",
    "salary": 26584164,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "kyleKuzma",
+   "id": 1628398,
    "name": "Kyle Kuzma",
    "team": "MIL",
    "salary": 20345152,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "garyTrentJr",
+   "id": 1629018,
    "name": "Gary Trent Jr.",
    "team": "MIL",
    "salary": 15200000,
    "tradableOn": 20270115,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "carisLeVert",
+   "id": 1627747,
    "name": "Caris LeVert",
    "team": "MIL",
    "salary": 14809200,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "aJGreen",
+   "id": 900003,
    "name": "A.J. Green",
    "team": "MIL",
    "salary": 10044644,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "braydenBurries",
+   "id": 1643415,
    "name": "Brayden Burries",
    "team": "MIL",
    "salary": 6417360,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jaimeJaquezJr",
+   "id": 1631170,
    "name": "Jaime Jaquez Jr.",
    "team": "MIL",
    "salary": 5939141,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "ousmaneDieng",
+   "id": 1631172,
    "name": "Ousmane Dieng",
    "team": "MIL",
    "salary": 5750000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "nateAment",
+   "id": 1643417,
    "name": "Nate Ament",
    "team": "MIL",
    "salary": 5502000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "kelElWare",
+   "id": 1642276,
    "name": "Kel'el Ware",
    "team": "MIL",
    "salary": 4654920,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "ryanRollins",
+   "id": 1631157,
    "name": "Ryan Rollins",
    "team": "MIL",
    "salary": 4000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "kasparasJakucionis",
+   "id": 1642857,
    "name": "Kasparas Jakučionis",
    "team": "MIL",
    "salary": 3841680,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jerichoSims",
+   "id": 1630579,
    "name": "Jericho Sims",
    "team": "MIL",
    "salary": 2801346,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "peteNance",
+   "id": 1631250,
    "name": "Pete Nance",
    "team": "MIL",
    "salary": 2537526,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "bogoljubMarkovic",
+   "id": 1642881,
    "name": "Bogoljub Markovic",
    "team": "MIL",
    "salary": 1357763,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": true,
+   "expiring": false
   },
   {
-   "id": "anthonyEdwards",
+   "id": 1630162,
    "name": "Anthony Edwards",
    "team": "MIN",
    "salary": 48924624,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "laMeloBall",
+   "id": 1630163,
    "name": "LaMelo Ball",
    "team": "MIN",
    "salary": 40770520,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "rudyGobert",
+   "id": 203497,
    "name": "Rudy Gobert",
    "team": "MIN",
    "salary": 36500000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jadenMcDaniels",
+   "id": 1630183,
    "name": "Jaden McDaniels",
    "team": "MIN",
    "salary": 26200001,
    "tradableOn": 20270212,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "ayoDosunmu",
+   "id": 1630245,
    "name": "Ayo Dosunmu",
    "team": "MIN",
    "salary": 19310345,
    "tradableOn": 20270115,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "donteDiVincenzo",
+   "id": 1628978,
    "name": "Donte DiVincenzo",
    "team": "MIN",
    "salary": 12535000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "jonathanKuminga",
+   "id": 1630228,
    "name": "Jonathan Kuminga",
    "team": "MIN",
    "salary": 6064000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "codyWilliams",
+   "id": 1642262,
    "name": "Cody Williams",
    "team": "MIN",
    "salary": 6015600,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "joanBeringer",
+   "id": 1642866,
    "name": "Joan Beringer",
    "team": "MIN",
    "salary": 4411200,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jaylenClark",
+   "id": 1641740,
    "name": "Jaylen Clark",
    "team": "MIN",
    "salary": 3086420,
    "tradableOn": 20270115,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "bonesHyland",
+   "id": 1630538,
    "name": "Bones Hyland",
    "team": "MIN",
    "salary": 2845883,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "terrenceShannonJr",
+   "id": 1630545,
    "name": "Terrence Shannon Jr.",
    "team": "MIN",
    "salary": 2801640,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "treyLyles",
+   "id": 1626168,
    "name": "Trey Lyles",
    "team": "MIN",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "isaiahEvans",
+   "id": 1642912,
    "name": "Isaiah Evans",
    "team": "MIN",
    "salary": 1357763,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": true,
+   "expiring": false
   },
   {
-   "id": "zionWilliamson",
+   "id": 1629627,
    "name": "Zion Williamson",
    "team": "NOP",
    "salary": 42166510,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jalenGreen",
+   "id": 1630224,
    "name": "Jalen Green",
    "team": "NOP",
    "salary": 36251166,
    "tradableOn": 0,
    "aloneUntil": 20270203,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jordanPoole",
+   "id": 1629673,
    "name": "Jordan Poole",
    "team": "NOP",
    "salary": 34044642,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "treyMurphyIII",
+   "id": 1630530,
    "name": "Trey Murphy III",
    "team": "NOP",
    "salary": 27000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "herbertJones",
+   "id": 1630529,
    "name": "Herbert Jones",
    "team": "NOP",
    "salary": 14898786,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jeremiahFears",
+   "id": 1642847,
    "name": "Jeremiah Fears",
    "team": "NOP",
    "salary": 7896240,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "bennedictMathurin",
+   "id": 1631097,
    "name": "Bennedict Mathurin",
    "team": "NOP",
    "salary": 7804878,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "saddiqBey",
+   "id": 1630180,
    "name": "Saddiq Bey",
    "team": "NOP",
    "salary": 6440678,
    "tradableOn": 20270212,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "derikQueen",
+   "id": 1642852,
    "name": "Derik Queen",
    "team": "NOP",
    "salary": 5416080,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "deAndreJordan",
+   "id": 201599,
    "name": "DeAndre Jordan",
    "team": "NOP",
    "salary": 3876529,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": false
   },
   {
-   "id": "yvesMissi",
+   "id": 1642274,
    "name": "Yves Missi",
    "team": "NOP",
    "salary": 3512760,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "aJJohnson",
+   "id": 1642358,
    "name": "AJ Johnson",
    "team": "NOP",
    "salary": 3237120,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "bryceMcGowens",
+   "id": 1631121,
    "name": "Bryce McGowens",
    "team": "NOP",
    "salary": 2584539,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "trendonWatford",
+   "id": 1630570,
    "name": "Trendon Watford",
    "team": "NOP",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "karloMatkovic",
+   "id": 1631255,
    "name": "Karlo Matković",
    "team": "NOP",
    "salary": 2296271,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "karlAnthonyTowns",
+   "id": 1626157,
    "name": "Karl-Anthony Towns",
    "team": "NYK",
    "salary": 57078728,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "oGAnunoby",
+   "id": 1628384,
    "name": "OG Anunoby",
    "team": "NYK",
    "salary": 42500000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jalenBrunson",
+   "id": 1628973,
    "name": "Jalen Brunson",
    "team": "NYK",
    "salary": 37739521,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "mikalBridges",
+   "id": 1628969,
    "name": "Mikal Bridges",
    "team": "NYK",
    "salary": 33482145,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "joshHart",
+   "id": 1628404,
    "name": "Josh Hart",
    "team": "NYK",
    "salary": 20923760,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "landryShamet",
+   "id": 1629013,
    "name": "Landry Shamet",
    "team": "NYK",
    "salary": 5357143,
    "tradableOn": 20270115,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "joseAlvarado",
+   "id": 1630631,
    "name": "Jose Alvarado",
    "team": "NYK",
    "salary": 4500000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "milesMcBride",
+   "id": 1630540,
    "name": "Miles McBride",
    "team": "NYK",
    "salary": 3956523,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "pacomeDadiet",
+   "id": 1642359,
    "name": "Pacôme Dadiet",
    "team": "NYK",
    "salary": 2983680,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jamesWiseman",
+   "id": 1630164,
    "name": "James Wiseman",
    "team": "NYK",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "andreDrummond",
+   "id": 203083,
    "name": "Andre Drummond",
    "team": "NYK",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "jordanClarkson",
+   "id": 203903,
    "name": "Jordan Clarkson",
    "team": "NYK",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "tylerKolek",
+   "id": 1642278,
    "name": "Tyler Kolek",
    "team": "NYK",
    "salary": 2296271,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "mohamedDiawara",
+   "id": 1642885,
    "name": "Mohamed Diawara",
    "team": "NYK",
    "salary": 2232143,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jalenWilliams",
+   "id": 1631114,
    "name": "Jalen Williams",
    "team": "OKC",
    "salary": 41500000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "chetHolmgren",
+   "id": 1631096,
    "name": "Chet Holmgren",
    "team": "OKC",
    "salary": 41500000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "shaiGilgeousAlexander",
+   "id": 1628983,
    "name": "Shai Gilgeous-Alexander",
    "team": "OKC",
    "salary": 40806150,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "isaiahHartenstein",
+   "id": 1628392,
    "name": "Isaiah Hartenstein",
    "team": "OKC",
    "salary": 23148148,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "alexCaruso",
+   "id": 1627936,
    "name": "Alex Caruso",
    "team": "OKC",
    "salary": 19550160,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jaylinWilliams",
+   "id": 1631119,
    "name": "Jaylin Williams",
    "team": "OKC",
    "salary": 7774648,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "casonWallace",
+   "id": 1641717,
    "name": "Cason Wallace",
    "team": "OKC",
    "salary": 7420806,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "adayMara",
+   "id": 1643530,
    "name": "Aday Mara",
    "team": "OKC",
    "salary": 5791680,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "nikolaTopic",
+   "id": 1642260,
    "name": "Nikola Topić",
    "team": "OKC",
    "salary": 5429760,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "kenrichWilliams",
+   "id": 1629026,
    "name": "Kenrich Williams",
    "team": "OKC",
    "salary": 5000000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "thomasSorber",
+   "id": 900004,
    "name": "Thomas Sorber",
    "team": "OKC",
    "salary": 4887720,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "bennettStirtz",
+   "id": 1642892,
    "name": "Bennett Stirtz",
    "team": "OKC",
    "salary": 4717320,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jaredMcCain",
+   "id": 1642272,
    "name": "Jared McCain",
    "team": "OKC",
    "salary": 4422600,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "niqueClifford",
+   "id": 1642363,
    "name": "Nique Clifford",
    "team": "OKC",
    "salary": 3263400,
    "tradableOn": 0,
    "aloneUntil": 20270108,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "ajayMitchell",
+   "id": 1642349,
    "name": "Ajay Mitchell",
    "team": "OKC",
    "salary": 2850000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "franzWagner",
+   "id": 1630532,
    "name": "Franz Wagner",
    "team": "ORL",
    "salary": 41754690,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "paoloBanchero",
+   "id": 1631094,
    "name": "Paolo Banchero",
    "team": "ORL",
    "salary": 41500000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "desmondBane",
+   "id": 1630217,
    "name": "Desmond Bane",
    "team": "ORL",
    "salary": 39446090,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jalenSuggs",
+   "id": 1630591,
    "name": "Jalen Suggs",
    "team": "ORL",
    "salary": 32400000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "wendellCarterJr",
+   "id": 1628976,
    "name": "Wendell Carter Jr.",
    "team": "ORL",
    "salary": 18102000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jonathanIsaac",
+   "id": 1628371,
    "name": "Jonathan Isaac",
    "team": "ORL",
    "salary": 10449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "anthonyBlack",
+   "id": 1641710,
    "name": "Anthony Black",
    "team": "ORL",
    "salary": 10106316,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "gogaBitadze",
+   "id": 1629048,
    "name": "Goga Bitadze",
    "team": "ORL",
    "salary": 7608696,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "tristanDaSilva",
+   "id": 1641783,
    "name": "Tristan Da Silva",
    "team": "ORL",
    "salary": 3991200,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jaseRichardson",
+   "id": 1642859,
    "name": "Jase Richardson",
    "team": "ORL",
    "salary": 3132360,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jamalCain",
+   "id": 1631288,
    "name": "Jamal Cain",
    "team": "ORL",
    "salary": 2584539,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "jevonCarter",
+   "id": 1628975,
    "name": "Jevon Carter",
    "team": "ORL",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "nikolaVucevic",
+   "id": 202696,
    "name": "Nikola Vučević",
    "team": "ORL",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "kevinPorterJr",
+   "id": 1629645,
    "name": "Kevin Porter Jr.",
    "team": "ORL",
    "salary": 2431769,
    "tradableOn": 20270212,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": false
   },
   {
-   "id": "noahPenda",
+   "id": 1642869,
    "name": "Noah Penda",
    "team": "ORL",
    "salary": 2150917,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "joelEmbiid",
+   "id": 203954,
    "name": "Joel Embiid",
    "team": "PHI",
    "salary": 58100000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jaylenBrown",
+   "id": 1627759,
    "name": "Jaylen Brown",
    "team": "PHI",
    "salary": 57078728,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "tyreseMaxey",
+   "id": 1630178,
    "name": "Tyrese Maxey",
    "team": "PHI",
    "salary": 40770520,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "vJEdgecombe",
+   "id": 1642845,
    "name": "VJ Edgecombe",
    "team": "PHI",
    "salary": 11663880,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "deanWade",
+   "id": 1629731,
    "name": "Dean Wade",
    "team": "PHI",
    "salary": 9000000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "anferneeSimons",
+   "id": 1629014,
    "name": "Anfernee Simons",
    "team": "PHI",
    "salary": 6000000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "leBronJames",
+   "id": 2544,
    "name": "LeBron James",
    "team": "PHI",
    "salary": 3876529,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": false
   },
   {
-   "id": "labaronPhilonJr",
+   "id": 1642889,
    "name": "Labaron Philon Jr.",
    "team": "PHI",
    "salary": 3597120,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "dominickBarlow",
+   "id": 1631230,
    "name": "Dominick Barlow",
    "team": "PHI",
    "salary": 3415000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "arielHukporti",
+   "id": 1630574,
    "name": "Ariel Hukporti",
    "team": "PHI",
    "salary": 3400000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "jabariWalker",
+   "id": 1631133,
    "name": "Jabari Walker",
    "team": "PHI",
    "salary": 2584539,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "kentaviousCaldwellPope",
+   "id": 203484,
    "name": "Kentavious Caldwell-Pope",
    "team": "PHI",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "justinEdwards",
+   "id": 1642348,
    "name": "Justin Edwards",
    "team": "PHI",
    "salary": 2411090,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "ademBona",
+   "id": 1641737,
    "name": "Adem Bona",
    "team": "PHI",
    "salary": 2296271,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "devinBooker",
+   "id": 1626164,
    "name": "Devin Booker",
    "team": "PHX",
    "salary": 57078728,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "dejounteMurray",
+   "id": 1627749,
    "name": "Dejounte Murray",
    "team": "PHX",
    "salary": 32785071,
    "tradableOn": 0,
    "aloneUntil": 20270203,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "milesBridges",
+   "id": 1628970,
    "name": "Miles Bridges",
    "team": "PHX",
    "salary": 22826087,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "dillonBrooks",
+   "id": 1628415,
    "name": "Dillon Brooks",
    "team": "PHX",
    "salary": 19992727,
    "tradableOn": 20270208,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "markWilliams",
+   "id": 1631109,
    "name": "Mark Williams",
    "team": "PHX",
    "salary": 11728395,
    "tradableOn": 20270115,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "collinGillespie",
+   "id": 1631221,
    "name": "Collin Gillespie",
    "team": "PHX",
    "salary": 10714286,
    "tradableOn": 20270115,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "khamanMaluach",
+   "id": 1642863,
    "name": "Khaman Maluach",
    "team": "PHX",
    "salary": 6316680,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "lukeKennard",
+   "id": 1628379,
    "name": "Luke Kennard",
    "team": "PHX",
    "salary": 6064000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jordanGoodwin",
+   "id": 1630692,
    "name": "Jordan Goodwin",
    "team": "PHX",
    "salary": 5864198,
    "tradableOn": 20270115,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "koaPeat",
+   "id": 1643520,
    "name": "Koa Peat",
    "team": "PHX",
    "salary": 2926800,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "ryanDunn",
+   "id": 1642346,
    "name": "Ryan Dunn",
    "team": "PHX",
    "salary": 2784240,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jamareeBouyea",
+   "id": 1631123,
    "name": "Jamaree Bouyea",
    "team": "PHX",
    "salary": 2584539,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "osoIghodaro",
+   "id": 1642345,
    "name": "Oso Ighodaro",
    "team": "PHX",
    "salary": 2296271,
    "tradableOn": 20270212,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "rasheerFleming",
+   "id": 1642853,
    "name": "Rasheer Fleming",
    "team": "PHX",
    "salary": 2150917,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jaMorant",
+   "id": 1629630,
    "name": "Ja Morant",
    "team": "POR",
    "salary": 42166510,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jrueHoliday",
+   "id": 201950,
    "name": "Jrue Holiday",
    "team": "POR",
    "salary": 34800000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "shaedonSharpe",
+   "id": 1631101,
    "name": "Shaedon Sharpe",
    "team": "POR",
    "salary": 20089287,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "toumaniCamara",
+   "id": 1641739,
    "name": "Toumani Camara",
    "team": "POR",
    "salary": 18080358,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "robertWilliams",
+   "id": 1629057,
    "name": "Robert Williams",
    "team": "POR",
    "salary": 13968254,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "scootHenderson",
+   "id": 1630703,
    "name": "Scoot Henderson",
    "team": "POR",
    "salary": 13585523,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "damianLillard",
+   "id": 203081,
    "name": "Damian Lillard",
    "team": "POR",
    "salary": 13398800,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "deniAvdija",
+   "id": 1630166,
    "name": "Deni Avdija",
    "team": "POR",
    "salary": 13125000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "donovanClingan",
+   "id": 1642270,
    "name": "Donovan Clingan",
    "team": "POR",
    "salary": 7519920,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "yangHansen",
+   "id": 1642905,
    "name": "Yang Hansen",
    "team": "POR",
    "salary": 4643520,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "micahPotter",
+   "id": 1630695,
    "name": "Micah Potter",
    "team": "POR",
    "salary": 2801346,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "vitKrejci",
+   "id": 1630249,
    "name": "Vít Krejčí",
    "team": "POR",
    "salary": 2667944,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "sidyCissoko",
+   "id": 1631321,
    "name": "Sidy Cissoko",
    "team": "POR",
    "salary": 2497812,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "brandenCarlson",
+   "id": 1642382,
    "name": "Branden Carlson",
    "team": "POR",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "zachLaVine",
+   "id": 203897,
    "name": "Zach LaVine",
    "team": "SAC",
    "salary": 48967380,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "domantasSabonis",
+   "id": 1627734,
    "name": "Domantas Sabonis",
    "team": "SAC",
    "salary": 45472000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "deAndreHunter",
+   "id": 1629631,
    "name": "De'Andre Hunter",
    "team": "SAC",
    "salary": 24910714,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "keeganMurray",
+   "id": 1631099,
    "name": "Keegan Murray",
    "team": "SAC",
    "salary": 24137936,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "malikMonk",
+   "id": 1628370,
    "name": "Malik Monk",
    "team": "SAC",
    "salary": 20190035,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "dariusAcuffJr",
+   "id": 1643411,
    "name": "Darius Acuff Jr.",
    "team": "SAC",
    "salary": 8021640,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "preciousAchiuwa",
+   "id": 1630173,
    "name": "Precious Achiuwa",
    "team": "SAC",
    "salary": 5477000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "alexKaraban",
+   "id": 1642284,
    "name": "Alex Karaban",
    "team": "SAC",
    "salary": 2948280,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "daeqwonPlowden",
+   "id": 1631342,
    "name": "Daeqwon Plowden",
    "team": "SAC",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": false
   },
   {
-   "id": "benSimmons",
+   "id": 900005,
    "name": "Ben Simmons",
    "team": "SAC",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "maximeRaynaud",
+   "id": 1642875,
    "name": "Maxime Raynaud",
    "team": "SAC",
    "salary": 2150917,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "masonPlumlee",
+   "id": 203486,
    "name": "Mason Plumlee",
    "team": "SAC",
    "salary": 2139724,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "gabeVincent",
+   "id": 1629216,
    "name": "Gabe Vincent",
    "team": "SAC",
    "salary": 1970799,
    "tradableOn": 20270212,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "emanuelSharp",
+   "id": 1643567,
    "name": "Emanuel Sharp",
    "team": "SAC",
    "salary": 1357763,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": true,
+   "expiring": false
   },
   {
-   "id": "deAaronFox",
+   "id": 1628368,
    "name": "De'Aaron Fox",
    "team": "SAS",
    "salary": 49800000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "devinVassell",
+   "id": 1630170,
    "name": "Devin Vassell",
    "team": "SAS",
    "salary": 27000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "keldonJohnson",
+   "id": 1629640,
    "name": "Keldon Johnson",
    "team": "SAS",
    "salary": 17500000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "victorWembanyama",
+   "id": 1641705,
    "name": "Victor Wembanyama",
    "team": "SAS",
    "salary": 16868246,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "tobiasHarris",
+   "id": 202699,
    "name": "Tobias Harris",
    "team": "SAS",
    "salary": 15044000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "julianChampagnie",
+   "id": 1630577,
    "name": "Julian Champagnie",
    "team": "SAS",
    "salary": 13888889,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "dylanHarper",
+   "id": 1642844,
    "name": "Dylan Harper",
    "team": "SAS",
    "salary": 12989040,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "lukeKornet",
+   "id": 1628436,
    "name": "Luke Kornet",
    "team": "SAS",
    "salary": 10450000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "stephonCastle",
+   "id": 1642264,
    "name": "Stephon Castle",
    "team": "SAS",
    "salary": 10015920,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "harrisonBarnes",
+   "id": 203084,
    "name": "Harrison Barnes",
    "team": "SAS",
    "salary": 8000000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "carterBryant",
+   "id": 1642868,
    "name": "Carter Bryant",
    "team": "SAS",
    "salary": 5145360,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jaydenQuaintance",
+   "id": 900006,
    "name": "Jayden Quaintance",
    "team": "SAS",
    "salary": 3902760,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "tarrisReedJr",
+   "id": 1643542,
    "name": "Tarris Reed Jr.",
    "team": "SAS",
    "salary": 3076920,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jordanMcLaughlin",
+   "id": 1629162,
    "name": "Jordan McLaughlin",
    "team": "SAS",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "kawhiLeonard",
+   "id": 202695,
    "name": "Kawhi Leonard",
    "team": "TOR",
    "salary": 50300000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "scottieBarnes",
+   "id": 1630567,
    "name": "Scottie Barnes",
    "team": "TOR",
    "salary": 41754690,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "immanuelQuickley",
+   "id": 1630193,
    "name": "Immanuel Quickley",
    "team": "TOR",
    "salary": 32500000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "rJBarrett",
+   "id": 1629628,
    "name": "RJ Barrett",
    "team": "TOR",
    "salary": 29616071,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "jakobPoeltl",
+   "id": 1627751,
    "name": "Jakob Poeltl",
    "team": "TOR",
    "salary": 19500000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "collinMurrayBoyles",
+   "id": 1642867,
    "name": "Collin Murray-Boyles",
    "team": "TOR",
    "salary": 6649560,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "allenGraves",
+   "id": 1643512,
    "name": "Allen Graves",
    "team": "TOR",
    "salary": 4065720,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jaKobeWalter",
+   "id": 1642266,
    "name": "Ja'Kobe Walter",
    "team": "TOR",
    "salary": 3811800,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "kyleAnderson",
+   "id": 203937,
    "name": "Kyle Anderson",
    "team": "TOR",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   },
   {
-   "id": "trayceJacksonDavis",
+   "id": 1631218,
    "name": "Trayce Jackson-Davis",
    "team": "TOR",
    "salary": 2406205,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "jamisonBattle",
+   "id": 1642419,
    "name": "Jamison Battle",
    "team": "TOR",
    "salary": 2296271,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "jamalShead",
+   "id": 1642347,
    "name": "Jamal Shead",
    "team": "TOR",
    "salary": 2296271,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "alijahMartin",
+   "id": 1642918,
    "name": "Alijah Martin",
    "team": "TOR",
    "salary": 2185116,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": false
   },
   {
-   "id": "jadenBradley",
+   "id": 1643558,
    "name": "Jaden Bradley",
    "team": "TOR",
    "salary": 1357763,
    "tradableOn": 20261221,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": true,
+   "expiring": false
   },
   {
-   "id": "jarenJacksonJr",
+   "id": 1628991,
    "name": "Jaren Jackson Jr.",
    "team": "UTA",
    "salary": 49000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "lauriMarkkanen",
+   "id": 1628374,
    "name": "Lauri Markkanen",
    "team": "UTA",
    "salary": 46113154,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "joshGreen",
+   "id": 1630182,
    "name": "Josh Green",
    "team": "UTA",
    "salary": 14679012,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "darrynPeterson",
+   "id": 1643408,
    "name": "Darryn Peterson",
    "team": "UTA",
    "salary": 13195320,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jusufNurkic",
+   "id": 203994,
    "name": "Jusuf Nurkić",
    "team": "UTA",
    "salary": 10576923,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "aceBailey",
+   "id": 1642846,
    "name": "Ace Bailey",
    "team": "UTA",
    "salary": 9523080,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "keyonteGeorge",
+   "id": 1641718,
    "name": "Keyonte George",
    "team": "UTA",
    "salary": 6563925,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "joshOkogie",
+   "id": 1629006,
    "name": "Josh Okogie",
    "team": "UTA",
    "salary": 6000000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "jaxsonHayes",
+   "id": 1629637,
    "name": "Jaxson Hayes",
    "team": "UTA",
    "salary": 6000000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "briceSensabaugh",
+   "id": 1641729,
    "name": "Brice Sensabaugh",
    "team": "UTA",
    "salary": 4862237,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "sviMykhailiuk",
+   "id": 1629004,
    "name": "Svi Mykhailiuk",
    "team": "UTA",
    "salary": 3850000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "moBamba",
+   "id": 1628964,
    "name": "Mo Bamba",
    "team": "UTA",
    "salary": 3286399,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": false
   },
   {
-   "id": "kyleFilipowski",
+   "id": 1642271,
    "name": "Kyle Filipowski",
    "team": "UTA",
    "salary": 3000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "isaiahCollier",
+   "id": 1642268,
    "name": "Isaiah Collier",
    "team": "UTA",
    "salary": 2763960,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "camThomas",
+   "id": 1630560,
    "name": "Cam Thomas",
    "team": "UTA",
    "salary": 2175301,
    "tradableOn": 20270212,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": false
   },
   {
-   "id": "anthonyDavis",
+   "id": 203076,
    "name": "Anthony Davis",
    "team": "WAS",
    "salary": 58456566,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "traeYoung",
+   "id": 1629027,
    "name": "Trae Young",
    "team": "WAS",
    "salary": 49488300,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "aJDybantsa",
+   "id": 1643407,
    "name": "AJ Dybantsa",
    "team": "WAS",
    "salary": 14748000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "alexSarr",
+   "id": 1642259,
    "name": "Alex Sarr",
    "team": "WAS",
    "salary": 12370680,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "bilalCoulibaly",
+   "id": 1641731,
    "name": "Bilal Coulibaly",
    "team": "WAS",
    "salary": 9240012,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "treJohnson",
+   "id": 1642848,
    "name": "Tre Johnson",
    "team": "WAS",
    "salary": 8649600,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "deandreAyton",
+   "id": 1629028,
    "name": "Deandre Ayton",
    "team": "WAS",
    "salary": 8104000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": true
   },
   {
-   "id": "treMann",
+   "id": 1630544,
    "name": "Tre Mann",
    "team": "WAS",
    "salary": 8000000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "khrisMiddleton",
+   "id": 203114,
    "name": "Khris Middleton",
    "team": "WAS",
    "salary": 5591122,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "bubCarrington",
+   "id": 1642267,
    "name": "Bub Carrington",
    "team": "WAS",
    "salary": 4900560,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "willRiley",
+   "id": 1642860,
    "name": "Will Riley",
    "team": "WAS",
    "salary": 3688320,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "kyshawnGeorge",
+   "id": 1642273,
    "name": "Kyshawn George",
    "team": "WAS",
    "salary": 3108000,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "justinChampagnie",
+   "id": 1630551,
    "name": "Justin Champagnie",
    "team": "WAS",
    "salary": 2667944,
    "tradableOn": 0,
    "aloneUntil": 0,
-   "min": false
+   "min": false,
+   "ms": false,
+   "expiring": false
   },
   {
-   "id": "anthonyGill",
+   "id": 1630264,
    "name": "Anthony Gill",
    "team": "WAS",
    "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": true
+   "min": true,
+   "ms": true,
+   "expiring": true
   }
  ],
  "sources": {
