@@ -92,7 +92,7 @@ theorem denver_ends_under_first_apron :
 theorem denver_no_combining_if_still_over (t : Trade) (hden : Team.DEN ∈ teams t)
     (hna : (side season2026 books today t .DEN).absorbs season2026 = false)
     (hfit : matchable ((side season2026 books today t .DEN).rules1 season2026)
-      (side season2026 books today t .DEN).outs (side season2026 books today t .DEN).insM = false) :
+      (side season2026 books today t .DEN).outs (side season2026 books today t .DEN).ins = false) :
     legal season2026 books today t = false := by
   have hne := apron2_no_aggregation season2026 .DEN _ hna hfit
   obtain ⟨x, hx⟩ := List.exists_mem_of_ne_nil _ hne
@@ -115,6 +115,15 @@ theorem atlanta_split_is_legal : legal season2026 books today atlantaSplit = tru
 theorem clifford_does_not_block_okc :
     matchProblems season2026 .OKC (side season2026 books today
       [⟨jalenWilliams, .BOS⟩, ⟨alexCaruso, .BOS⟩, ⟨niqueClifford, .BOS⟩, ⟨jaysonTatum, .OKC⟩] .OKC) = [] := by
+  decide +kernel
+
+/-- Phoenix ($216.2M, over the first apron) sends Booker and Murray (just acquired, can't be
+    aggregated until Feb 3) to Brooklyn for Porter and Randle, ending at $200.5M, under the
+    apron. The apron test reads salary after the trade, so Phoenix gets expanded matching:
+    Booker covers Porter, Murray alone covers Randle. -/
+theorem phoenix_ends_under_apron_and_splits :
+    legal season2026 books today
+      [⟨devinBooker, .BKN⟩, ⟨dejounteMurray, .BKN⟩, ⟨michaelPorterJr, .PHX⟩, ⟨juliusRandle, .PHX⟩] = true := by
   decide +kernel
 
 /-! ## Who can trade for Jokić? -/

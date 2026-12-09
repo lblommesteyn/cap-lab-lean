@@ -50,14 +50,14 @@ theorem mem_labelings (k : Nat) : ∀ (n : Nat) (l : List Nat),
 
 /-- **Soundness and completeness of the salary-matching search**: the checker says yes
     exactly when a valid plan exists. -/
-theorem matchable_iff (r : MatchRules) (outs : List Out) (ins : List Nat) :
+theorem matchable_iff (r : MatchRules) (outs : List Out) (ins : List In) :
     matchable r outs ins = true ↔ Matchable r outs ins := by
   simp only [matchable, Matchable, List.any_eq_true, mem_labelings _ _]
   constructor
   · rintro ⟨og, ⟨hol, hog⟩, ig, ⟨hil, hig⟩, hp⟩
-    exact ⟨og, ig, hol, fun x hx => by have := hog x hx; omega, hil, hig, hp⟩
+    exact ⟨og, ig, hol, fun x hx => by have := hog x hx; omega, hil, fun x hx => by have := hig x hx; omega, hp⟩
   · rintro ⟨og, ig, hol, hog, hil, hig, hp⟩
-    exact ⟨og, ⟨hol, fun x hx => by have := hog x hx; omega⟩, ig, ⟨hil, hig⟩, hp⟩
+    exact ⟨og, ⟨hol, fun x hx => by have := hog x hx; omega⟩, ig, ⟨hil, fun x hx => by have := hig x hx; omega⟩, hp⟩
 
 /-! ## Adding up over groups -/
 
@@ -126,6 +126,19 @@ theorem rsum_members_eq {α : Type} (f : α → Nat) (G : Nat) :
     have : l < G := hl l (by simp)
     simp [this]
 
+theorem mem_members {α : Type} : ∀ (xs : List α) (lab : List Nat) (g : Nat) (x : α),
+    x ∈ members xs lab g → x ∈ xs
+  | [], _, _, _, h => by simp [members] at h
+  | _ :: _, [], _, _, h => by simp [members] at h
+  | y :: ys, l :: ls, g, x, h => by
+    by_cases hl : l = g
+    · simp only [members, hl, ite_true, List.mem_cons] at h
+      rcases h with h | h
+      · simp [h]
+      · exact List.mem_cons_of_mem _ (mem_members ys ls g x h)
+    · simp only [members, hl, ite_false] at h
+      exact List.mem_cons_of_mem _ (mem_members ys ls g x h)
+
 /-- A valid group at 100% takes back no more than it sends. -/
 theorem groupOK_100 (r : MatchRules) (hr : ∀ o, r.allow o = o) (O : List Out) (I : List Nat)
     (h : groupOK r O I = true) : I.sum ≤ (O.map (·.salary)).sum := by
@@ -136,47 +149,57 @@ theorem groupOK_100 (r : MatchRules) (hr : ∀ o, r.allow o = o) (O : List Out) 
   · simp [List.isEmpty_iff.mp hI]
 
 /-- **At 100% matching, however the trade is split into groups, a team takes back no more
-    than it sends.** -/
-theorem plan_100 (r : MatchRules) (hr : ∀ o, r.allow o = o) (outs : List Out) (ins : List Nat)
+    than it sends**, when no minimum contracts come in (`hmin`). -/
+theorem plan_100 (r : MatchRules) (hr : ∀ o, r.allow o = o) (outs : List Out) (ins : List In)
     (G : Nat) (og ig : List Nat) (hp : planOK r outs ins G og ig = true)
-    (hil : ig.length = ins.length) (hig : ∀ x ∈ ig, x < G) :
-    ins.sum ≤ (outs.map (·.salary)).sum := by
-  have hins : ins.sum = rsum G (fun g => ((members ins ig g).map id).sum) := by
-    rw [rsum_members_eq id G ins ig hil hig]; simp
-  have hle : rsum G (fun g => ((members ins ig g).map id).sum) ≤
+    (hil : ig.length = ins.length) (hig : ∀ x ∈ ig, x ≤ G) (hmin : ∀ x ∈ ins, x.minOK = false) :
+    (ins.map (·.salary)).sum ≤ (outs.map (·.salary)).sum := by
+  simp only [planOK, Bool.and_eq_true, List.all_eq_true, List.mem_range] at hp
+  have hall := rsum_members_eq (·.salary) (G + 1) ins ig hil (fun l h => Nat.lt_succ_of_le (hig l h))
+  rw [rsum_succ] at hall
+  have hG : members ins ig G = [] := by
+    cases h : members ins ig G with
+    | nil => rfl
+    | cons x xs =>
+      have hx : x ∈ members ins ig G := by rw [h]; simp
+      have h1 := hp.2 x hx
+      have h2 := hmin x (mem_members _ _ _ _ hx)
+      rw [h1] at h2; exact absurd h2 (by decide)
+  rw [hG] at hall
+  have hle : rsum G (fun g => ((members ins ig g).map (·.salary)).sum) ≤
       rsum G (fun g => ((members outs og g).map (·.salary)).sum) := by
     apply rsum_le
     intro g hg
-    simp only [planOK, List.all_eq_true, List.mem_range] at hp
-    simpa using groupOK_100 r hr _ _ (hp g hg)
+    exact groupOK_100 r hr _ _ (hp.1 g hg)
   have := rsum_members_le (·.salary) G outs og
+  simp at hall
   omega
 
 /-! ## Sides -/
 
 /-- If a side's salary matching passes, it either fits in cap room or some plan matches. -/
 theorem matchProblems_nil (S : Season) (tm : Team) (s : Side) (h : matchProblems S tm s = []) :
-    s.absorbs S = true ∨ matchable (s.rules0 S) s.outs s.insM = true := by
+    s.absorbs S = true ∨ matchable (s.rules0 S) s.outs s.ins = true := by
   unfold matchProblems at h
   by_cases ha : s.absorbs S = true
   · exact Or.inl ha
   · right
     simp only [ha] at h
-    cases hm : matchable (s.rules0 S) s.outs s.insM
+    cases hm : matchable (s.rules0 S) s.outs s.ins
     · simp [hm] at h
     · rfl
 
 /-- The core fact behind every apron theorem: a side at 100% matching that doesn't fit in
     cap room takes in no more than it sends (minimum contracts aside, `hmin`). -/
 theorem inn_le_out (S : Season) (tm : Team) (s : Side) (h1 : s.overApron1 S = true)
-    (hna : s.absorbs S = false) (hsum : (s.outs.map (·.salary)).sum = s.out) (hmin : s.insM.sum = s.inn)
+    (hna : s.absorbs S = false) (hsum : (s.outs.map (·.salary)).sum = s.out) (hin : (s.ins.map (·.salary)).sum = s.inn) (hmin : ∀ x ∈ s.ins, x.minOK = false)
     (hm : matchProblems S tm s = []) : s.inn ≤ s.out := by
   rcases matchProblems_nil S tm s hm with ha | hmt
   · rw [hna] at ha; exact absurd ha (by decide)
   · obtain ⟨og, ig, _, _, hil, hig, hp⟩ := (matchable_iff _ _ _).mp hmt
     have hr : ∀ o, (s.rules0 S).allow o = o := by
       intro o; simp [rules0, Side.allow, h1]
-    have := plan_100 _ hr _ _ _ og ig hp hil hig
+    have := plan_100 _ hr _ _ _ og ig hp hil hig hmin
     omega
 
 /-- A team already over the first apron can't add salary in a trade. Assumptions: the
@@ -185,15 +208,20 @@ theorem inn_le_out (S : Season) (tm : Team) (s : Side) (h1 : s.overApron1 S = tr
     every side built by `side`), and no minimum contracts come in (`hmin`). -/
 theorem over_apron1_cannot_add_salary (S : Season) (tm : Team) (s : Side)
     (hcap : S.cap + S.roomCushion ≤ S.apron1) (hover : S.apron1 < s.beforeApron) (hsame : s.beforeApron = s.before)
-    (hout : s.out ≤ s.before) (hsum : (s.outs.map (·.salary)).sum = s.out) (hmin : s.insM.sum = s.inn)
+    (hout : s.out ≤ s.before) (hsum : (s.outs.map (·.salary)).sum = s.out) (hin : (s.ins.map (·.salary)).sum = s.inn) (hmin : ∀ x ∈ s.ins, x.minOK = false)
     (hm : matchProblems S tm s = []) : s.after ≤ s.before := by
-  cases ha : s.absorbs S
-  · have h1 : s.overApron1 S = true := by simp [overApron1, hover]
-    have := inn_le_out S tm s h1 ha hsum hmin hm
+  by_cases h : S.apron1 < s.afterApron
+  · -- still over after the trade: 100% matching in every group
+    have h1 : s.overApron1 S = true := by simp [overApron1, h]
+    have hna : s.absorbs S = false := by
+      unfold afterApron at h
+      unfold absorbs after
+      simp only [decide_eq_false_iff_not]
+      omega
+    have := inn_le_out S tm s h1 hna hsum hin hmin hm
     unfold after; omega
-  · have h2 : s.before - s.out + s.inn ≤ S.cap + S.roomCushion := by
-      unfold absorbs after at ha; exact of_decide_eq_true ha
-    unfold after; omega
+  · -- under the apron after it: it ended below where it started
+    unfold afterApron at h; unfold after; omega
 
 /-- **No matched trade can push a team over its hard cap.** If a team starts at or under a
     hard cap set at either apron, any deal that passes salary matching ends at or under it,
@@ -202,7 +230,7 @@ theorem over_apron1_cannot_add_salary (S : Season) (tm : Team) (s : Side)
 theorem hard_cap_never_crossed (S : Season) (tm : Team) (s : Side) (line : Nat)
     (hcap : S.cap + S.roomCushion ≤ S.apron1) (hline : S.apron1 ≤ line) (hsame : s.beforeApron = s.before)
     (hstart : s.beforeApron ≤ line) (hout : s.out ≤ s.before)
-    (hsum : (s.outs.map (·.salary)).sum = s.out) (hmin : s.insM.sum = s.inn)
+    (hsum : (s.outs.map (·.salary)).sum = s.out) (hin : (s.ins.map (·.salary)).sum = s.inn) (hmin : ∀ x ∈ s.ins, x.minOK = false)
     (hm : matchProblems S tm s = []) : s.afterApron ≤ line := by
   by_cases h : s.afterApron ≤ S.apron1
   · omega
@@ -212,7 +240,7 @@ theorem hard_cap_never_crossed (S : Season) (tm : Team) (s : Side) (line : Nat)
       unfold absorbs after
       simp only [decide_eq_false_iff_not]
       omega
-    have := inn_le_out S tm s h1 hna hsum hmin hm
+    have := inn_le_out S tm s h1 hna hsum hin hmin hm
     unfold afterApron; omega
 
 /-- So unless minimum contracts are coming in, the hard-cap check never decides a trade:
@@ -220,17 +248,17 @@ theorem hard_cap_never_crossed (S : Season) (tm : Team) (s : Side) (line : Nat)
 theorem hard_cap_check_redundant (S : Season) (tm : Team) (s : Side) (line : Nat)
     (hcap : S.cap + S.roomCushion ≤ S.apron1) (hline : S.apron1 ≤ line) (hsame : s.beforeApron = s.before)
     (hstart : s.beforeApron ≤ line) (hout : s.out ≤ s.before)
-    (hsum : (s.outs.map (·.salary)).sum = s.out) (hmin : s.insM.sum = s.inn)
+    (hsum : (s.outs.map (·.salary)).sum = s.out) (hin : (s.ins.map (·.salary)).sum = s.inn) (hmin : ∀ x ∈ s.ins, x.minOK = false)
     (hc : s.hardCap = some line) (hm : matchProblems S tm s = []) : s.hardCapOK = true := by
-  have := hard_cap_never_crossed S tm s line hcap hline hsame hstart hout hsum hmin hm
+  have := hard_cap_never_crossed S tm s line hcap hline hsame hstart hout hsum hin hmin hm
   simp [hardCapOK, hc, this]
 
 /-- A side over the first apron before the trade takes in no more than it sends. -/
 theorem over_inn_le_out (S : Season) (tm : Team) (s : Side)
     (hcap : S.cap + S.roomCushion ≤ S.apron1) (hover : S.apron1 < s.beforeApron) (hsame : s.beforeApron = s.before)
-    (hout : s.out ≤ s.before) (hsum : (s.outs.map (·.salary)).sum = s.out) (hmin : s.insM.sum = s.inn)
+    (hout : s.out ≤ s.before) (hsum : (s.outs.map (·.salary)).sum = s.out) (hin : (s.ins.map (·.salary)).sum = s.inn) (hmin : ∀ x ∈ s.ins, x.minOK = false)
     (hm : matchProblems S tm s = []) : s.inn ≤ s.out := by
-  have := over_apron1_cannot_add_salary S tm s hcap hover hsame hout hsum hmin hm
+  have := over_apron1_cannot_add_salary S tm s hcap hover hsame hout hsum hin hmin hm
   unfold after at this; omega
 
 /-- **Two teams over the first apron can only trade if the salaries match to the dollar**
@@ -243,16 +271,17 @@ theorem over_apron_trades_match_exactly (S : Season) (ta tb : Team) (a b : Side)
     (hab : a.inn = b.out) (hba : b.inn = a.out)
     (hao : a.out ≤ a.before) (hbo : b.out ≤ b.before)
     (hua : (a.outs.map (·.salary)).sum = a.out) (hub : (b.outs.map (·.salary)).sum = b.out)
-    (hma : a.insM.sum = a.inn) (hmb : b.insM.sum = b.inn)
+    (hia : (a.ins.map (·.salary)).sum = a.inn) (hib : (b.ins.map (·.salary)).sum = b.inn)
+    (hma : ∀ x ∈ a.ins, x.minOK = false) (hmb : ∀ x ∈ b.ins, x.minOK = false)
     (ma : matchProblems S ta a = []) (mb : matchProblems S tb b = []) : a.out = b.out := by
-  have := over_inn_le_out S ta a hcap ha hsa hao hua hma ma
-  have := over_inn_le_out S tb b hcap hb hsb hbo hub hmb mb
+  have := over_inn_le_out S ta a hcap ha hsa hao hua hia hma ma
+  have := over_inn_le_out S tb b hcap hb hsb hbo hub hib hmb mb
   omega
 
 /-- A team that would end a trade above the second apron can't aggregate: if the trade has
     no plan where every incoming player is matched by a single outgoing salary, it fails. -/
 theorem apron2_no_aggregation (S : Season) (tm : Team) (s : Side)
-    (hna : s.absorbs S = false) (hfit : matchable (s.rules1 S) s.outs s.insM = false) :
+    (hna : s.absorbs S = false) (hfit : matchable (s.rules1 S) s.outs s.ins = false) :
     matchProblems S tm s ≠ [] := by
   unfold matchProblems
   simp only [hna, hfit, Bool.not_false, Bool.false_eq_true, ite_false, ite_true]
@@ -287,7 +316,7 @@ theorem side_problem_blocks {S : Season} {B : Books} {today : Nat} {t : Trade} {
     (htm : tm ∈ teams t) (hx : x ∈ sideProblems S tm (side S B today t tm)) : legal S B today t = false :=
   illegal_of_mem (x := x) (by
     simp only [problems, capProblems, List.mem_append, List.mem_flatMap]
-    exact Or.inl (Or.inl ⟨tm, htm, hx⟩))
+    exact Or.inl (Or.inl (Or.inl ⟨tm, htm, hx⟩)))
 
 /-- **Any** trade that includes a player before his trade date is illegal,
     whatever else is in it and wherever he is going. -/
@@ -295,7 +324,7 @@ theorem not_tradable_blocks (S : Season) (B : Books) (today : Nat) (t : Trade) (
     (hm : m ∈ t) (hd : today < m.player.tradableOn) : legal S B today t = false :=
   illegal_of_mem (x := .notTradableYet m.player.name m.player.tradableOn) (by
     simp only [problems, dateProblems, List.mem_append, List.mem_flatMap]
-    refine Or.inl (Or.inr (Or.inl ⟨m.player.team, mem_teams_of_mem hm, m.player, mem_sends_of_mem hm, ?_⟩))
+    refine Or.inl (Or.inl (Or.inr (Or.inl ⟨m.player.team, mem_teams_of_mem hm, m.player, mem_sends_of_mem hm, ?_⟩)))
     simp [playerProblems, Nat.not_le.mpr hd])
 
 /-- A trade must use the league's own records: a move whose player record isn't on his
@@ -305,10 +334,10 @@ theorem unknown_player_blocks (S : Season) (B : Books) (today : Nat) (t : Trade)
     (hm : m ∈ t) (hu : (B.roster m.player.team).contains m.player = false) : legal S B today t = false :=
   illegal_of_mem (x := .unknownPlayer m.player.name) (by
     simp only [problems, moveProblems, List.mem_append, List.mem_filterMap]
-    exact Or.inr (Or.inl (Or.inl (Or.inr ⟨m, hm, by
+    exact Or.inl (Or.inr (Or.inl (Or.inl (Or.inr ⟨m, hm, by
       have : m.player ∉ B.roster m.player.team := fun h => by
         have := List.elem_eq_true_of_mem h; simp_all
-      simp [this]⟩))))
+      simp [this]⟩)))))
 
 /-- The empty trade is not a trade. -/
 theorem empty_trade_illegal (S : Season) (B : Books) (today : Nat) : legal S B today [] = false :=

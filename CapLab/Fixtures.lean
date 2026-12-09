@@ -28,13 +28,20 @@ def b19 := pl 13 "B19" .BKN 19000000
 def d1 := pl 11 "D1" .DEN 10000000
 def d2 := pl 12 "D2" .DEN 10000000
 def n1 := pl 14 "N1" .NYK 10000000
+def x40 := pl 20 "X40" .NYK 40000000
+def y20 : Player := { id := 21, name := "Y20", team := .NYK, salary := 20000000, aloneUntil := 20270108 }
+def p26 := pl 22 "P26" .BKN 26000000
+def q24 := pl 23 "Q24" .BKN 24000000
+def b13 := pl 24 "B13" .BKN 13000000
+def e1m : Player := { id := 25, name := "E1m", team := .BKN, salary := 1357763, minSalary := true, minContract := true }
+def e2m : Player := { id := 26, name := "E2m", team := .BKN, salary := 1357763, minSalary := true, minContract := true }
 
 def fbooks : Books where
   roster
     | .ATL => [a1, a2, c3, m1, m2, r1, e1]
-    | .BKN => [b1, b2, b9, b10, b10plus, b15, b19]
+    | .BKN => [b1, b2, b9, b10, b10plus, b15, b19, p26, q24, b13, e1m, e2m]
     | .DEN => [d1, d2]
-    | .NYK => [n1]
+    | .NYK => [n1, x40, y20]
     | _ => []
   payroll
     | .ATL => 180000000 | .BKN => 100000000 | .DEN => 230000000 | .NYK => 215000000 | _ => 150000000
@@ -86,6 +93,20 @@ example : problems S fbooks dec8 [⟨d1, .BKN⟩, ⟨d2, .BKN⟩, ⟨b19, .DEN�
 example : problems S fbooks dec8 [⟨n1, .BKN⟩, ⟨b10plus, .NYK⟩] = [.salaryMatching .NYK] := by decide
 example : legal S fbooks dec8 [⟨n1, .BKN⟩, ⟨b10, .NYK⟩] = true := by decide
 
+/-- 6(j)(3) reads salary after the trade. New York ($215M) sends $60M and takes back $50M,
+    ending at $205M, under the first apron, so it gets expanded matching group by group:
+    X40 covers P26, and Y20 alone covers Q24 ($24M ≤ $29,096,000). Pooling is out because
+    Y20 was just acquired, and at 100% Y20 couldn't cover Q24. Legal. -/
+example : legal S fbooks dec8 [⟨x40, .BKN⟩, ⟨y20, .BKN⟩, ⟨p26, .NYK⟩, ⟨q24, .NYK⟩] = true := by decide
+
+/-! ### 6(i) vs 6(j): a minimum contract may join a traded player exception -/
+
+/-- Two $2M minimum contracts and a $4M contract ($8M, allowing $16.25M) for a $13M player
+    and two rookie-minimum players. If the minimum players used the minimum exception, the
+    group would be three for one and break 6(j)(4)(ii) on Dec 8; taking all three in the
+    traded player exception makes it three for three. Legal. -/
+example : legal S fbooks dec8 [⟨m1, .BKN⟩, ⟨m2, .BKN⟩, ⟨c3, .BKN⟩, ⟨b13, .ATL⟩, ⟨e1m, .ATL⟩, ⟨e2m, .ATL⟩] = true := by decide
+
 /-! ### The calendar: the deadline, each team's season, and 8(c) -/
 
 /-- The day after the deadline: neither team's season is over, and E1's contract is expiring. -/
@@ -101,5 +122,8 @@ example : legal S fbooks 20270420 [⟨a1, .BKN⟩, ⟨b10, .ATL⟩] = true := by
 example : (problems S fbooks dec8 [⟨{ a1 with salary := 1 }, .BKN⟩]).contains (.unknownPlayer "A1") = true := by decide
 example : (problems S fbooks dec8 [⟨a1, .BKN⟩, ⟨a1, .BKN⟩]).contains .duplicatePlayer = true := by decide
 example : problems S fbooks dec8 [] = [.emptyTrade] := by decide
+
+/-- This league year only: July 1, 2027 belongs to the next one. -/
+example : (problems S fbooks 20270701 [⟨a1, .BKN⟩, ⟨b10, .ATL⟩]).contains .outsideSeason = true := by decide
 
 end CapLab.Fixtures
