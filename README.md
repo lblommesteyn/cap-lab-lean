@@ -17,7 +17,8 @@ This is the formal core of **[Cap Lab](https://lblommesteyn.github.io/cap-lab/)*
 | [`CapLab/Data.lean`](CapLab/Data.lean) | Generated: all 30 payrolls, 25 hard caps, 435 player contracts (waived contracts excluded) and the trade restrictions. |
 | [`CapLab/CrossCheck.lean`](CapLab/CrossCheck.lean) | Generated: 300 trades judged by the website's engine (about 30% built near the matching boundary, spread over six dates from Dec 8 to after the Finals). The file only compiles if Lean reaches the same verdict on every one. This shows agreement, not correctness; that's what the fixtures are for. |
 | [`CapLab/MatchCheck.lean`](CapLab/MatchCheck.lean) | Generated: 200 random salary-matching problems (exact-dollar boundaries, minimum contracts, every combination of limits) judged by the website's fast partition search. Lean's own `matchable` must reach the same verdict on each. |
-| [`site/`](site) | The pinned copy of the website's engine and data that CI regenerates the two generated files from. |
+| [`CapLab/CertCheck.lean`](CapLab/CertCheck.lean) | Generated: for each cross-check trade the website finds legal, the website's own matching plan as a certificate. Lean proves each of these trades legal by checking its plan in one pass (`legal_of_cert`), without the matching search. |
+| [`site/`](site) | The pinned copy of the website's engine and data that CI regenerates the generated files from. |
 
 ## Proved
 
@@ -30,6 +31,7 @@ This is the formal core of **[Cap Lab](https://lblommesteyn.github.io/cap-lab/)*
   - **No matched trade can push a team over its hard cap**, so the hard-cap check only matters when minimum contracts come in (`hard_cap_never_crossed`, `hard_cap_check_redundant`).
   - **Two teams over the first apron can only trade if the salaries match to the dollar**, apart from minimum contracts (`over_apron_trades_match_exactly`).
 - **A team that would end a trade above the second apron can't aggregate** (`apron2_no_aggregation`).
+- **A checked certificate proves a trade legal, and every legal trade has one** (`legal_iff_cert`). A certificate is one matching plan per team; it is checked against every limit at once, while the rules apply the limits one at a time. The step between them is proved: a plan that passes stricter limits passes weaker ones (`groupOK_weaken`), so `legal_of_cert` needs only the certificate check and the rules other than matching (`otherProblems`).
 - **`legal` means no problems** (`legal_iff_no_problems`); **any trade with a player before his trade date is illegal** (`not_tradable_blocks`); **made-up player records are rejected** (`unknown_player_blocks`); **the empty trade is illegal** (`empty_trade_illegal`); **no trade is legal on a day that isn't on the calendar** (`bad_date_illegal`).
 
 **About the league on Dec 8, 2026:**
@@ -47,7 +49,7 @@ This is the formal core of **[Cap Lab](https://lblommesteyn.github.io/cap-lab/)*
 lake build
 ```
 
-`lake build` succeeding means every theorem above is proved, every fixture gives the CBA's answer and all 300 cross-checks agree. CI also regenerates the generated files from `site/` and fails if they differ from the committed ones. There is no `sorry`. Every theorem is checked by Lean's kernel using only Lean's standard axioms, except `six_teams_cannot_trade_for_jokic`: it searches about 11,000 packages and every way of splitting each, so it uses `native_decide` (compiled evaluation), which additionally trusts Lean's compiler. Run `#print axioms` on any theorem to see exactly what it relies on.
+`lake build` succeeding means every theorem above is proved, every fixture gives the CBA's answer, all 300 cross-checks agree and every certificate checks. CI also regenerates the generated files from `site/` and fails if they differ from the committed ones. There is no `sorry`. Every theorem is checked by Lean's kernel using only Lean's standard axioms, except `six_teams_cannot_trade_for_jokic`: it searches about 11,000 packages and every way of splitting each, so it uses `native_decide` (compiled evaluation), which additionally trusts Lean's compiler. Run `#print axioms` on any theorem to see exactly what it relies on.
 
 ## Corrections
 
@@ -104,11 +106,15 @@ A seventh audit (Dec 9) found four small gaps, now fixed. Lean compared dates as
 
 An eighth audit (Dec 9) called this a stable release candidate within its documented scope and found two gaps on the website, now fixed. The trade machine passed every selected team to the validator, so a selected team that sends and receives nobody could still fail the trade (a hard cap, for example); the website now drops such teams before checking, as Lean's `teams` always did. And the optimiser tests used the z3 command line, not the solver the website runs: they now also run the website's own z3 WebAssembly build (`z3-built.wasm`, called exactly as the browser calls it), against brute force and against the command line on real searches.
 
+## Certificates
+
+The website reports how it matched salaries: which outgoing players cover which incoming ones (`validateTrade(...).perTeam[i].groups`). `tools/export.mjs` turns that plan into a Lean certificate for each of the 143 legal cross-check trades, 30 of which have a team absorbing salary into cap room (a room team's plan isn't read). `CertCheck.lean` proves each trade legal with `legal_of_cert`: the kernel checks every plan in one pass and the non-matching rules directly, with no search, so a wrong plan from the website fails the build. `cert_of_legal` is the converse: every legal trade has a certificate. One detail it had to handle: when the recently-acquired stage of the rules fails it names the players who block it, so a side with none of them would report nothing; that can't happen, since without such a player the stage is the same as the one before (`matchable3_of_nil`).
+
 ## Prototypes (`CapLab/Prototype.lean`)
 
 Early sketches of the next milestones; `legal` is unchanged.
 
-- **Certificates.** A trade can carry its matching plan (the group labels the website reports). `checkPlan` checks a plan in one pass instead of searching, and `checkPlan_sound` proves a checked plan satisfies the specification `Matchable`. `atlanta_certificate_checks` checks the Atlanta split's certificate; `atlanta_pooled_certificate_fails` rejects a wrong one.
+- **Certificates.** (Now connected to the website, see above.) A trade can carry its matching plan (the group labels the website reports). `checkPlan` checks a plan in one pass instead of searching, and `checkPlan_sound` proves a checked plan satisfies the specification `Matchable`. `atlanta_certificate_checks` checks the Atlanta split's certificate; `atlanta_pooled_certificate_fails` rejects a wrong one.
 - **State updates.** `Books.apply` moves players, updates both payrolls (`apply_payroll`: the new payroll is exactly the figure the rules checked; `apply_respects_hard_cap`), and marks acquired players unable to be aggregated for two months. `legalSeq` checks a sequence of trades, each on the books the earlier ones left. Example: Dallas gets CJ McCollum and Lu Dort for Kyrie Irving; flipping the pair to the Clippers for Darius Garland the next day is illegal (`dallas_cannot_flip_next_day`, both players can't be combined until Feb 8) but legal on Feb 9 (`dallas_can_flip_after_two_months`). Not yet modelled: trade exceptions created and used, hard caps a trade triggers, roster limits, cash and picks.
 
 The natural next step it suggests, and the biggest gap left: modelling how each trade changes the league (rosters, payrolls, hard caps, exceptions used, new trade restrictions), so whole sequences of moves can be checked, not just single trades.
@@ -117,7 +123,7 @@ Found another? Open an issue.
 
 ## Data
 
-`data/snapshot-2026-12-08.json` is the exact snapshot the website used. A contract counts as a minimum contract when it runs two years or fewer and either its salary is exactly on the 2026-27 minimum scale, or the player signed after opening night (a prorated minimum, from Basketball-Reference's transactions page) at no more than the top minimum salary. Regenerate `Data.lean` and `CrossCheck.lean` with:
+`data/snapshot-2026-12-08.json` is the exact snapshot the website used. A contract counts as a minimum contract when it runs two years or fewer and either its salary is exactly on the 2026-27 minimum scale, or the player signed after opening night (a prorated minimum, from Basketball-Reference's transactions page) at no more than the top minimum salary. Regenerate `Data.lean`, `CrossCheck.lean`, `MatchCheck.lean` and `CertCheck.lean` with:
 
 ```sh
 node tools/export.mjs <path-to-cap-lab-site> 300

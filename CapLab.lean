@@ -6,3 +6,4 @@ import CapLab.CrossCheck
 import CapLab.Fixtures
 import CapLab.MatchCheck
 import CapLab.Prototype
+import CapLab.CertCheck

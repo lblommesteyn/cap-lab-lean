@@ -4,8 +4,9 @@ import CapLab.Examples
 /-!
 # Prototypes: trade certificates and league-state updates
 
-Two early sketches of the next milestones the audits suggested. Neither is used by the
-website yet, and neither changes what `legal` means.
+Two early sketches of the next milestones the audits suggested. Neither changes what
+`legal` means. Certificates are now connected to the website: `CertCheck.lean` checks the
+website's own plans, and `legal_iff_cert` proves a checked certificate is the same as `legal`.
 
 1. **Certificates.** Deciding salary matching by search (`matchable`) is exponential in the
    number of players. A certificate is the plan itself: a group label for every player, as
@@ -68,6 +69,182 @@ theorem checkTradeCert_sound {S : Season} {B : Books} {today : Nat} {t : Trade} 
   rcases h tm hm with h | h
   · exact Or.inl h
   · exact Or.inr (checkPlan_sound h)
+
+/-! ### From a checked certificate to `legal`
+
+A certificate is checked against the strictest rules (`rules3`), but `matchProblems` asks the
+search four times, adding one restriction at a time. The missing step is monotonicity: a plan
+that passes every restriction also passes with fewer of them. -/
+
+/-- `r'` is no stricter than `r`: the same allowance, and every limit `r'` applies, `r`
+    applies too. -/
+structure MatchRules.Weaker (r' r : MatchRules) : Prop where
+  allow   : r'.allow = r.allow
+  aggBan  : r'.aggBan = true → r.aggBan = true
+  noagg   : r'.noagg = true → r.noagg = true
+  minRule : r'.minRule = true → r.minRule = true
+
+/-- The shape of `groupOK`, with every test a free Boolean: turning a limit off (`c ≤ b`)
+    never turns a pass into a fail. Checked over all 8,192 cases. -/
+theorem groupOK_shape : ∀ (p q l x y1 y2 y3 b1 b2 b3 c1 c2 c3 : Bool),
+    (c1 = true → b1 = true) → (c2 = true → b2 = true) → (c3 = true → b3 = true) →
+    (p || (q && (l || (!b1 && !(b2 && x) && !(b3 && y1 && y2 && y3))))) = true →
+    (p || (q && (l || (!c1 && !(c2 && x) && !(c3 && y1 && y2 && y3))))) = true := by
+  decide
+
+/-- **A group that passes stricter limits passes weaker ones.** -/
+theorem groupOK_weaken {r r' : MatchRules} (hw : r'.Weaker r) (O : List Out) (I : List Nat)
+    (h : groupOK r O I = true) : groupOK r' O I = true := by
+  unfold groupOK at *
+  rw [hw.allow]
+  exact groupOK_shape _ _ _ _ _ _ _ _ _ _ _ _ _ hw.aggBan hw.noagg hw.minRule h
+
+theorem planOK_weaken {r r' : MatchRules} (hw : r'.Weaker r) {outs : List Out} {ins : List In}
+    {G : Nat} {og ig : List Nat} (h : planOK r outs ins G og ig = true) : planOK r' outs ins G og ig = true := by
+  simp only [planOK, Bool.and_eq_true, List.all_eq_true] at h ⊢
+  exact ⟨fun g hg => groupOK_weaken hw _ _ (h.1 g hg), h.2⟩
+
+theorem matchable_weaken {r r' : MatchRules} (hw : r'.Weaker r) {outs : List Out} {ins : List In}
+    (h : Matchable r outs ins) : Matchable r' outs ins := by
+  obtain ⟨og, ig, h1, h2, h3, h4, h5⟩ := h
+  exact ⟨og, ig, h1, h2, h3, h4, planOK_weaken hw h5⟩
+
+/-- Each earlier stage of `matchProblems` is weaker than `rules3`. -/
+theorem rules0_weaker (S : Season) (s : Side) : (s.rules0 S).Weaker (s.rules3 S) :=
+  ⟨rfl, by simp [Side.rules0], by simp [Side.rules0], by simp [Side.rules0]⟩
+theorem rules1_weaker (S : Season) (s : Side) : (s.rules1 S).Weaker (s.rules3 S) :=
+  ⟨rfl, by simp [Side.rules1, Side.rules3, Side.rules2], by simp [Side.rules1], by simp [Side.rules1]⟩
+theorem rules2_weaker (S : Season) (s : Side) : (s.rules2 S).Weaker (s.rules3 S) :=
+  ⟨rfl, by simp [Side.rules2, Side.rules3], by simp [Side.rules2, Side.rules3], by simp [Side.rules2, Side.rules1]⟩
+
+/-- A side that absorbs into room, or has a plan passing every restriction, has no
+    salary-matching problem. -/
+theorem matchProblems_of_cert {S : Season} {tm : Team} {s : Side}
+    (h : s.absorbs S = true ∨ Matchable (s.rules3 S) s.outs s.ins) : matchProblems S tm s = [] := by
+  unfold matchProblems
+  rcases h with h | h
+  · simp [h]
+  · have m3 := (matchable_iff _ _ _).mpr h
+    have m2 := (matchable_iff _ _ _).mpr (matchable_weaken (rules2_weaker S s) h)
+    have m1 := (matchable_iff _ _ _).mpr (matchable_weaken (rules1_weaker S s) h)
+    have m0 := (matchable_iff _ _ _).mpr (matchable_weaken (rules0_weaker S s) h)
+    simp [m0, m1, m2, m3]
+
+/-- The recently-acquired limit only reads players who carry it. -/
+theorem groupOK_noagg_free (r : MatchRules) {O : List Out} (I : List Nat)
+    (hO : ∀ o ∈ O, o.noagg = false) (b : Bool) : groupOK { r with noagg := b } O I = groupOK r O I := by
+  have : O.any (·.noagg) = false := by simpa using hO
+  simp only [groupOK, this, Bool.and_false]
+
+theorem matchable_noagg_free {r : MatchRules} {outs : List Out} {ins : List In}
+    (hO : ∀ o ∈ outs, o.noagg = false) (b : Bool) (h : Matchable r outs ins) :
+    Matchable { r with noagg := b } outs ins := by
+  obtain ⟨og, ig, h1, h2, h3, h4, h5⟩ := h
+  refine ⟨og, ig, h1, h2, h3, h4, ?_⟩
+  simp only [planOK, Bool.and_eq_true, List.all_eq_true] at h5 ⊢
+  exact ⟨fun g hg => by
+    rw [groupOK_noagg_free _ _ (fun o ho => hO o (mem_members _ _ _ _ ho))]; exact h5.1 g hg, h5.2⟩
+
+/-- A side with no salary-matching problem that doesn't absorb into room passes the last
+    stage, `rules3`. (If the third stage fails with no recently acquired player, it reports
+    nothing; but then it can't fail, since without such a player it is the second stage.) -/
+theorem matchable3_of_nil {S : Season} {tm : Team} {s : Side} (h : matchProblems S tm s = [])
+    (ha : s.absorbs S = false) : matchable (s.rules3 S) s.outs s.ins = true := by
+  unfold matchProblems at h
+  simp only [ha] at h
+  cases e0 : matchable (s.rules0 S) s.outs s.ins
+  · simp [e0] at h
+  cases e1 : matchable (s.rules1 S) s.outs s.ins
+  · simp [e0, e1] at h
+  cases e2 : matchable (s.rules2 S) s.outs s.ins
+  · simp [e0, e1, e2] at h
+    have h2 := (matchable_iff _ _ _).mpr
+      (matchable_noagg_free (fun o ho => by simpa using h o ho) true ((matchable_iff _ _ _).mp e1))
+    exact absurd h2 (by
+      rw [show ({ s.rules1 S with noagg := true } : MatchRules) = s.rules2 S from rfl, e2]; simp)
+  cases e3 : matchable (s.rules3 S) s.outs s.ins
+  · simp [e0, e1, e2, e3] at h
+  rfl
+
+/-- Every rule other than salary matching: hard caps, payroll, dates, the players
+    themselves and the calendar. Each is a direct check, no search. -/
+def otherProblems (S : Season) (B : Books) (today : Nat) (t : Trade) : List Problem :=
+  ((teams t).flatMap fun tm =>
+    let s := side S B today t tm
+    (if s.hardCapOK then [] else [.hardCap tm]) ++
+    (if decide (s.out ≤ s.before) && decide (s.out ≤ s.beforeApron) then [] else [.sendsMoreThanPayroll tm])) ++
+  dateProblems S B today t ++ moveProblems B t ++ seasonProblems S today
+
+/-- **The bridge: a checked certificate makes a trade legal.** If every team's plan checks
+    (or the team absorbs into room) and no other rule is broken, the trade is legal. Legality
+    then rests on one pass over each plan, not on the matching search. -/
+theorem legal_of_cert {S : Season} {B : Books} {today : Nat} {t : Trade} {cert : Team → Plan}
+    (hc : checkTradeCert S B today t cert = true) (ho : otherProblems S B today t = []) :
+    legal S B today t = true := by
+  have hm := checkTradeCert_sound hc
+  rw [legal_iff_no_problems, List.eq_nil_iff_forall_not_mem]
+  intro x hx
+  have hx' : x ∈ otherProblems S B today t := by
+    simp only [problems, capProblems, sideProblems, List.mem_append, List.mem_flatMap] at hx
+    simp only [otherProblems, List.mem_append, List.mem_flatMap]
+    rcases hx with ((⟨tm, htm, (h | h) | h⟩ | h) | h) | h
+    · rw [matchProblems_of_cert (hm tm htm)] at h; simp at h
+    · exact Or.inl (Or.inl (Or.inl ⟨tm, htm, Or.inl h⟩))
+    · exact Or.inl (Or.inl (Or.inl ⟨tm, htm, Or.inr h⟩))
+    · exact Or.inl (Or.inl (Or.inr h))
+    · exact Or.inl (Or.inr h)
+    · exact Or.inr h
+  rw [ho] at hx'; simp at hx'
+
+/-- **And every legal trade has a certificate.** Every team either absorbs into room or
+    passes all four stages of `matchProblems`, so a plan for `rules3` exists. -/
+theorem cert_of_legal {S : Season} {B : Books} {today : Nat} {t : Trade}
+    (h : legal S B today t = true) :
+    (∃ cert : Team → Plan, checkTradeCert S B today t cert = true) ∧ otherProblems S B today t = [] := by
+  rw [legal_iff_no_problems, List.eq_nil_iff_forall_not_mem] at h
+  have hside : ∀ tm ∈ teams t, matchProblems S tm (side S B today t tm) = [] := by
+    intro tm htm
+    rw [List.eq_nil_iff_forall_not_mem]
+    intro x hx
+    exact h x (by
+      simp only [problems, capProblems, sideProblems, List.mem_append, List.mem_flatMap]
+      exact Or.inl (Or.inl (Or.inl ⟨tm, htm, Or.inl (Or.inl hx)⟩)))
+  have hplan : ∀ tm, ∃ p : Plan, tm ∈ teams t →
+      ((side S B today t tm).absorbs S || checkPlan ((side S B today t tm).rules3 S)
+        (side S B today t tm).outs (side S B today t tm).ins p) = true := by
+    intro tm
+    by_cases htm : tm ∈ teams t
+    · have h0 := hside tm htm
+      unfold matchProblems at h0
+      by_cases ha : (side S B today t tm).absorbs S = true
+      · exact ⟨⟨[], []⟩, fun _ => by simp [ha]⟩
+      · have m3 := matchable3_of_nil h0 (by simpa using ha)
+        obtain ⟨og, ig, h1, h2, h3, h4, h5⟩ := (matchable_iff _ _ _).mp m3
+        refine ⟨⟨og, ig⟩, fun _ => ?_⟩
+        simp only [checkPlan, Bool.or_eq_true, Bool.and_eq_true, decide_eq_true_eq, List.all_eq_true]
+        exact Or.inr ⟨⟨⟨⟨h1, h2⟩, h3⟩, h4⟩, h5⟩
+    · exact ⟨⟨[], []⟩, fun h' => absurd h' htm⟩
+  refine ⟨⟨fun tm => Classical.choose (hplan tm), ?_⟩, ?_⟩
+  · simp only [checkTradeCert, List.all_eq_true]
+    intro tm htm
+    exact Classical.choose_spec (hplan tm) htm
+  · rw [List.eq_nil_iff_forall_not_mem]
+    intro x hx
+    simp only [otherProblems, List.mem_append, List.mem_flatMap] at hx
+    apply h x
+    simp only [problems, capProblems, sideProblems, List.mem_append, List.mem_flatMap]
+    rcases hx with ((⟨tm, htm, h' | h'⟩ | h') | h') | h'
+    · exact Or.inl (Or.inl (Or.inl ⟨tm, htm, Or.inl (Or.inr h')⟩))
+    · exact Or.inl (Or.inl (Or.inl ⟨tm, htm, Or.inr h'⟩))
+    · exact Or.inl (Or.inl (Or.inr h'))
+    · exact Or.inl (Or.inr h')
+    · exact Or.inr h'
+
+/-- So a trade is legal exactly when it has a checked certificate and breaks no other rule. -/
+theorem legal_iff_cert (S : Season) (B : Books) (today : Nat) (t : Trade) :
+    legal S B today t = true ↔
+      (∃ cert : Team → Plan, checkTradeCert S B today t cert = true) ∧ otherProblems S B today t = [] :=
+  ⟨cert_of_legal, fun ⟨⟨_, hc⟩, ho⟩ => legal_of_cert hc ho⟩
 
 /-- The Atlanta split (Examples.lean) with its certificate, as the website reports it:
     Daniels covers Randle (group 0), Finney-Smith covers Mann (group 1). The check is a
