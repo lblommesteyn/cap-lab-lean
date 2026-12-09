@@ -269,6 +269,7 @@ inductive Problem
   | duplicatePlayer
   | emptyTrade
   | outsideSeason
+  | badDate
   deriving Repr, DecidableEq
 
 /-- Salary matching for one side, first failing stage only. -/
@@ -308,8 +309,26 @@ def moveProblems (B : Books) (t : Trade) : List Problem :=
   (if (t.map (·.player.id)).Nodup then [] else [.duplicatePlayer]) ++
   (if t.isEmpty then [.emptyTrade] else [])
 
+/-- Gregorian leap years. -/
+def leapYear (y : Nat) : Bool := (y % 4 == 0 && y % 100 != 0) || y % 400 == 0
+
+def daysInMonth (y m : Nat) : Nat :=
+  if m == 2 then (if leapYear y then 29 else 28)
+  else if m == 4 || m == 6 || m == 9 || m == 11 then 30 else 31
+
+/-- A `yyyymmdd` number that names a real calendar day. Dates are compared as numbers, so
+    `20261399` would otherwise fall inside the league year; the website's `validDate` makes
+    the same check. -/
+def validDate (d : Nat) : Bool :=
+  let y := d / 10000; let m := d / 100 % 100; let day := d % 100
+  1 ≤ m && m ≤ 12 && 1 ≤ day && day ≤ daysInMonth y m
+
+/-- A calendar date known to be real. -/
+abbrev Date := { d : Nat // validDate d = true }
+
 def seasonProblems (S : Season) (today : Nat) : List Problem :=
-  if S.seasonStart ≤ today && today < S.newYear then [] else [.outsideSeason]
+  if !validDate today then [.badDate]
+  else if S.seasonStart ≤ today && today < S.newYear then [] else [.outsideSeason]
 
 /-- Every rule a trade breaks on `today`. -/
 def problems (S : Season) (B : Books) (today : Nat) (t : Trade) : List Problem :=

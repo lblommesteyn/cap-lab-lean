@@ -344,4 +344,10 @@ theorem unknown_player_blocks (S : Season) (B : Books) (today : Nat) (t : Trade)
 theorem empty_trade_illegal (S : Season) (B : Books) (today : Nat) : legal S B today [] = false :=
   illegal_of_mem (x := .emptyTrade) (by simp [problems, moveProblems])
 
+/-- No trade is legal on a day that isn't on the calendar (e.g. 20261399), whatever the
+    trade and the books: dates are checked before they are compared. -/
+theorem bad_date_illegal (S : Season) (B : Books) (today : Nat) (t : Trade)
+    (h : validDate today = false) : legal S B today t = false :=
+  illegal_of_mem (x := .badDate) (by simp [problems, seasonProblems, h])
+
 end CapLab

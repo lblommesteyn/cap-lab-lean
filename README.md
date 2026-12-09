@@ -30,7 +30,7 @@ This is the formal core of **[Cap Lab](https://lblommesteyn.github.io/cap-lab/)*
   - **No matched trade can push a team over its hard cap**, so the hard-cap check only matters when minimum contracts come in (`hard_cap_never_crossed`, `hard_cap_check_redundant`).
   - **Two teams over the first apron can only trade if the salaries match to the dollar**, apart from minimum contracts (`over_apron_trades_match_exactly`).
 - **A team that would end a trade above the second apron can't aggregate** (`apron2_no_aggregation`).
-- **`legal` means no problems** (`legal_iff_no_problems`); **any trade with a player before his trade date is illegal** (`not_tradable_blocks`); **made-up player records are rejected** (`unknown_player_blocks`); **the empty trade is illegal** (`empty_trade_illegal`).
+- **`legal` means no problems** (`legal_iff_no_problems`); **any trade with a player before his trade date is illegal** (`not_tradable_blocks`); **made-up player records are rejected** (`unknown_player_blocks`); **the empty trade is illegal** (`empty_trade_illegal`); **no trade is legal on a day that isn't on the calendar** (`bad_date_illegal`).
 
 **About the league on Dec 8, 2026:**
 
@@ -99,6 +99,8 @@ A fifth audit (Dec 8) found these, now fixed:
 Testing is now three-way: the website's matching search against a brute-force copy of the Lean spec (thousands of cases on every deploy), against Lean itself (`MatchCheck.lean`), and the z3 encoding against the engine (random trades on every deploy).
 
 A sixth audit (Dec 8) judged this ready to publish as a bounded formalization of salary matching, and found small gaps, now fixed: the website rejects hostile team codes (e.g. `toString`) and impossible dates instead of crashing or accepting them; the z3 agreement test fails on a timeout or solver error instead of counting it as agreement, and z3 is now required (the website repo's CI installs it and runs every test); and z3's "best deal for you" is confirmed by asking for a strictly better one and getting a proof that none exists.
+
+A seventh audit (Dec 9) found four small gaps, now fixed. Lean compared dates as numbers, so `20261399` counted as inside the league year: `validDate` now checks for a real calendar day (leap years included), an impossible day is a `badDate` problem, and `bad_date_illegal` proves no trade is legal on one; this matches the website. The website now checks the shape of every input before reading it (a team code given as a list, `incoming` as an object, a `NaN` or negative total) and rejects malformed input instead of accepting it or crashing. The z3 agreement test treats any z3 crash as a failure even if z3 printed `sat` first. And the website now tests its optimiser itself: on small made-up leagues every trade is tried by brute force, and z3's best deal, its proven bounds, protected players, required targets and timeouts must match. That test found a real bug, now fixed: z3 applied a team's hard cap even when the team wasn't in the deal, so a hard-capped team already over its line (possible with stale books) blocked every deal. No real team was over its line, so no live result was affected.
 
 The natural next step it suggests, and the biggest gap left: modelling how each trade changes the league (rosters, payrolls, hard caps, exceptions used, new trade restrictions), so whole sequences of moves can be checked, not just single trades.
 

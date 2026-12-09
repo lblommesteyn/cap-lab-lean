@@ -147,5 +147,10 @@ example : problems S fbooks dec8 [] = [.emptyTrade] := by decide
 
 /-- This league year only: July 1, 2027 belongs to the next one. -/
 example : (problems S fbooks 20270701 [⟨a1, .BKN⟩, ⟨b10, .ATL⟩]).contains .outsideSeason = true := by decide
+-- impossible dates are rejected, not compared as numbers (seventh audit)
+example : (problems S fbooks 20261399 [⟨a1, .BKN⟩, ⟨b10, .ATL⟩]).contains .badDate = true := by decide
+example : (problems S fbooks 20270229 [⟨a1, .BKN⟩, ⟨b10, .ATL⟩]).contains .badDate = true := by decide
+example : (problems S fbooks 20261200 [⟨a1, .BKN⟩, ⟨b10, .ATL⟩]).contains .badDate = true := by decide
+example : validDate 20270228 ∧ validDate 20280229 ∧ validDate 20261231 ∧ ¬ validDate 20261131 ∧ ¬ validDate 21000229 := by decide
 
 end CapLab.Fixtures
