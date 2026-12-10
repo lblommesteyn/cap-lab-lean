@@ -18,6 +18,9 @@ This is the formal core of **[Cap Lab](https://lblommesteyn.github.io/cap-lab/)*
 | [`CapLab/CrossCheck.lean`](CapLab/CrossCheck.lean) | Generated: 300 trades judged by the website's engine (about 25% built near the matching boundary, 15% around an existing exception, 63 with draft picks, 49 with cash, spread over six dates from Dec 8 to after the Finals), each with the website's verdict: legal (91), conditional on a roster move (57) or illegal (152). The file only compiles if Lean's `status` agrees on every one. Plus, for every team, the drafts where the website's Stepien check finds a gap before any trade. This shows agreement, not correctness; that's what the fixtures are for. |
 | [`CapLab/MatchCheck.lean`](CapLab/MatchCheck.lean) | Generated: 200 random salary-matching problems (exact-dollar boundaries, minimum contracts, existing exceptions, every combination of limits) judged by the website's fast partition search. Lean's own `matchable` must reach the same verdict on each. |
 | [`CapLab/CertCheck.lean`](CapLab/CertCheck.lean) | Generated: for each of the 148 cross-check trades the website finds legal or conditional, the website's own matching plan as a certificate (83 absorb a player into an existing exception). Lean proves each of these trades legal by checking its plan in one pass (`legal_of_cert`), without the matching search. |
+| [`CapLab/Certificate.lean`](CapLab/Certificate.lean) | The certificate machinery, reading no data: `checkTradeCert`, `legal_of_cert` and `legal_iff_cert`; `Books.apply`, `Books.step` and `legalSeq`; and the lemmas a downloaded certificate states its verdict with (`status_legal_of_cert`, `status_conditional_of_cert`, `illegal_of_other`, `illegal_of_match`, `legalSeq_cons`). |
+| [`CapLab/Prototype.lean`](CapLab/Prototype.lean) | Examples of that machinery on the Dec 8 league: the Brooklyn split's certificate, Dallas flipping a pair too soon, hard caps and exceptions carried forward. |
+| [`tools/check-cert.sh`](tools/check-cert.sh) | Checks a certificate downloaded from the website (see below). |
 | [`site/`](site) | The pinned copy of the website's engine, pick rules (`picks.js`) and data that CI regenerates the generated files from. |
 
 ## Proved
@@ -57,6 +60,28 @@ lake build
 ```
 
 `lake build` succeeding means every theorem above is proved, every fixture gives the CBA's answer, all 300 cross-checks agree and every certificate checks. A clean build takes about 40 seconds. CI also regenerates the generated files from `site/` and fails if they differ from the committed ones. There is no `sorry`. Every theorem is checked by Lean's kernel using only Lean's standard axioms, except `eight_teams_cannot_trade_for_jokic`: it searches about 11,000 packages and every way of splitting each, so it uses `native_decide` (compiled evaluation), which additionally trusts Lean's compiler. Run `#print axioms` on any theorem to see exactly what it relies on.
+
+## Check a certificate
+
+On the website, any trade in the Trade Machine (Share, then **Lean certificate**) and any plan from the planner (**Download Lean certificate**) downloads as a `.lean` file. To check one:
+
+```sh
+lake build                                     # once, in this repo
+tools/check-cert.sh ~/Downloads/cap-lab-trade-BKN-ATL-2026-12-10.lean
+# OK cap-lab-trade-BKN-ATL-2026-12-10.lean (0s): CapLab.status season books day trade extras = .legal
+```
+
+(`lake env lean <file>` checks it too; the script also refuses a file that imports anything but `CapLab.Certificate` or uses `sorry`, `native_decide`, new axioms, options or macros, and checks that the main theorem relies only on Lean's three standard axioms.) A certificate takes well under two seconds.
+
+**What a certificate contains.** It doesn't use `CapLab.Data` (the pinned Dec 8 snapshot). It defines its own books from the website's live data, restricted to what the trade needs: the rosters of the teams in it (each player's salary, trade date, aggregation date, minimum-contract flags, last season, unlikely incentives, poison-pill trade salary), their Team Salary and Apron Team Salary, hard caps, taxpayer MLE, the day each season ends, existing traded player exceptions and cash sent and received so far; the picks those teams hold, owe or count on and any pick in the trade; and the frozen firsts. Then the date, the trade, its cash and picks, and:
+
+- **A legal trade**: the website's matching plan for each team as a certificate (`cert`), `checkTradeCert … = true` and `otherProblems … = []`, both by `decide +kernel`; `legal … = true` by `legal_of_cert`, so the exponential matching search never runs; and `status … = .legal`, or `.conditional` with the roster move it needs, as the website showed.
+- **An illegal trade**: one rule the website says it breaks, shown to be among Lean's problems: a rule other than matching directly (`illegal_of_other`), or a salary-matching failure by searching that one team's side (`illegal_of_match`); then `legal … = false` and `status … = .illegal`.
+- **A plan**: for each step, its certificate on the books `Books.step` leaves after the steps before it (so Lean, not the website, computes the state: players moved and their new aggregation dates, payrolls, hard caps triggered, exceptions used, cash, picks), the step's verdict, and theorems that Lean's books after the step agree with the website planner's (Team Salary, Apron Team Salary, hard cap, exception amounts, cash); then `legalSeq … = true` in date order, built from the steps by `legalSeq_cons`, and the goal (the targets end on the team).
+
+**What it doesn't prove.** That the data is right: the books are the website's, from public sources. The website's payroll ranges (its "close call" or uncertain verdict) aren't in Lean, so a certificate is for the website's point estimates; the header says when the website showed a close call. And everything under "What's not modelled" below.
+
+The certificates are written by `site/lean-cert.js`, the same module the website runs and `tools/export.mjs` uses for `Data.lean`, so the generated files and the downloads can't drift. CI builds certificates for 24 random real trades (legal, conditional and illegal, some with cash or picks, over several dates) and three planner plans with `tools/gen-certs.mjs`, and checks each with `tools/check-cert.sh`. Before committing, 300 more trades from another seed were checked the same way: Lean agreed with the website on every verdict (119 illegal trades proved by a rule other than matching, 37 by a matching failure), and on every plan Lean's books after each step matched the planner's.
 
 ## Corrections
 
@@ -134,9 +159,9 @@ Still not modelled in Lean: new exceptions a trade creates, swaps and conditiona
 
 Besides the committed 300 cross-checks, 2,000 more trades from another seed were compared by evaluation: Lean and the website agree on all of them.
 
-## Prototypes (`CapLab/Prototype.lean`)
+## Certificates and state updates (`CapLab/Certificate.lean`, examples in `CapLab/Prototype.lean`)
 
-Early sketches of the next milestones; `legal` is unchanged.
+The generic machinery reads no data, so a downloaded certificate imports only `CapLab.Certificate`; `legal` is unchanged.
 
 - **Certificates.** (Now checked against the website's engine, pinned copy in `site/`, see above.) A trade can carry its matching plan (the group labels the website reports). `checkPlan` checks a plan in one pass instead of searching, and `checkPlan_sound` proves a checked plan satisfies the specification `Matchable`. `brooklyn_certificate_checks` checks the Brooklyn split's certificate; `brooklyn_pooled_certificate_fails` rejects a wrong one.
 - **State updates.** `Books.apply` moves players, cash and picks, updates both payrolls (`apply_payroll`: the new payroll is exactly the figure the rules checked; `apply_respects_hard_cap`), and marks acquired players unable to be aggregated for two months. `legalSeq` checks a sequence of trades, each on the books the earlier ones left. Example: Dallas gets CJ McCollum and Lu Dort for Kyrie Irving; flipping the pair to the Clippers for Darius Garland the next day is illegal (`dallas_cannot_flip_next_day`, both players can't be combined until Feb 8) but legal on Feb 9 (`dallas_can_flip_after_two_months`). `Books.step` also uses up existing exceptions and carries forward the hard caps a trade triggers (`legalSeq` takes cash and picks too). Not yet modelled: exceptions a trade creates.

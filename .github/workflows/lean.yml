@@ -15,3 +15,10 @@ jobs:
           node tools/export.mjs site 300
           git diff --exit-code -- CapLab/Data.lean CapLab/CrossCheck.lean CapLab/MatchCheck.lean CapLab/CertCheck.lean data/
       - uses: leanprover/lean-action@v1
+      # The certificates the website's "Download Lean certificate" buttons give, built by the pinned
+      # site/lean-cert.js for random real trades (legal, conditional and illegal) and planner plans,
+      # each checked by Lean as a user would check a download.
+      - name: Check downloadable certificates
+        run: |
+          node tools/gen-certs.mjs site "$RUNNER_TEMP/certs" 24
+          tools/check-cert.sh "$RUNNER_TEMP"/certs/*.lean

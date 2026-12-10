@@ -905,9 +905,7 @@ def roster : Team → List Player
   | .UTA => [jarenJacksonJr, lauriMarkkanen, joshGreen, darrynPeterson, jusufNurkic, aceBailey, keyonteGeorge, joshOkogie, jaxsonHayes, briceSensabaugh, sviMykhailiuk, moBamba, kyleFilipowski, isaiahCollier, camThomas]
   | .WAS => [anthonyDavis, traeYoung, aJDybantsa, alexSarr, bilalCoulibaly, treJohnson, deandreAyton, treMann, khrisMiddleton, bubCarrington, willRiley, kyshawnGeorge, justinChampagnie, anthonyGill, tristanVukcevic]
 
-/-- The books: payrolls (Apron Team Salary counts unlikely incentives), hard caps, existing traded
-    player exceptions (Hoops Rumors, with the hard cap each triggers), cash sent and received so
-    far (Hoops Rumors cash tracker), picks and frozen firsts. -/
+/-- The books: payrolls (Apron Team Salary counts unlikely incentives), hard caps, existing traded player exceptions (Hoops Rumors, with the hard cap each triggers), cash sent and received so far (Hoops Rumors cash tracker), picks and frozen firsts. -/
 def books : Books where
   roster := roster
   payroll

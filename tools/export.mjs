@@ -13,103 +13,31 @@ const site = process.argv[2];
 const N = +(process.argv[3] || 300);
 const TODAY = "2026-12-08";
 globalThis.window = { CAP_TODAY: TODAY };
-for (const f of ["data.js", "engine.js", "picks.js"]) (0, eval)(fs.readFileSync(path.join(site, f), "utf8"));
-const E = window.ENG, R = window.ROSTERS, RULES = window.RULES, PE = window.PICKS_ENG, PK = window.PICKS;
+// lean-cert.js is the website's own Lean emitter (identifiers, player records, books, picks, trades,
+// matching plans as certificates): the same code writes Data.lean here and the website's downloadable
+// certificates, so the two can't drift.
+for (const f of ["data.js", "engine.js", "picks.js", "lean-cert.js"]) (0, eval)(fs.readFileSync(path.join(site, f), "utf8"));
+const E = window.ENG, RULES = window.RULES, PE = window.PICKS_ENG, PK = window.PICKS, LC = window.LEAN_CERT;
 // Existing traded player exceptions (RULES.tpe), cash (RULES.cash) and draft picks (PICKS) are
 // all exported to Lean and used by the cross-checks, exactly as the website judges trades.
-if (!RULES.tpe || !RULES.cash || !PK || !PE) throw new Error("exceptions, cash or picks missing from the site data");
-const TEAMS = ["ATL","BOS","BKN","CHA","CHI","CLE","DAL","DEN","DET","GSW","HOU","IND","LAC","LAL","MEM","MIA","MIL","MIN","NOP","NYK","OKC","ORL","PHI","PHX","POR","SAC","SAS","TOR","UTA","WAS"];
-const ymd = (iso) => +iso.replaceAll("-", "");
+if (!RULES.tpe || !RULES.cash || !PK || !PE || !LC) throw new Error("exceptions, cash, picks or lean-cert.js missing from the site");
+const TEAMS = LC.TEAMS, ymd = LC.ymd;
 
 // ---------- snapshot ----------
-const used = new Set();
-const ident = (name, team) => {
-  let base = name.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^A-Za-z0-9 ]/g, " ").trim().split(/\s+/)
-    .map((w, i) => (i ? w[0].toUpperCase() + w.slice(1) : w[0].toLowerCase() + w.slice(1))).join("");
-  if (/^[0-9]/.test(base)) base = "p" + base;
-  let id = base; if (used.has(id)) id = base + team; used.add(id); return id;
-};
-const players = []; let synth = 900000;
-for (const t of TEAMS) for (const p of R[t]) {
-  const r = RULES.restrict[t + "|" + p.player];
-  players.push({ id: p.id || synth++, ident: ident(p.player, t), name: p.player, team: t, salary: Math.round(p.salary),
-    tradableOn: r && r.kind === "ban" ? ymd(r.until) : 0, aloneUntil: r && r.kind === "noagg" ? ymd(r.until) : 0,
-    min: !!p.min, ms: !!(p.ms || p.min), expiring: !!(p.yrs && p.yrs.length === 1), ui: Math.round(p.ui || 0), ts: E.tradeSalaryIn(p) !== p.salary ? Math.round(E.tradeSalaryIn(p)) : 0, ref: { ...p } });
-}
-if (new Set(players.map((p) => p.id)).size !== players.length) throw new Error("duplicate player ids");
-const books = Object.fromEntries(TEAMS.map((t) => [t, { payroll: Math.round(E.teamSalary(t)), apronPayroll: Math.round(E.apronSalary(t)),
-  hardCap: E.hardCapLine(t) ?? null, seasonOver: ymd(E.seasonOver(t)), taxpayerMLE: E.usedTaxpayerMLE(t) }]));
-const lineOf = (t) => (t.prior ? E.S.apron1 : t.sign_and_trade ? E.S.apron2 : null);
-const tpes = Object.fromEntries(TEAMS.map((t) => [t, (Object.hasOwn(RULES.tpe, t) ? RULES.tpe[t] : []).map((x) => ({ amount: Math.round(x.amount), expires: ymd(x.expires), line: lineOf(x), source: x.from }))]));
-const cash = Object.fromEntries(TEAMS.map((t) => [t, E.cashSoFar(t)]));
-
-// ---------- picks ----------
-// Swaps and conditional picks aren't modelled in Lean: they can't be traded, and which teams can
-// count on one as a certain first (Stepien) is the website's reading of its terms, exported as
-// data. This mirrors picks.js firstsModel with no trade: `credits` are the pending slots that give
-// `team` a first (one per group of conditional picks), `part` the pending slots a protected first
-// `team` owes rolls into.
-const pkey = (p) => PE.key(p);
-function pendingReading(team) {
-  const all = PK.picks, part = new Set(), credits = new Set();
-  for (const s of all) if (s.r === 1 && s.kind === "prot" && s.prot && s.orig === team && s.holder !== team) {
-    const who = new Set([team, s.holder, ...(s.cands || [])]);
-    for (const y of PE.atRisk(s.y, s.prot)) {
-      const o = PE.slot({ y, r: 1, orig: team });
-      if (o && o.kind === "cond" && !(o.notes || []).length && o.holder === team && (o.cands || []).every((c) => who.has(c))) part.add(pkey(o));
-    }
-  }
-  const byYear = new Map();
-  for (const s of all) if (s.r === 1) { if (!byYear.has(s.y)) byYear.set(s.y, []); byYear.get(s.y).push(s); }
-  for (const [y, ss] of byYear) {
-    const conds = [];
-    for (const s of ss) {
-      if (part.has(pkey(s))) continue;
-      if (s.kind === "swap") { if ((!s.cands || s.cands.includes(s.orig)) && s.orig === team) credits.add(pkey(s)); }
-      else if (s.kind === "cond" && s.cands) {
-        const sideOf = !(s.notes || []).length && s.holder === s.orig && s.cands.includes(s.orig) &&
-          s.cands.every((c) => c === s.orig || (PE.slot({ y, r: 1, orig: c }) || {}).kind === "swap");
-        if (sideOf) { if (s.orig === team) credits.add(pkey(s)); } else conds.push(s);
-      }
-    }
-    const seen = new Set();
-    for (const s of conds) {
-      if (seen.has(s)) continue;
-      const grp = [s], cands = new Set(s.cands); seen.add(s);
-      for (let grew = true; grew;) {
-        grew = false;
-        for (const o of conds) if (!seen.has(o) && o.cands.some((c) => cands.has(c))) { seen.add(o); grp.push(o); o.cands.forEach((c) => cands.add(c)); grew = true; }
-      }
-      if (grp.length === cands.size && !grp.some((g) => (g.notes || []).some((n) => /protect/i.test(n))) && cands.has(team)) credits.add(pkey(grp[0]));
-    }
-  }
-  return { part, credits };
-}
-const reading = Object.fromEntries(TEAMS.map((t) => [t, pendingReading(t)]));
-const protOfSlot = (pr) => {
-  const roll = (pr.roll || []).length;
-  (pr.roll || []).forEach((r, i) => { if (r.hi !== pr.hi || r.lo !== pr.lo) throw new Error("a roll year with a different protection"); });
-  return { top: pr.hi, roll, conv: pr.conv === "free" ? "unprotected" : pr.conv === "2nd" ? "second" : "nothing" };
-};
-const slots = PK.picks.map((s) => {
-  if (s.kind === "prot" && s.r === 1 && s.prot.lo !== 1) throw new Error("a first protected other than top-N");
-  if (s.kind === "prot") (s.prot.roll || []).forEach((r, i) => { if (r.y !== s.y + 1 + i) throw new Error("roll years not consecutive"); });
-  const pending = s.kind === "swap" || s.kind === "cond";
-  return { y: s.y, r: s.r, orig: s.orig, holder: s.holder,
-    kind: s.kind === "own" || s.kind === "owned" ? s.kind : s.kind === "prot" ? { prot: protOfSlot(s.prot) } : "pending",
-    certainFor: pending ? TEAMS.filter((t) => reading[t].credits.has(pkey(s))) : [],
-    chainOf: pending ? TEAMS.find((t) => reading[t].part.has(pkey(s))) || null : null };
-});
-const frozen = (PK.frozen ? PK.frozen.picks : []).map((f) => ({ team: f.team, y: f.y }));
-const leanProt = (q) => `⟨${q.top}, ${q.roll || 0}, .${q.conv === "free" || q.conv === "unprotected" ? "unprotected" : q.conv === "2nd" || q.conv === "second" ? "second" : "nothing"}⟩`;
-const leanKind = (k) => (typeof k === "string" ? `.${k}` : `(.prot ${leanProt(k.prot)})`);
+const players = LC.players(TEAMS);
+const books = Object.fromEntries(TEAMS.map((t) => [t, LC.teamBooks(t)]));
+const tpes = Object.fromEntries(TEAMS.map((t) => [t, books[t].tpe]));
+const cash = Object.fromEntries(TEAMS.map((t) => [t, books[t].cash]));
+const slots = LC.pickSlots();
+const frozen = LC.frozenList();
+const leanProt = LC.leanProt;
 
 fs.mkdirSync("data", { recursive: true });
-fs.writeFileSync(`data/snapshot-${TODAY}.json`, JSON.stringify({ season: "2026-27", asOf: TODAY, season_lines: { cap: E.S.cap, tax: E.S.tax, apron1: E.S.apron1, apron2: E.S.apron2, cashLimit: E.S.cashLimit }, books,
+fs.writeFileSync(`data/snapshot-${TODAY}.json`, JSON.stringify({ season: "2026-27", asOf: TODAY, season_lines: { cap: E.S.cap, tax: E.S.tax, apron1: E.S.apron1, apron2: E.S.apron2, cashLimit: E.S.cashLimit },
+  books: Object.fromEntries(TEAMS.map((t) => [t, { payroll: books[t].payroll, apronPayroll: books[t].apronPayroll, hardCap: books[t].hardCap, seasonOver: books[t].seasonOver, taxpayerMLE: books[t].taxpayerMLE }])),
   players: players.map(({ ref, ident, ...p }) => p), tpe: tpes, cash, picks: slots, frozen,
   sources: { ...RULES.sources, tpe: RULES.tpeMeta, cash: RULES.cashMeta, picks: { source: PK.source, fetched: PK.fetched }, frozen: PK.frozen && PK.frozen.source } }, null, 1));
 
-const q = (s) => JSON.stringify(s);
 let lean = `import CapLab.Rules
 /-
   GENERATED by tools/export.mjs from the Cap Lab website snapshot (${TODAY}). Do not edit.
@@ -123,40 +51,14 @@ open CapLab
 def today : Nat := ${ymd(TODAY)}
 
 `;
-for (const p of players)
-  lean += `def ${p.ident} : Player := { id := ${p.id}, name := ${q(p.name)}, team := .${p.team}, salary := ${p.salary}${p.tradableOn ? `, tradableOn := ${p.tradableOn}` : ""}${p.aloneUntil ? `, aloneUntil := ${p.aloneUntil}` : ""}${p.ms ? ", minSalary := true" : ""}${p.min ? ", minContract := true" : ""}${p.expiring ? ", expiring := true" : ""}${p.ui ? `, unlikely := ${p.ui}` : ""}${p.ts ? `, tradeSalary := ${p.ts}` : ""} }\n`;
+for (const p of players) lean += LC.playerLean(p);
 lean += `\n/-- Every future pick, 2027 to 2033, both rounds (SalarySwish draft pages, via the website). Swaps and
     conditional picks are \`pending\`: not modelled, not tradable; \`certainFor\` and \`chainOf\` carry the
-    website's reading of their terms for the Stepien rule. -/\ndef picks : List PickSlot := [\n${slots.map((x) =>
-  `  ⟨⟨${x.y}, ${x.r}, .${x.orig}⟩, .${x.holder}, ${leanKind(x.kind)}, [${x.certainFor.map((t) => "." + t).join(", ")}], ${x.chainOf ? `some .${x.chainOf}` : "none"}⟩`).join(",\n")}]\n`;
-lean += `\n/-- Every team's roster. -/\ndef roster : Team → List Player\n${TEAMS.map((t) => `  | .${t} => [${players.filter((p) => p.team === t).map((p) => p.ident).join(", ")}]`).join("\n")}
-
-/-- The books: payrolls (Apron Team Salary counts unlikely incentives), hard caps, existing traded
-    player exceptions (Hoops Rumors, with the hard cap each triggers), cash sent and received so
-    far (Hoops Rumors cash tracker), picks and frozen firsts. -/
-def books : Books where
-  roster := roster
-  payroll
-${TEAMS.map((t) => `    | .${t} => ${books[t].payroll}`).join("\n")}
-  apronPayroll
-${TEAMS.map((t) => `    | .${t} => ${books[t].apronPayroll}`).join("\n")}
-  hardCap
-${TEAMS.map((t) => `    | .${t} => ${books[t].hardCap ? `some ${books[t].hardCap}` : "none"}`).join("\n")}
-  seasonOver
-${TEAMS.map((t) => `    | .${t} => ${books[t].seasonOver}`).join("\n")}
-  taxpayerMLE
-${TEAMS.map((t) => `    | .${t} => ${books[t].taxpayerMLE}`).join("\n")}
-  tpe
-${TEAMS.map((t) => `    | .${t} => [${tpes[t].map((x) => `{ amount := ${x.amount}, expires := ${x.expires}${x.line ? `, line := some ${x.line}` : ""}, source := ${q(x.source)} }`).join(", ")}]`).join("\n")}
-  cashSent
-${TEAMS.map((t) => `    | .${t} => ${cash[t].sent}`).join("\n")}
-  cashReceived
-${TEAMS.map((t) => `    | .${t} => ${cash[t].received}`).join("\n")}
-  picks := picks
-  frozen := [${frozen.map((f) => `(.${f.team}, ${f.y})`).join(", ")}]
-
-end CapLab.Data
-`;
+    website's reading of their terms for the Stepien rule. -/\ndef picks : List PickSlot := [\n${slots.map((x) => "  " + LC.slotLean(x)).join(",\n")}]\n`;
+lean += `\n/-- Every team's roster. -/\n` + LC.rosterLean("roster", TEAMS, players, true);
+lean += `\n` + LC.booksLean({ teams: TEAMS, books, frozen,
+  doc: "The books: payrolls (Apron Team Salary counts unlikely incentives), hard caps, existing traded player exceptions (Hoops Rumors, with the hard cap each triggers), cash sent and received so far (Hoops Rumors cash tracker), picks and frozen firsts." });
+lean += `\nend CapLab.Data\n`;
 fs.writeFileSync("CapLab/Data.lean", lean);
 
 // ---------- cross-check cases ----------
@@ -168,27 +70,9 @@ const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) {
 const byTeam = (t) => players.filter((p) => p.team === t);
 // dates across the season: before Dec 15, Dec 15, mid-season, the day before the deadline, after it, after the Finals
 const DATES = ["2026-12-08", "2026-12-15", "2027-01-09", "2027-02-10", "2027-02-12", "2027-06-26"];
-// a case: player moves, cash moves {src, dest, amount} and pick moves {pick: {y, r, orig}, src, dest, prot?}
-const caseTeams = (c) => [...new Set([...c.moves.flatMap((m) => [m.p.team, m.dest]), ...c.cash.flatMap((x) => [x.src, x.dest]), ...c.picks.flatMap((x) => [x.src, x.dest])])];
-const sidesOf = (c) => caseTeams(c).map((t) => {
-  const s = { abbr: t, outgoing: c.moves.filter((m) => m.p.team === t).map((m) => m.p.ref), incoming: c.moves.filter((m) => m.dest === t).map((m) => m.p.ref) };
-  const co = c.cash.filter((x) => x.src === t).reduce((a, x) => a + x.amount, 0), ci = c.cash.filter((x) => x.dest === t).reduce((a, x) => a + x.amount, 0);
-  if (co) s.cashOut = co;
-  if (ci) s.cashIn = ci;
-  const po = c.picks.filter((x) => x.src === t).map((x) => (x.prot ? { ...x.pick, prot: x.prot } : { ...x.pick }));
-  const pi = c.picks.filter((x) => x.dest === t).map((x) => ({ ...x.pick }));
-  if (po.length) s.picksOut = po;
-  if (pi.length) s.picksIn = pi;
-  return s;
-});
-const judge = (c) => {
-  window.CAP_TODAY = c.date;
-  const r = E.validateTrade(sidesOf(c));
-  window.CAP_TODAY = TODAY;
-  // the website's withStatus, without "uncertain" (payroll ranges aren't modelled in Lean)
-  const needs = r.findings.filter((f) => f.code === "ROSTER_MAX" || (f.code === "ROSTER_MIN" && /right away/.test(f.msg)));
-  return { r, status: !r.legal ? "illegal" : needs.length ? "conditional" : "legal" };
-};
+// a case: player moves {p, dest}, cash moves {src, dest, amount} and pick moves {pick: {y, r, orig}, src, dest, prot?}
+const caseTeams = LC.caseTeams;
+const judge = (c) => LC.judge(c);
 // a trade near the salary-matching boundary: the incoming player is the one whose salary is
 // closest to what the outgoing package allows
 const boundaryTrade = () => {
@@ -270,18 +154,7 @@ while (cases.length < N) {
   if (status === "conditional") condCount++;
   cases.push({ ...c, legal, status });
 }
-const leanMoves = (c) => `[${c.moves.map((m) => `⟨${m.p.ident}, .${m.dest}⟩`).join(", ")}]`;
-const leanExtras = (c) => {
-  if (!c.cash.length && !c.picks.length) return "";
-  const parts = [];
-  if (c.cash.length) parts.push(`cash := [${c.cash.map((x) => `⟨.${x.src}, .${x.dest}, ${x.amount}⟩`).join(", ")}]`);
-  if (c.picks.length) parts.push(`picks := [${c.picks.map((x) => `⟨⟨${x.pick.y}, ${x.pick.r}, .${x.pick.orig}⟩, .${x.src}, .${x.dest}, ${x.prot ? `some ${leanProt(x.prot)}` : "none"}⟩`).join(", ")}]`);
-  return ` { ${parts.join(", ")} }`;
-};
-const protText = (q) => q ? ` (top ${q.top}${q.roll ? `, rolls ${q.roll}, then ${q.conv || "none"}` : ""})` : "";
-const describe = (c) => [...c.moves.map((m) => `${m.p.name} (${m.p.team}) → ${m.dest}`),
-  ...c.cash.map((x) => `$${x.amount.toLocaleString("en-US")} cash ${x.src} → ${x.dest}`),
-  ...c.picks.map((x) => `${x.pick.y} ${x.pick.orig} ${x.pick.r === 1 ? "1st" : "2nd"}${protText(x.prot)} ${x.src} → ${x.dest}`)].join("; ");
+const leanMoves = LC.movesLean, leanExtras = LC.extrasLean, describe = LC.describe;
 const nExtras = cases.filter((c) => c.cash.length || c.picks.length).length, nCash = cases.filter((c) => c.cash.length).length, nPicks = cases.filter((c) => c.picks.length).length;
 const nTpe = cases.filter((c) => c.legal && judge(c).r.perTeam.some((p) => (p.tpeUsed || []).length)).length;
 let cc = `import CapLab.Data
@@ -366,39 +239,11 @@ console.log(`matching cases ${M} (matchable ${mYes})`);
 // exception j (j-th usable one, in the books' order) labelled groupCount + 1 + j. Lean proves
 // each trade legal with `legal_of_cert`: one pass over each plan plus the non-matching checks, no
 // search. A team that absorbs into cap room gets the empty plan (everyone at groupCount); it isn't read.
-const engineCert = (c) => {
-  const { r: v } = judge(c);
-  if (!v.legal) throw new Error("certificate for an illegal trade");
-  window.CAP_TODAY = c.date;
-  const sides = sidesOf(c);
-  const out = sides.map((sd) => {
-    const t = sd.abbr;
-    const pt = v.perTeam.find((x) => x.abbr === t), outN = sd.outgoing.map((p) => p.player), inN = sd.incoming.map((p) => p.player);
-    const G = Math.min(outN.length, inN.length), og = outN.map(() => G), ig = inN.map(() => G);
-    // the exceptions Lean's side can use: not expired today, and not one whose hard cap the team ends above
-    const usable = E.tpesFor(t).filter((x) => !x.line || pt.afterApron <= E.lineVal(x.line));
-    // names map back to positions; a repeated name takes the next unlabelled position
-    const put = (lab, names, name, g, lim) => { const i = names.findIndex((x, j) => x === name && lab[j] === G); if (i < 0 || g > lim) throw new Error(`bad group for ${name}`); lab[i] = g; };
-    let gi = 0;
-    for (const grp of pt.groups || []) {
-      if (grp.tpe !== undefined) {
-        const j = usable.findIndex((x) => x.from === grp.tpe);
-        if (j < 0) throw new Error(`exception ${grp.tpe} not usable in Lean's order`);
-        grp.in.forEach((n) => put(ig, inN, n, G + 1 + j, G + usable.length));
-      } else {
-        grp.out.forEach((n) => put(og, outN, n, gi, G - 1)); grp.in.forEach((n) => put(ig, inN, n, gi, G - 1));
-        gi++;
-      }
-    }
-    return { team: t, og, ig, absorbs: !pt.groups && inN.length > 0, tpe: (pt.tpeUsed || []).length > 0 };
-  });
-  window.CAP_TODAY = TODAY;
-  return out;
-};
+const engineCert = (c) => LC.engineCert(c);
 const certCases = cases.filter((c) => c.legal);
 let nAbsorb = 0, nTpeCert = 0;
 let ce = `import CapLab.Data
-import CapLab.Prototype
+import CapLab.Certificate
 /-
   GENERATED by tools/export.mjs. Certificates for the ${certCases.length} cross-check trades
   (CrossCheck.lean) the website's engine finds legal or conditional. Each certificate is the
@@ -419,7 +264,7 @@ certCases.forEach((c, i) => {
   const notes = [plans.some((p) => p.absorbs) ? `room: ${plans.filter((p) => p.absorbs).map((p) => p.team).join(", ")}` : "",
     plans.some((p) => p.tpe) ? `exception: ${plans.filter((p) => p.tpe).map((p) => p.team).join(", ")}` : ""].filter(Boolean).join("; ");
   ce += `/-- ${c.date}: ${describe(c)}${notes ? ` (${notes})` : ""} -/\n`;
-  ce += `theorem cert${i} : legal season2026 books ${ymd(c.date)} ${leanMoves(c)}${leanExtras(c)} = true :=\n  legal_of_cert (cert := fun\n${plans.map((p) => `    | .${p.team} => ⟨[${p.og.join(", ")}], [${p.ig.join(", ")}]⟩`).join("\n")}\n    | _ => ⟨[], []⟩) (by decide +kernel) (by decide +kernel)\n`;
+  ce += `theorem cert${i} : legal season2026 books ${ymd(c.date)} ${leanMoves(c)}${leanExtras(c)} = true :=\n  legal_of_cert (cert := ${LC.certLean(plans)}) (by decide +kernel) (by decide +kernel)\n`;
 });
 ce += `\nend CapLab.CertCheck\n`;
 fs.writeFileSync("CapLab/CertCheck.lean", ce);
