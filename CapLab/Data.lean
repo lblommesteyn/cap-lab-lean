@@ -269,7 +269,7 @@ def jonathanKuminga : Player := { id := 1630228, name := "Jonathan Kuminga", tea
 def codyWilliams : Player := { id := 1642262, name := "Cody Williams", team := .MIN, salary := 6015600 }
 def joanBeringer : Player := { id := 1642866, name := "Joan Beringer", team := .MIN, salary := 4411200 }
 def jaylenClark : Player := { id := 1641740, name := "Jaylen Clark", team := .MIN, salary := 3086420, tradableOn := 20270115 }
-def bonesHyland : Player := { id := 1630538, name := "Bones Hyland", team := .MIN, salary := 2845883, tradableOn := 20261215, minSalary := true, minContract := true, expiring := true }
+def bonesHyland : Player := { id := 1630538, name := "Bones Hyland", team := .MIN, salary := 2449421, tradableOn := 20261215, minSalary := true, minContract := true, expiring := true }
 def terrenceShannonJr : Player := { id := 1630545, name := "Terrence Shannon Jr.", team := .MIN, salary := 2801640 }
 def treyLyles : Player := { id := 1626168, name := "Trey Lyles", team := .MIN, salary := 2449421, tradableOn := 20261215, minSalary := true, minContract := true, expiring := true }
 def isaiahEvans : Player := { id := 1642912, name := "Isaiah Evans", team := .MIN, salary := 1357763, minSalary := true }
@@ -322,7 +322,7 @@ def paoloBanchero : Player := { id := 1631094, name := "Paolo Banchero", team :=
 def desmondBane : Player := { id := 1630217, name := "Desmond Bane", team := .ORL, salary := 39446090 }
 def jalenSuggs : Player := { id := 1630591, name := "Jalen Suggs", team := .ORL, salary := 32400000 }
 def wendellCarterJr : Player := { id := 1628976, name := "Wendell Carter Jr.", team := .ORL, salary := 18102000 }
-def jonathanIsaac : Player := { id := 1628371, name := "Jonathan Isaac", team := .ORL, salary := 10449421, tradableOn := 20261215, expiring := true }
+def jonathanIsaac : Player := { id := 1628371, name := "Jonathan Isaac", team := .ORL, salary := 2449421, tradableOn := 20261215, minSalary := true, minContract := true, expiring := true }
 def anthonyBlack : Player := { id := 1641710, name := "Anthony Black", team := .ORL, salary := 10106316, expiring := true }
 def gogaBitadze : Player := { id := 1629048, name := "Goga Bitadze", team := .ORL, salary := 7608696, expiring := true }
 def tristanDaSilva : Player := { id := 1641783, name := "Tristan Da Silva", team := .ORL, salary := 3991200 }
@@ -483,67 +483,67 @@ def roster : Team → List Player
 def books : Books where
   roster := roster
   payroll
-    | .ATL => 196261991
+    | .ATL => 198503800
     | .BOS => 198722406
-    | .BKN => 160056358
-    | .CHA => 171530614
-    | .CHI => 163000867
-    | .CLE => 207150518
-    | .DAL => 180405778
-    | .DEN => 221909933
-    | .DET => 194498178
-    | .GSW => 220838432
-    | .HOU => 200413923
-    | .IND => 206299934
-    | .LAC => 188531313
-    | .LAL => 200897322
-    | .MEM => 161792655
-    | .MIA => 206622878
-    | .MIL => 192348473
-    | .MIN => 213272416
-    | .NOP => 196525927
-    | .NYK => 218412232
-    | .OKC => 214279492
-    | .ORL => 217865321
-    | .PHI => 207186472
-    | .PHX => 216225506
-    | .POR => 192092673
-    | .SAC => 200483645
-    | .SAS => 198279967
-    | .TOR => 196662636
-    | .UTA => 180515680
-    | .WAS => 192013104
+    | .BKN => 160105139
+    | .CHA => 170575884
+    | .CHI => 165389755
+    | .CLE => 208969955
+    | .DAL => 189066094
+    | .DEN => 219807179
+    | .DET => 193324469
+    | .GSW => 219763627
+    | .HOU => 200412291
+    | .IND => 203715395
+    | .LAC => 189089004
+    | .LAL => 201332759
+    | .MEM => 161203950
+    | .MIA => 206935956
+    | .MIL => 191358866
+    | .MIN => 214930955
+    | .NOP => 200024448
+    | .NYK => 220413177
+    | .OKC => 218168021
+    | .ORL => 220556840
+    | .PHI => 206643098
+    | .PHX => 210309990
+    | .POR => 192061727
+    | .SAC => 195976363
+    | .SAS => 196130556
+    | .TOR => 201188888
+    | .UTA => 184038732
+    | .WAS => 191462525
   apronPayroll
-    | .ATL => 196261991
+    | .ATL => 198503800
     | .BOS => 198722406
-    | .BKN => 160056358
-    | .CHA => 171530614
-    | .CHI => 163000867
-    | .CLE => 207150518
-    | .DAL => 180405778
-    | .DEN => 221909933
-    | .DET => 194498178
-    | .GSW => 220838432
-    | .HOU => 200413923
-    | .IND => 206299934
-    | .LAC => 188531313
-    | .LAL => 200897322
-    | .MEM => 161792655
-    | .MIA => 206622878
-    | .MIL => 192348473
-    | .MIN => 213272416
-    | .NOP => 196525927
-    | .NYK => 218412232
-    | .OKC => 214279492
-    | .ORL => 217865321
-    | .PHI => 207186472
-    | .PHX => 216225506
-    | .POR => 192092673
-    | .SAC => 200483645
-    | .SAS => 198279967
-    | .TOR => 196662636
-    | .UTA => 180515680
-    | .WAS => 192013104
+    | .BKN => 160105139
+    | .CHA => 170575884
+    | .CHI => 165389755
+    | .CLE => 208969955
+    | .DAL => 189066094
+    | .DEN => 219807179
+    | .DET => 193324469
+    | .GSW => 219763627
+    | .HOU => 200412291
+    | .IND => 203715395
+    | .LAC => 189089004
+    | .LAL => 201332759
+    | .MEM => 161203950
+    | .MIA => 206935956
+    | .MIL => 191358866
+    | .MIN => 214930955
+    | .NOP => 200024448
+    | .NYK => 220413177
+    | .OKC => 218168021
+    | .ORL => 220556840
+    | .PHI => 206643098
+    | .PHX => 210309990
+    | .POR => 192061727
+    | .SAC => 195976363
+    | .SAS => 196130556
+    | .TOR => 201188888
+    | .UTA => 184038732
+    | .WAS => 191462525
   hardCap
     | .ATL => some 209015000
     | .BOS => some 209015000

@@ -15,6 +15,11 @@ const TODAY = "2026-12-08";
 globalThis.window = { CAP_TODAY: TODAY };
 for (const f of ["data.js", "engine.js"]) (0, eval)(fs.readFileSync(path.join(site, f), "utf8"));
 const E = window.ENG, R = window.ROSTERS, RULES = window.RULES;
+// The Lean rules formalise salary matching with the exceptions a trade builds itself. Existing
+// traded player exceptions (RULES.tpe) and cash (RULES.cash) are not formalised, so the
+// cross-check and the certificates judge trades with neither: no existing exceptions, no cash.
+if (RULES.tpe !== undefined) RULES.tpe = {};
+if (RULES.cash !== undefined) RULES.cash = null;
 const TEAMS = ["ATL","BOS","BKN","CHA","CHI","CLE","DAL","DEN","DET","GSW","HOU","IND","LAC","LAL","MEM","MIA","MIL","MIN","NOP","NYK","OKC","ORL","PHI","PHX","POR","SAC","SAS","TOR","UTA","WAS"];
 const ymd = (iso) => +iso.replaceAll("-", "");
 

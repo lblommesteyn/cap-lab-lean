@@ -9,8 +9,8 @@
  },
  "books": {
   "ATL": {
-   "payroll": 196261991,
-   "apronPayroll": 196261991,
+   "payroll": 198503800,
+   "apronPayroll": 198503800,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
@@ -23,197 +23,197 @@
    "taxpayerMLE": false
   },
   "BKN": {
-   "payroll": 160056358,
-   "apronPayroll": 160056358,
+   "payroll": 160105139,
+   "apronPayroll": 160105139,
    "hardCap": null,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "CHA": {
-   "payroll": 171530614,
-   "apronPayroll": 171530614,
+   "payroll": 170575884,
+   "apronPayroll": 170575884,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "CHI": {
-   "payroll": 163000867,
-   "apronPayroll": 163000867,
+   "payroll": 165389755,
+   "apronPayroll": 165389755,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "CLE": {
-   "payroll": 207150518,
-   "apronPayroll": 207150518,
+   "payroll": 208969955,
+   "apronPayroll": 208969955,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "DAL": {
-   "payroll": 180405778,
-   "apronPayroll": 180405778,
+   "payroll": 189066094,
+   "apronPayroll": 189066094,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "DEN": {
-   "payroll": 221909933,
-   "apronPayroll": 221909933,
+   "payroll": 219807179,
+   "apronPayroll": 219807179,
    "hardCap": null,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "DET": {
-   "payroll": 194498178,
-   "apronPayroll": 194498178,
+   "payroll": 193324469,
+   "apronPayroll": 193324469,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "GSW": {
-   "payroll": 220838432,
-   "apronPayroll": 220838432,
+   "payroll": 219763627,
+   "apronPayroll": 219763627,
    "hardCap": 221686000,
    "seasonOver": 20270624,
    "taxpayerMLE": true
   },
   "HOU": {
-   "payroll": 200413923,
-   "apronPayroll": 200413923,
+   "payroll": 200412291,
+   "apronPayroll": 200412291,
    "hardCap": 221686000,
    "seasonOver": 20270624,
    "taxpayerMLE": true
   },
   "IND": {
-   "payroll": 206299934,
-   "apronPayroll": 206299934,
+   "payroll": 203715395,
+   "apronPayroll": 203715395,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "LAC": {
-   "payroll": 188531313,
-   "apronPayroll": 188531313,
+   "payroll": 189089004,
+   "apronPayroll": 189089004,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "LAL": {
-   "payroll": 200897322,
-   "apronPayroll": 200897322,
+   "payroll": 201332759,
+   "apronPayroll": 201332759,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "MEM": {
-   "payroll": 161792655,
-   "apronPayroll": 161792655,
+   "payroll": 161203950,
+   "apronPayroll": 161203950,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "MIA": {
-   "payroll": 206622878,
-   "apronPayroll": 206622878,
+   "payroll": 206935956,
+   "apronPayroll": 206935956,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "MIL": {
-   "payroll": 192348473,
-   "apronPayroll": 192348473,
+   "payroll": 191358866,
+   "apronPayroll": 191358866,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "MIN": {
-   "payroll": 213272416,
-   "apronPayroll": 213272416,
+   "payroll": 214930955,
+   "apronPayroll": 214930955,
    "hardCap": 221686000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "NOP": {
-   "payroll": 196525927,
-   "apronPayroll": 196525927,
+   "payroll": 200024448,
+   "apronPayroll": 200024448,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "NYK": {
-   "payroll": 218412232,
-   "apronPayroll": 218412232,
+   "payroll": 220413177,
+   "apronPayroll": 220413177,
    "hardCap": null,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "OKC": {
-   "payroll": 214279492,
-   "apronPayroll": 214279492,
+   "payroll": 218168021,
+   "apronPayroll": 218168021,
    "hardCap": null,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "ORL": {
-   "payroll": 217865321,
-   "apronPayroll": 217865321,
+   "payroll": 220556840,
+   "apronPayroll": 220556840,
    "hardCap": null,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "PHI": {
-   "payroll": 207186472,
-   "apronPayroll": 207186472,
+   "payroll": 206643098,
+   "apronPayroll": 206643098,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "PHX": {
-   "payroll": 216225506,
-   "apronPayroll": 216225506,
+   "payroll": 210309990,
+   "apronPayroll": 210309990,
    "hardCap": 221686000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "POR": {
-   "payroll": 192092673,
-   "apronPayroll": 192092673,
+   "payroll": 192061727,
+   "apronPayroll": 192061727,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "SAC": {
-   "payroll": 200483645,
-   "apronPayroll": 200483645,
+   "payroll": 195976363,
+   "apronPayroll": 195976363,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "SAS": {
-   "payroll": 198279967,
-   "apronPayroll": 198279967,
+   "payroll": 196130556,
+   "apronPayroll": 196130556,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "TOR": {
-   "payroll": 196662636,
-   "apronPayroll": 196662636,
+   "payroll": 201188888,
+   "apronPayroll": 201188888,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "UTA": {
-   "payroll": 180515680,
-   "apronPayroll": 180515680,
+   "payroll": 184038732,
+   "apronPayroll": 184038732,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "WAS": {
-   "payroll": 192013104,
-   "apronPayroll": 192013104,
+   "payroll": 191462525,
+   "apronPayroll": 191462525,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
@@ -3073,7 +3073,7 @@
    "id": 1630538,
    "name": "Bones Hyland",
    "team": "MIN",
-   "salary": 2845883,
+   "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
    "min": true,
@@ -3656,11 +3656,11 @@
    "id": 1628371,
    "name": "Jonathan Isaac",
    "team": "ORL",
-   "salary": 10449421,
+   "salary": 2449421,
    "tradableOn": 20261215,
    "aloneUntil": 0,
-   "min": false,
-   "ms": false,
+   "min": true,
+   "ms": true,
    "expiring": true
   },
   {

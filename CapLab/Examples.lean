@@ -69,11 +69,11 @@ theorem add_luka_and_it_is_legal :
 
 /-! ## Denver and the second apron -/
 
-theorem denver_over_second_apron : season2026.apron2 < books.payroll .DEN := by decide
+theorem denver_over_first_apron : season2026.apron1 < books.payroll .DEN := by decide
 
-/-- Denver starts above the second apron, but the aggregation ban looks at salary after the
-    trade. This three-team deal combines five Denver salaries and is legal, because it takes
-    Denver below the second apron (and the first): Gordon, Strawther and Holmes to Milwaukee
+/-- Denver starts above the first apron (just under the second since payroll is rebuilt from
+    contracts), and the aggregation ban looks at salary after the trade. This three-team deal
+    combines five Denver salaries and is legal, because it takes Denver below the first apron: Gordon, Strawther and Holmes to Milwaukee
     for Herro; Nnaji and Brazile to Brooklyn for Traoré. -/
 def denverGetsUnder : Trade :=
   [⟨aaronGordon, .MIL⟩, ⟨julianStrawther, .MIL⟩, ⟨daRonHolmes, .MIL⟩, ⟨tylerHerro, .DEN⟩,
@@ -146,16 +146,16 @@ theorem jokic_suitors_over_apron :
     [Team.DEN, .GSW, .MIN, .NYK, .OKC, .ORL, .PHX].all (fun t => decide (season2026.apron1 < books.payroll t)) = true := by
   decide
 
-/-- Exactly six teams have no legal two-team trade for Jokić with up to four players:
-    the Warriors, Timberwolves, Knicks, Thunder, Magic and Suns.
+/-- Exactly seven teams have no legal two-team trade for Jokić with up to four players:
+    the Cavaliers, Warriors, Timberwolves, Knicks, Thunder, Magic and Suns.
 
     This searches every package (about 1,940 per team) and, for each, every way of
     splitting the salary matching into groups, so it is checked by compiled
     evaluation (`native_decide`), which also trusts Lean's compiler. Everything else in
     this repo is checked by Lean's kernel. -/
-theorem six_teams_cannot_trade_for_jokic :
+theorem seven_teams_cannot_trade_for_jokic :
     (allTeams.filter fun a => a != .DEN && !anyDeal a nikolaJokic 4) =
-      [.GSW, .MIN, .NYK, .OKC, .ORL, .PHX] := by
+      [.CLE, .GSW, .MIN, .NYK, .OKC, .ORL, .PHX] := by
   native_decide
 
 end CapLab
