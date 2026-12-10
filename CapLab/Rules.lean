@@ -68,6 +68,9 @@ structure Player where
   minContract : Bool := false
   /-- This is the last season of his contract (8(c)). -/
   expiring : Bool := false
+  /-- Unlikely incentives this season: they count toward Apron Team Salary (2(e)(1)), not Team
+      Salary, and move with him in a trade. -/
+  unlikely : Nat := 0
   deriving DecidableEq, Repr
 
 /-- One player going to one team. A trade is a list of these. -/
@@ -180,6 +183,8 @@ structure Side where
   beforeApron : Nat          -- Apron Team Salary before the trade
   out         : Nat          -- salary sent out
   inn         : Nat          -- salary taken in
+  outA        : Nat := 0     -- apron salary sent out: salaries plus unlikely incentives
+  innA        : Nat := 0     -- apron salary taken in
   outs        : List Out     -- each outgoing player
   ins         : List In      -- each incoming player
   roomIn      : Nat          -- incoming salary cap room must cover (minimum contracts can use 6(i))
@@ -191,7 +196,7 @@ structure Side where
 namespace Side
 
 def after (s : Side) : Nat := s.before - s.out + s.inn
-def afterApron (s : Side) : Nat := s.beforeApron - s.out + s.inn
+def afterApron (s : Side) : Nat := s.beforeApron - s.outA + s.innA
 
 /-- Over the first apron after the trade (6(j)(3) reads post-assignment Apron Team Salary).
     A team over it now but under it after the trade can use the expanded exception. -/
@@ -245,6 +250,8 @@ def side (S : Season) (B : Books) (today : Nat) (t : Trade) (team : Team) : Side
     beforeApron := B.apronPayroll team
     out := ((sends t team).map (·.salary)).sum
     inn := ((gets t team).map (·.salary)).sum
+    outA := ((sends t team).map (fun p => p.salary + p.unlikely)).sum
+    innA := ((gets t team).map (fun p => p.salary + p.unlikely)).sum
     outs := (sends t team).map fun p =>
       { name := p.name, salary := p.salary, until_ := p.aloneUntil, noagg := noaggToday S today p, ms := p.minSalary }
     ins := (gets t team).map fun p => { salary := p.salary, minOK := p.minContract }

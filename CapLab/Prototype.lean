@@ -247,21 +247,21 @@ theorem legal_iff_cert (S : Season) (B : Books) (today : Nat) (t : Trade) :
       (∃ cert : Team → Plan, checkTradeCert S B today t cert = true) ∧ otherProblems S B today t = [] :=
   ⟨cert_of_legal, fun ⟨⟨_, hc⟩, ho⟩ => legal_of_cert hc ho⟩
 
-/-- The Atlanta split (Examples.lean) with its certificate, as the website reports it:
-    Daniels covers Randle (group 0), Finney-Smith covers Mann (group 1). The check is a
+/-- The Brooklyn split (Examples.lean) with its certificate, as the website reports it:
+    Mann covers McCollum (group 0), Brown covers Dort (group 1). The check is a
     single pass, not a search. -/
-def atlantaCert : Team → Plan
+def brooklynCert : Team → Plan
   | _ => ⟨[0, 1], [0, 1]⟩
 
-theorem atlanta_certificate_checks :
-    checkTradeCert season2026 books today atlantaSplit atlantaCert = true := by decide
+theorem brooklyn_certificate_checks :
+    checkTradeCert season2026 books today brooklynSplit brooklynCert = true := by decide
 
 /-- A wrong certificate is rejected: Daniels and Finney-Smith pooled in one group can't
     cover Randle and Mann. -/
-theorem atlanta_pooled_certificate_fails :
-    checkPlan ((side season2026 books today atlantaSplit .ATL).rules3 season2026)
-      (side season2026 books today atlantaSplit .ATL).outs
-      (side season2026 books today atlantaSplit .ATL).ins ⟨[0, 0], [0, 0]⟩ = false := by decide
+theorem brooklyn_pooled_certificate_fails :
+    checkPlan ((side season2026 books today brooklynSplit .BKN).rules3 season2026)
+      (side season2026 books today brooklynSplit .BKN).outs
+      (side season2026 books today brooklynSplit .BKN).ins ⟨[0, 0], [0, 0]⟩ = false := by decide
 
 /-! ## 2. League-state updates -/
 
@@ -273,7 +273,7 @@ def addMonths (d k : Nat) : Nat :=
   (y + m' / 12) * 10000 + (m' % 12 + 1) * 100 + day
 
 /-- The books after a trade on `today`: players change teams, payrolls move by what each
-    team sends and gets, and a player acquired by trade can't be aggregated for two months
+    team sends and gets (apron payroll counting each player's unlikely incentives), and a player acquired by trade can't be aggregated for two months
     (6(j)(4)(i)). -/
 def Books.apply (B : Books) (today : Nat) (t : Trade) : Books :=
   { B with
@@ -282,7 +282,8 @@ def Books.apply (B : Books) (today : Nat) (t : Trade) : Books :=
         (gets t tm).map fun p => { p with team := tm, aloneUntil := addMonths today 2 }
     payroll := fun tm => B.payroll tm - ((sends t tm).map (·.salary)).sum + ((gets t tm).map (·.salary)).sum
     apronPayroll := fun tm =>
-      B.apronPayroll tm - ((sends t tm).map (·.salary)).sum + ((gets t tm).map (·.salary)).sum }
+      B.apronPayroll tm - ((sends t tm).map (fun p => p.salary + p.unlikely)).sum
+        + ((gets t tm).map (fun p => p.salary + p.unlikely)).sum }
 
 /-- The new payroll is exactly the "after" figure the rules checked. -/
 theorem apply_payroll (S : Season) (B : Books) (today : Nat) (t : Trade) (tm : Team) :

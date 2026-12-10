@@ -71,10 +71,15 @@ theorem add_luka_and_it_is_legal :
 
 theorem denver_over_first_apron : season2026.apron1 < books.payroll .DEN := by decide
 
-/-- Denver starts above the first apron (just under the second since payroll is rebuilt from
-    contracts), and the aggregation ban looks at salary after the trade. This three-team deal
-    combines five Denver salaries and is legal, because it takes Denver below the first apron: Gordon, Strawther and Holmes to Milwaukee
-    for Herro; Nnaji and Brazile to Brooklyn for Traoré. -/
+/-- Counting the unlikely incentives of Cameron Johnson and Aaron Gordon, Denver's Apron Team
+    Salary is over the second apron (reported about $2-3M over). -/
+theorem denver_over_second_apron : season2026.apron2 < books.apronPayroll .DEN := by decide
+
+/-- Denver starts above the second apron (Apron Team Salary, incentives included), and the
+    aggregation ban looks at salary after the trade. This three-team deal combines five Denver
+    salaries and is legal, because it takes Denver below the second apron (Gordon's incentive
+    leaves with him): Gordon, Strawther and Holmes to Milwaukee for Herro; Nnaji and Brazile to
+    Brooklyn for Traoré. -/
 def denverGetsUnder : Trade :=
   [⟨aaronGordon, .MIL⟩, ⟨julianStrawther, .MIL⟩, ⟨daRonHolmes, .MIL⟩, ⟨tylerHerro, .DEN⟩,
    ⟨zekeNnaji, .BKN⟩, ⟨trevonBrazile, .BKN⟩, ⟨nolanTraore, .DEN⟩]
@@ -82,8 +87,8 @@ def denverGetsUnder : Trade :=
 theorem denver_can_combine_salaries_to_get_under :
     legal season2026 books today denverGetsUnder = true := by decide +kernel
 
-theorem denver_ends_under_first_apron :
-    (side season2026 books today denverGetsUnder .DEN).afterApron < season2026.apron1 := by decide +kernel
+theorem denver_ends_under_second_apron :
+    (side season2026 books today denverGetsUnder .DEN).afterApron < season2026.apron2 := by decide +kernel
 
 /-- But in any trade that leaves Denver above the second apron, Denver can't aggregate:
     `rules1` is salary matching with the second-apron ban switched on exactly when Denver
@@ -100,14 +105,22 @@ theorem denver_no_combining_if_still_over (t : Trade) (hden : Team.DEN ∈ teams
 
 /-! ## Separate matching (the Dec 8 audit's counterexamples) -/
 
-/-- Atlanta sends Daniels ($25M) and Finney-Smith ($13.3M) for Randle ($33.3M) and Mann
-    ($15.5M). Pooled, the allowance is $48,168,750, short of $48,833,334; matched separately
-    (Daniels for Randle, Finney-Smith for Mann) it works. -/
+/-- Brooklyn sends Mann ($15.5M) and Brown ($8.8M) to Atlanta for McCollum ($21.0M) and Dort
+    ($17.7M). Pooled, Brooklyn's allowance is $33,383,000, short of $38,722,222; matched
+    separately (Mann for McCollum, Brown for Dort) it works. -/
+def brooklynSplit : Trade :=
+  [⟨teranceMann, .ATL⟩, ⟨mikelBrownJr, .ATL⟩, ⟨cJMcCollum, .BKN⟩, ⟨luguentzDort, .BKN⟩]
+
+theorem brooklyn_pooled_would_fail : tiered (15500000 + 8787000) < 21000000 + 17722222 := by decide
+theorem brooklyn_split_is_legal : legal season2026 books today brooklynSplit = true := by decide +kernel
+
+/-- Atlanta's old example (Daniels and Finney-Smith for Randle and Mann) is no longer legal:
+    with its unlikely incentives (Dort, Wiggins) Atlanta would end over the first apron, so it
+    gets 100% matching and would cross its hard cap. -/
 def atlantaSplit : Trade :=
   [⟨dysonDaniels, .BKN⟩, ⟨dorianFinneySmith, .BKN⟩, ⟨juliusRandle, .ATL⟩, ⟨teranceMann, .ATL⟩]
 
-theorem atlanta_pooled_would_fail : tiered (25000000 + 13335000) < 33333334 + 15500000 := by decide
-theorem atlanta_split_is_legal : legal season2026 books today atlantaSplit = true := by decide +kernel
+theorem atlanta_split_now_illegal : legal season2026 books today atlantaSplit = false := by decide +kernel
 
 /-- Oklahoma City sends Jalen Williams, Caruso and Clifford (acquired by trade, can't be
     aggregated until Jan 8) to Boston for Tatum. Williams and Caruso cover Tatum together;

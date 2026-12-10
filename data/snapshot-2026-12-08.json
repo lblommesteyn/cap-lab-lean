@@ -9,8 +9,8 @@
  },
  "books": {
   "ATL": {
-   "payroll": 198503800,
-   "apronPayroll": 198503800,
+   "payroll": 198669512,
+   "apronPayroll": 199865774,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
@@ -23,22 +23,22 @@
    "taxpayerMLE": false
   },
   "BKN": {
-   "payroll": 160105139,
-   "apronPayroll": 160105139,
+   "payroll": 160056358,
+   "apronPayroll": 160056358,
    "hardCap": null,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "CHA": {
-   "payroll": 170575884,
-   "apronPayroll": 170575884,
+   "payroll": 170732110,
+   "apronPayroll": 171232110,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "CHI": {
-   "payroll": 165389755,
-   "apronPayroll": 165389755,
+   "payroll": 167895730,
+   "apronPayroll": 170210847,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
@@ -52,28 +52,28 @@
   },
   "DAL": {
    "payroll": 189066094,
-   "apronPayroll": 189066094,
+   "apronPayroll": 190410679,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "DEN": {
-   "payroll": 219807179,
-   "apronPayroll": 219807179,
+   "payroll": 218127179,
+   "apronPayroll": 223744679,
    "hardCap": null,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "DET": {
-   "payroll": 193324469,
-   "apronPayroll": 193324469,
+   "payroll": 194498178,
+   "apronPayroll": 194498178,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "GSW": {
-   "payroll": 219763627,
-   "apronPayroll": 219763627,
+   "payroll": 220838432,
+   "apronPayroll": 221338432,
    "hardCap": 221686000,
    "seasonOver": 20270624,
    "taxpayerMLE": true
@@ -86,134 +86,134 @@
    "taxpayerMLE": true
   },
   "IND": {
-   "payroll": 203715395,
-   "apronPayroll": 203715395,
+   "payroll": 206299934,
+   "apronPayroll": 206779934,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "LAC": {
-   "payroll": 189089004,
-   "apronPayroll": 189089004,
+   "payroll": 183207324,
+   "apronPayroll": 183207324,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "LAL": {
-   "payroll": 201332759,
-   "apronPayroll": 201332759,
+   "payroll": 200897322,
+   "apronPayroll": 200897322,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "MEM": {
-   "payroll": 161203950,
-   "apronPayroll": 161203950,
+   "payroll": 161918236,
+   "apronPayroll": 164268236,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "MIA": {
-   "payroll": 206935956,
-   "apronPayroll": 206935956,
+   "payroll": 206624256,
+   "apronPayroll": 206624256,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "MIL": {
-   "payroll": 191358866,
-   "apronPayroll": 191358866,
+   "payroll": 187760790,
+   "apronPayroll": 192510790,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "MIN": {
    "payroll": 214930955,
-   "apronPayroll": 214930955,
+   "apronPayroll": 216680955,
    "hardCap": 221686000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "NOP": {
-   "payroll": 200024448,
-   "apronPayroll": 200024448,
+   "payroll": 199835972,
+   "apronPayroll": 203818776,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "NYK": {
-   "payroll": 220413177,
-   "apronPayroll": 220413177,
+   "payroll": 220876653,
+   "apronPayroll": 220876653,
    "hardCap": null,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "OKC": {
-   "payroll": 218168021,
-   "apronPayroll": 218168021,
+   "payroll": 217648521,
+   "apronPayroll": 218148521,
    "hardCap": null,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "ORL": {
-   "payroll": 220556840,
-   "apronPayroll": 220556840,
+   "payroll": 220297090,
+   "apronPayroll": 221609305,
    "hardCap": null,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "PHI": {
-   "payroll": 206643098,
-   "apronPayroll": 206643098,
+   "payroll": 207186472,
+   "apronPayroll": 207186472,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "PHX": {
-   "payroll": 210309990,
-   "apronPayroll": 210309990,
+   "payroll": 210309989,
+   "apronPayroll": 212745986,
    "hardCap": 221686000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "POR": {
-   "payroll": 192061727,
-   "apronPayroll": 192061727,
+   "payroll": 192093473,
+   "apronPayroll": 192093473,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "SAC": {
-   "payroll": 195976363,
-   "apronPayroll": 195976363,
+   "payroll": 196633644,
+   "apronPayroll": 200483644,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "SAS": {
-   "payroll": 196130556,
-   "apronPayroll": 196130556,
+   "payroll": 198279967,
+   "apronPayroll": 200979967,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "TOR": {
    "payroll": 201188888,
-   "apronPayroll": 201188888,
+   "apronPayroll": 207787097,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "UTA": {
-   "payroll": 184038732,
-   "apronPayroll": 184038732,
+   "payroll": 183577722,
+   "apronPayroll": 183577722,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
   },
   "WAS": {
-   "payroll": 191462525,
-   "apronPayroll": 191462525,
+   "payroll": 194462525,
+   "apronPayroll": 194462525,
    "hardCap": 209015000,
    "seasonOver": 20270624,
    "taxpayerMLE": false
@@ -229,7 +229,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630700,
@@ -240,7 +241,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 203468,
@@ -251,18 +253,20 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1629652,
    "name": "Luguentz Dort",
    "team": "ATL",
-   "salary": 18222222,
+   "salary": 17722222,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 1000000
   },
   {
    "id": 1630168,
@@ -273,7 +277,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629638,
@@ -284,7 +289,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629111,
@@ -295,7 +301,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1630557,
@@ -306,29 +313,32 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1627827,
    "name": "Dorian Finney-Smith",
    "team": "ATL",
-   "salary": 13335000,
+   "salary": 14196974,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630598,
    "name": "Aaron Wiggins",
    "team": "ATL",
-   "salary": 9224300,
+   "salary": 9028038,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 196262
   },
   {
    "id": 1643412,
@@ -339,7 +349,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1643544,
@@ -350,7 +361,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642854,
@@ -361,7 +373,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631243,
@@ -372,7 +385,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 900000,
@@ -383,7 +397,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": true,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628369,
@@ -394,7 +409,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 202331,
@@ -405,7 +421,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628401,
@@ -416,7 +433,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629011,
@@ -427,7 +445,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630573,
@@ -438,7 +457,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630202,
@@ -449,7 +469,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631199,
@@ -460,7 +481,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1643416,
@@ -471,7 +493,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642864,
@@ -482,7 +505,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630568,
@@ -493,7 +517,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1631248,
@@ -504,7 +529,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629674,
@@ -515,7 +541,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 201144,
@@ -526,7 +553,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1641775,
@@ -537,7 +565,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629008,
@@ -548,7 +577,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 203944,
@@ -559,7 +589,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629611,
@@ -570,7 +601,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630549,
@@ -581,18 +613,20 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629021,
    "name": "Moritz Wagner",
    "team": "BKN",
-   "salary": 9268293,
+   "salary": 9000000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1643414,
@@ -603,18 +637,20 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631165,
    "name": "Keon Ellis",
    "team": "BKN",
-   "salary": 8780488,
+   "salary": 9000000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642856,
@@ -625,7 +661,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1641730,
@@ -636,7 +673,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1631169,
@@ -647,7 +685,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642849,
@@ -658,7 +697,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642962,
@@ -669,7 +709,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642879,
@@ -680,7 +721,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1643538,
@@ -691,7 +733,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642874,
@@ -702,7 +745,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629675,
@@ -713,18 +757,20 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629632,
    "name": "Coby White",
    "team": "CHA",
-   "salary": 22839506,
+   "salary": 26811593,
    "tradableOn": 20270115,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628960,
@@ -735,7 +781,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1641706,
@@ -746,7 +793,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 203471,
@@ -757,7 +805,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629684,
@@ -768,7 +817,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1626220,
@@ -779,7 +829,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 500000
   },
   {
    "id": 1642851,
@@ -790,7 +841,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642275,
@@ -801,7 +853,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1643419,
@@ -812,7 +865,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1643515,
@@ -823,7 +877,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642862,
@@ -834,7 +889,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631217,
@@ -845,7 +901,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1642883,
@@ -856,7 +913,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1641750,
@@ -867,7 +925,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630581,
@@ -878,18 +937,20 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629651,
    "name": "Nic Claxton",
    "team": "CHI",
-   "salary": 23147727,
+   "salary": 23320738,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 542896
   },
   {
    "id": 1626181,
@@ -900,7 +961,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630172,
@@ -911,7 +973,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630171,
@@ -922,7 +985,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 1772221
   },
   {
    "id": 1643410,
@@ -933,7 +997,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1627741,
@@ -944,7 +1009,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630188,
@@ -955,18 +1021,20 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1628380,
    "name": "Zach Collins",
    "team": "CHI",
-   "salary": 8292683,
+   "salary": 8500000,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630200,
@@ -977,7 +1045,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1641824,
@@ -988,7 +1057,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642855,
@@ -999,7 +1069,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1643517,
@@ -1010,7 +1081,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631159,
@@ -1021,7 +1093,20 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
+  },
+  {
+   "id": 1631115,
+   "name": "Orlando Robinson",
+   "team": "CHI",
+   "salary": 2125647,
+   "tradableOn": 0,
+   "aloneUntil": 0,
+   "min": false,
+   "ms": false,
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1628378,
@@ -1032,7 +1117,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630596,
@@ -1043,7 +1129,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 201935,
@@ -1054,7 +1141,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628386,
@@ -1065,7 +1153,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631212,
@@ -1076,7 +1165,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630241,
@@ -1087,7 +1177,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642281,
@@ -1098,7 +1189,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628418,
@@ -1109,7 +1201,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1626209,
@@ -1120,7 +1213,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1641772,
@@ -1131,7 +1225,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1641854,
@@ -1142,7 +1237,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1642878,
@@ -1153,7 +1249,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631215,
@@ -1164,7 +1261,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": true,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1643509,
@@ -1175,7 +1273,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": true,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 202681,
@@ -1186,7 +1285,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629023,
@@ -1197,7 +1297,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629655,
@@ -1208,7 +1309,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630583,
@@ -1219,7 +1321,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642843,
@@ -1230,7 +1333,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642258,
@@ -1241,7 +1345,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628997,
@@ -1252,7 +1357,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 1344585
   },
   {
    "id": 1630230,
@@ -1263,7 +1369,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631108,
@@ -1274,7 +1381,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1641726,
@@ -1285,7 +1393,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1643516,
@@ -1296,7 +1405,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631204,
@@ -1307,7 +1417,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1643547,
@@ -1318,7 +1429,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 900001,
@@ -1329,7 +1441,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630619,
@@ -1340,7 +1453,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 203999,
@@ -1351,7 +1465,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1627750,
@@ -1362,18 +1477,20 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 203932,
    "name": "Aaron Gordon",
    "team": "DEN",
-   "salary": 33658037,
+   "salary": 31978037,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 1680000
   },
   {
    "id": 1629661,
@@ -1384,7 +1501,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 3937500
   },
   {
    "id": 1631128,
@@ -1395,7 +1513,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630192,
@@ -1406,7 +1525,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642461,
@@ -1417,7 +1537,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631124,
@@ -1428,7 +1549,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1641747,
@@ -1439,7 +1561,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 201942,
@@ -1450,7 +1573,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1626145,
@@ -1461,7 +1585,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1628963,
@@ -1472,7 +1597,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1643813,
@@ -1483,7 +1609,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1642350,
@@ -1494,7 +1621,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1630595,
@@ -1505,7 +1633,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631105,
@@ -1516,7 +1645,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628381,
@@ -1527,7 +1657,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629130,
@@ -1538,7 +1669,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630198,
@@ -1549,7 +1681,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1641709,
@@ -1560,7 +1693,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 900002,
@@ -1571,18 +1705,20 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628989,
    "name": "Kevin Huerter",
    "team": "DET",
-   "salary": 8333333,
+   "salary": 9507042,
    "tradableOn": 20261215,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630194,
@@ -1593,7 +1729,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1643536,
@@ -1604,7 +1741,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642450,
@@ -1615,7 +1753,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1629750,
@@ -1626,7 +1765,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1627752,
@@ -1637,7 +1777,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1642449,
@@ -1648,7 +1789,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1642404,
@@ -1659,7 +1801,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 201939,
@@ -1670,7 +1813,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 202710,
@@ -1681,7 +1825,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 203110,
@@ -1692,18 +1837,20 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 204001,
    "name": "Kristaps Porziņģis",
    "team": "GSW",
-   "salary": 19512195,
+   "salary": 20000000,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630541,
@@ -1714,7 +1861,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 500000
   },
   {
    "id": 201143,
@@ -1725,7 +1873,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642865,
@@ -1736,7 +1885,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1641764,
@@ -1747,18 +1897,20 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629001,
    "name": "De'Anthony Melton",
    "team": "GSW",
-   "salary": 5477000,
+   "salary": 6064000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630611,
@@ -1769,7 +1921,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629646,
@@ -1780,7 +1933,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1627777,
@@ -1791,7 +1945,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1627780,
@@ -1802,7 +1957,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1630314,
@@ -1813,7 +1969,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1642954,
@@ -1824,7 +1981,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 201142,
@@ -1835,7 +1993,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630578,
@@ -1846,7 +2005,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1627832,
@@ -1857,7 +2017,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1631095,
@@ -1868,7 +2029,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631106,
@@ -1879,7 +2041,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 203500,
@@ -1890,7 +2053,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1641708,
@@ -1901,7 +2065,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642263,
@@ -1912,7 +2077,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 203991,
@@ -1923,7 +2089,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 203935,
@@ -1934,7 +2101,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642384,
@@ -1945,7 +2113,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 203992,
@@ -1956,7 +2125,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1630256,
@@ -1967,7 +2137,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1643570,
@@ -1978,7 +2149,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": true,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630169,
@@ -1989,7 +2161,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1627783,
@@ -2000,7 +2173,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1627826,
@@ -2011,7 +2185,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629614,
@@ -2022,7 +2197,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630167,
@@ -2033,7 +2209,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 480000
   },
   {
    "id": 1630174,
@@ -2044,7 +2221,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 204456,
@@ -2055,7 +2233,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1641716,
@@ -2066,7 +2245,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1626162,
@@ -2077,7 +2257,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1641767,
@@ -2088,7 +2269,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1630643,
@@ -2099,7 +2281,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1626204,
@@ -2110,7 +2293,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1642277,
@@ -2121,7 +2305,20 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
+  },
+  {
+   "id": 1631245,
+   "name": "Quenton Jackson",
+   "team": "IND",
+   "salary": 2584539,
+   "tradableOn": 0,
+   "aloneUntil": 0,
+   "min": false,
+   "ms": false,
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1629636,
@@ -2132,7 +2329,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1627742,
@@ -2143,7 +2341,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629622,
@@ -2154,7 +2353,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1629060,
@@ -2165,7 +2365,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1627884,
@@ -2176,7 +2377,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1643413,
@@ -2187,7 +2389,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 201572,
@@ -2198,7 +2401,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1641711,
@@ -2209,7 +2413,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1630543,
@@ -2220,7 +2425,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 203078,
@@ -2231,18 +2437,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
-  },
-  {
-   "id": 201587,
-   "name": "Nicolas Batum",
-   "team": "LAC",
-   "salary": 5881680,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": false,
-   "ms": false,
-   "expiring": true
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1627739,
@@ -2253,7 +2449,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1641757,
@@ -2264,7 +2461,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642949,
@@ -2275,7 +2473,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642920,
@@ -2286,7 +2485,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642394,
@@ -2297,18 +2497,20 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629029,
    "name": "Luka Dončić",
    "team": "LAL",
-   "salary": 49800000,
+   "salary": 49488300,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630559,
@@ -2319,18 +2521,20 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631117,
    "name": "Walker Kessler",
    "team": "LAL",
-   "salary": 30232558,
+   "salary": 30108821,
    "tradableOn": 20261215,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629656,
@@ -2341,7 +2545,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630572,
@@ -2352,7 +2557,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629020,
@@ -2363,7 +2569,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629012,
@@ -2374,7 +2581,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630702,
@@ -2385,7 +2593,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631222,
@@ -2396,7 +2605,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1643418,
@@ -2407,7 +2617,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1626172,
@@ -2418,7 +2629,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1630533,
@@ -2429,7 +2641,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1629680,
@@ -2440,7 +2653,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1642355,
@@ -2451,7 +2665,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642876,
@@ -2462,7 +2677,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 203924,
@@ -2473,7 +2689,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630191,
@@ -2484,7 +2701,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 1000000
   },
   {
    "id": 1643409,
@@ -2495,7 +2713,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629660,
@@ -2506,18 +2725,20 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642366,
    "name": "Quinten Post",
    "team": "MEM",
-   "salary": 8285714,
+   "salary": 9000000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 1350000
   },
   {
    "id": 1641707,
@@ -2528,7 +2749,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1641744,
@@ -2539,7 +2761,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642907,
@@ -2550,7 +2773,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631200,
@@ -2561,7 +2785,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1643510,
@@ -2572,7 +2797,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1641765,
@@ -2583,7 +2809,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1630590,
@@ -2594,7 +2821,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642285,
@@ -2605,7 +2833,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1641713,
@@ -2616,7 +2845,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1642377,
@@ -2627,7 +2857,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 203507,
@@ -2638,18 +2869,20 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628389,
    "name": "Bam Adebayo",
    "team": "MIA",
-   "salary": 49800000,
+   "salary": 49488300,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 203952,
@@ -2660,7 +2893,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631107,
@@ -2671,7 +2905,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1626171,
@@ -2682,7 +2917,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630558,
@@ -2693,7 +2929,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 203501,
@@ -2704,7 +2941,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 202691,
@@ -2715,7 +2953,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630696,
@@ -2726,7 +2965,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631323,
@@ -2737,7 +2977,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1630208,
@@ -2748,7 +2989,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1641796,
@@ -2759,7 +3001,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642066,
@@ -2770,7 +3013,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1643553,
@@ -2781,7 +3025,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": true,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629639,
@@ -2792,7 +3037,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 2500000
   },
   {
    "id": 1626167,
@@ -2803,18 +3049,20 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628398,
    "name": "Kyle Kuzma",
    "team": "MIL",
-   "salary": 20345152,
+   "salary": 20490152,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 2250000
   },
   {
    "id": 1629018,
@@ -2825,7 +3073,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1627747,
@@ -2836,7 +3085,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 900003,
@@ -2847,7 +3097,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1643415,
@@ -2858,7 +3109,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631170,
@@ -2869,7 +3121,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1631172,
@@ -2880,7 +3133,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1643417,
@@ -2891,7 +3145,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642276,
@@ -2902,7 +3157,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631157,
@@ -2913,7 +3169,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642857,
@@ -2924,7 +3181,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630579,
@@ -2935,18 +3193,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
-  },
-  {
-   "id": 1631250,
-   "name": "Pete Nance",
-   "team": "MIL",
-   "salary": 2537526,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": true,
-   "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1642881,
@@ -2957,7 +3205,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": true,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630162,
@@ -2968,7 +3217,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630163,
@@ -2979,7 +3229,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 203497,
@@ -2990,7 +3241,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630183,
@@ -3001,7 +3253,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 1000000
   },
   {
    "id": 1630245,
@@ -3012,7 +3265,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628978,
@@ -3023,7 +3277,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 750000
   },
   {
    "id": 1630228,
@@ -3034,7 +3289,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642262,
@@ -3045,7 +3301,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642866,
@@ -3056,7 +3313,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1641740,
@@ -3067,7 +3325,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630538,
@@ -3078,7 +3337,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1630545,
@@ -3089,7 +3349,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1626168,
@@ -3100,7 +3361,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1642912,
@@ -3111,7 +3373,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": true,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629627,
@@ -3122,7 +3385,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630224,
@@ -3133,7 +3397,8 @@
    "aloneUntil": 20270203,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629673,
@@ -3144,7 +3409,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 3750000
   },
   {
    "id": 1630530,
@@ -3155,7 +3421,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630529,
@@ -3166,7 +3433,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642847,
@@ -3177,29 +3445,32 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631097,
    "name": "Bennedict Mathurin",
    "team": "NOP",
-   "salary": 7804878,
+   "salary": 7500000,
    "tradableOn": 20261215,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630180,
    "name": "Saddiq Bey",
    "team": "NOP",
-   "salary": 6440678,
+   "salary": 6557080,
    "tradableOn": 20270212,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 232804
   },
   {
    "id": 1642852,
@@ -3210,7 +3481,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 201599,
@@ -3221,7 +3493,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642274,
@@ -3232,7 +3505,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642358,
@@ -3243,7 +3517,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631121,
@@ -3254,7 +3529,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630570,
@@ -3265,7 +3541,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1631255,
@@ -3276,7 +3553,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1626157,
@@ -3287,7 +3565,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628384,
@@ -3298,7 +3577,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628973,
@@ -3309,7 +3589,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628969,
@@ -3320,7 +3601,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628404,
@@ -3331,29 +3613,32 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629013,
    "name": "Landry Shamet",
    "team": "NYK",
-   "salary": 5357143,
+   "salary": 5490967,
    "tradableOn": 20270115,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630631,
    "name": "Jose Alvarado",
    "team": "NYK",
-   "salary": 4500000,
+   "salary": 4439656,
    "tradableOn": 20261215,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630540,
@@ -3364,7 +3649,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1642359,
@@ -3375,7 +3661,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630164,
@@ -3386,7 +3673,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 203083,
@@ -3397,7 +3685,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 203903,
@@ -3408,7 +3697,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1642278,
@@ -3419,40 +3709,44 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642885,
    "name": "Mohamed Diawara",
    "team": "NYK",
-   "salary": 2232143,
+   "salary": 2622139,
    "tradableOn": 20261215,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631114,
    "name": "Jalen Williams",
    "team": "OKC",
-   "salary": 41500000,
+   "salary": 41240250,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631096,
    "name": "Chet Holmgren",
    "team": "OKC",
-   "salary": 41500000,
+   "salary": 41240250,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628983,
@@ -3463,7 +3757,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628392,
@@ -3474,7 +3769,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1627936,
@@ -3485,7 +3781,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631119,
@@ -3496,7 +3793,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1641717,
@@ -3507,7 +3805,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1643530,
@@ -3518,7 +3817,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642260,
@@ -3529,7 +3829,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1629026,
@@ -3540,7 +3841,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 500000
   },
   {
    "id": 900004,
@@ -3551,7 +3853,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642892,
@@ -3562,7 +3865,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642272,
@@ -3573,7 +3877,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642363,
@@ -3584,7 +3889,8 @@
    "aloneUntil": 20270108,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642349,
@@ -3595,7 +3901,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630532,
@@ -3606,18 +3913,20 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631094,
    "name": "Paolo Banchero",
    "team": "ORL",
-   "salary": 41500000,
+   "salary": 41240250,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630217,
@@ -3628,7 +3937,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 1312215
   },
   {
    "id": 1630591,
@@ -3639,7 +3949,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628976,
@@ -3650,7 +3961,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628371,
@@ -3661,7 +3973,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1641710,
@@ -3672,7 +3985,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1629048,
@@ -3683,7 +3997,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1641783,
@@ -3694,7 +4009,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642859,
@@ -3705,7 +4021,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631288,
@@ -3716,7 +4033,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1628975,
@@ -3727,7 +4045,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 202696,
@@ -3738,7 +4057,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1629645,
@@ -3749,7 +4069,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642869,
@@ -3760,29 +4081,32 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 203954,
    "name": "Joel Embiid",
    "team": "PHI",
-   "salary": 58100000,
+   "salary": 57985752,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1627759,
    "name": "Jaylen Brown",
    "team": "PHI",
-   "salary": 57078728,
+   "salary": 57736350,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630178,
@@ -3793,7 +4117,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642845,
@@ -3804,7 +4129,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629731,
@@ -3815,7 +4141,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629014,
@@ -3826,7 +4153,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 2544,
@@ -3837,7 +4165,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642889,
@@ -3848,7 +4177,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631230,
@@ -3859,7 +4189,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1630574,
@@ -3870,7 +4201,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1631133,
@@ -3881,7 +4213,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 203484,
@@ -3892,7 +4225,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1642348,
@@ -3903,7 +4237,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1641737,
@@ -3914,7 +4249,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1626164,
@@ -3925,7 +4261,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1627749,
@@ -3936,7 +4273,8 @@
    "aloneUntil": 20270203,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 2435997
   },
   {
    "id": 1628970,
@@ -3947,18 +4285,20 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1628415,
    "name": "Dillon Brooks",
    "team": "PHX",
-   "salary": 19992727,
+   "salary": 20992726,
    "tradableOn": 20270208,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631109,
@@ -3969,7 +4309,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631221,
@@ -3980,7 +4321,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642863,
@@ -3991,7 +4333,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628379,
@@ -4002,7 +4345,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630692,
@@ -4013,7 +4357,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1643520,
@@ -4024,7 +4369,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642346,
@@ -4035,7 +4381,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631123,
@@ -4046,7 +4393,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1642345,
@@ -4057,7 +4405,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642853,
@@ -4068,7 +4417,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629630,
@@ -4079,7 +4429,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 201950,
@@ -4090,7 +4441,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631101,
@@ -4101,7 +4453,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1641739,
@@ -4112,18 +4465,20 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629057,
    "name": "Robert Williams",
    "team": "POR",
-   "salary": 13968254,
+   "salary": 14000000,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630703,
@@ -4134,7 +4489,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 203081,
@@ -4145,7 +4501,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630166,
@@ -4156,7 +4513,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642270,
@@ -4167,7 +4525,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642905,
@@ -4178,7 +4537,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630695,
@@ -4189,7 +4549,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1630249,
@@ -4200,7 +4561,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631321,
@@ -4211,7 +4573,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1642382,
@@ -4222,7 +4585,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 203897,
@@ -4233,7 +4597,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1627734,
@@ -4244,7 +4609,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 2600000
   },
   {
    "id": 1629631,
@@ -4255,7 +4621,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 1250000
   },
   {
    "id": 1631099,
@@ -4266,7 +4633,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628370,
@@ -4277,7 +4645,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1643411,
@@ -4288,7 +4657,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630173,
@@ -4299,7 +4669,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642284,
@@ -4310,7 +4681,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1631342,
@@ -4321,7 +4693,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 900005,
@@ -4332,7 +4705,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1642875,
@@ -4343,18 +4717,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
-  },
-  {
-   "id": 203486,
-   "name": "Mason Plumlee",
-   "team": "SAC",
-   "salary": 2139724,
-   "tradableOn": 0,
-   "aloneUntil": 0,
-   "min": true,
-   "ms": true,
-   "expiring": true
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629216,
@@ -4365,7 +4729,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1643567,
@@ -4376,40 +4741,56 @@
    "aloneUntil": 0,
    "min": false,
    "ms": true,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
+  },
+  {
+   "id": 1642928,
+   "name": "Dylan Cardwell",
+   "team": "SAC",
+   "salary": 2150917,
+   "tradableOn": 0,
+   "aloneUntil": 0,
+   "min": false,
+   "ms": false,
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1628368,
    "name": "De'Aaron Fox",
    "team": "SAS",
-   "salary": 49800000,
+   "salary": 49488300,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630170,
    "name": "Devin Vassell",
    "team": "SAS",
-   "salary": 27000000,
+   "salary": 27500000,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 1700000
   },
   {
    "id": 1629640,
    "name": "Keldon Johnson",
    "team": "SAS",
-   "salary": 17500000,
+   "salary": 18000000,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 1000000
   },
   {
    "id": 1641705,
@@ -4420,7 +4801,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 202699,
@@ -4431,18 +4813,20 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630577,
    "name": "Julian Champagnie",
    "team": "SAS",
-   "salary": 13888889,
+   "salary": 15350000,
    "tradableOn": 0,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642844,
@@ -4453,7 +4837,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628436,
@@ -4464,7 +4849,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642264,
@@ -4475,7 +4861,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 203084,
@@ -4486,7 +4873,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1642868,
@@ -4497,7 +4885,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 900006,
@@ -4508,7 +4897,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1643542,
@@ -4519,7 +4909,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629162,
@@ -4530,7 +4921,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 202695,
@@ -4541,7 +4933,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630567,
@@ -4552,7 +4945,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630193,
@@ -4563,7 +4957,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 2500000
   },
   {
    "id": 1629628,
@@ -4574,7 +4969,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 3598209
   },
   {
    "id": 1627751,
@@ -4585,7 +4981,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 500000
   },
   {
    "id": 1642867,
@@ -4596,7 +4993,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1643512,
@@ -4607,7 +5005,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642266,
@@ -4618,7 +5017,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 203937,
@@ -4629,7 +5029,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1631218,
@@ -4640,7 +5041,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1642419,
@@ -4651,7 +5053,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1642347,
@@ -4662,7 +5065,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642918,
@@ -4673,7 +5077,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1643558,
@@ -4684,7 +5089,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": true,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628991,
@@ -4695,7 +5101,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628374,
@@ -4706,7 +5113,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630182,
@@ -4717,7 +5125,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1643408,
@@ -4728,18 +5137,20 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 203994,
    "name": "Jusuf Nurkić",
    "team": "UTA",
-   "salary": 10576923,
+   "salary": 11458333,
    "tradableOn": 20261215,
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642846,
@@ -4750,7 +5161,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1641718,
@@ -4761,7 +5173,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629006,
@@ -4772,7 +5185,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629637,
@@ -4783,7 +5197,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1641729,
@@ -4794,7 +5209,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1629004,
@@ -4805,18 +5221,20 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1628964,
    "name": "Mo Bamba",
    "team": "UTA",
-   "salary": 3286399,
+   "salary": 3506659,
    "tradableOn": 20261215,
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642271,
@@ -4827,7 +5245,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642268,
@@ -4838,7 +5257,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630560,
@@ -4849,7 +5269,8 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 203076,
@@ -4860,7 +5281,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629027,
@@ -4871,7 +5293,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1643407,
@@ -4882,7 +5305,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642259,
@@ -4893,7 +5317,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1641731,
@@ -4904,7 +5329,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1642848,
@@ -4915,7 +5341,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1629028,
@@ -4926,7 +5353,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
   },
   {
    "id": 1630544,
@@ -4937,7 +5365,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 203114,
@@ -4948,7 +5377,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642267,
@@ -4959,7 +5389,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642860,
@@ -4970,7 +5401,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1642273,
@@ -4981,7 +5413,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630551,
@@ -4992,7 +5425,8 @@
    "aloneUntil": 0,
    "min": false,
    "ms": false,
-   "expiring": false
+   "expiring": false,
+   "ui": 0
   },
   {
    "id": 1630264,
@@ -5003,7 +5437,20 @@
    "aloneUntil": 0,
    "min": true,
    "ms": true,
-   "expiring": true
+   "expiring": true,
+   "ui": 0
+  },
+  {
+   "id": 1641774,
+   "name": "Tristan Vukcevic",
+   "team": "WAS",
+   "salary": 3000000,
+   "tradableOn": 0,
+   "aloneUntil": 0,
+   "min": false,
+   "ms": false,
+   "expiring": true,
+   "ui": 0
   }
  ],
  "sources": {
