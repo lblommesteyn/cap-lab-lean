@@ -12,10 +12,10 @@ open CapLab.Data
 theorem curry_tradable_date : stephenCurry.tradableOn = 20270212 := rfl
 
 /-- On any day up to and including the trade deadline, every trade that sends Curry
-    anywhere, in any package, with any number of teams, is illegal. -/
-theorem nobody_can_trade_for_curry_this_season (t : Trade) (dest : Team) (day : Nat)
+    anywhere, in any package, with any number of teams, with any cash or picks, is illegal. -/
+theorem nobody_can_trade_for_curry_this_season (t : Trade) (x : Extras) (dest : Team) (day : Nat)
     (hday : day ≤ 20270211) (hm : ⟨stephenCurry, dest⟩ ∈ t) :
-    legal season2026 books day t = false :=
+    legal season2026 books day t x = false :=
   not_tradable_blocks _ _ _ t _ hm (by simp [stephenCurry]; omega)
 
 /-- Every team, listed. -/
@@ -33,9 +33,9 @@ theorem only_one_curry :
 /-- **Stronger**: no trade can move any player record named Stephen Curry before the
     deadline. A record that isn't the league's (say, Curry at $1 with no restriction) is
     rejected as unknown; the real one isn't tradable until Feb 12. -/
-theorem no_record_named_curry_is_tradable (t : Trade) (m : Move) (day : Nat)
+theorem no_record_named_curry_is_tradable (t : Trade) (x : Extras) (m : Move) (day : Nat)
     (hday : day ≤ 20270211) (hm : m ∈ t) (hname : m.player.name = "Stephen Curry") :
-    legal season2026 books day t = false := by
+    legal season2026 books day t x = false := by
   cases hc : (books.roster m.player.team).contains m.player
   · exact unknown_player_blocks _ _ _ t m hm hc
   · have hin : m.player ∈ books.roster m.player.team := by simpa using hc
@@ -101,7 +101,7 @@ theorem denver_no_combining_if_still_over (t : Trade) (hden : Team.DEN ∈ teams
     legal season2026 books today t = false := by
   have hne := apron2_no_aggregation season2026 .DEN _ hna hfit
   obtain ⟨x, hx⟩ := List.exists_mem_of_ne_nil _ hne
-  exact side_problem_blocks hden (x := x) (by simp only [sideProblems, List.mem_append]; exact Or.inl (Or.inl hx))
+  exact side_problem_blocks hden (p := x) (by simp only [sideProblems, List.mem_append]; exact Or.inl (Or.inl hx))
 
 /-! ## Separate matching (the Dec 8 audit's counterexamples) -/
 
@@ -173,5 +173,41 @@ theorem eight_teams_cannot_trade_for_jokic :
     (allTeams.filter fun a => a != .DEN && !anyDeal a nikolaJokic 4) =
       [.CLE, .GSW, .HOU, .MIN, .NYK, .OKC, .ORL, .PHX] := by
   native_decide
+
+/-! ## Existing exceptions, cash, picks and roster limits (Dec 8) -/
+
+/-- Charlotte absorbs Jalen Brunson ($37,739,521) into its $40,770,520 exception from the LaMelo
+    Ball trade, sending nobody back. It ends at $208,971,631 of Apron Team Salary, just under the
+    first apron where it is hard-capped. It would have 16 players, so the trade is legal on
+    condition of a waiver. -/
+def charlotteGetsBrunson : Trade := [⟨jalenBrunson, .CHA⟩]
+
+theorem charlotte_absorbs_brunson :
+    status season2026 books today charlotteGetsBrunson = .conditional ∧
+      rosterNeeds season2026 books today charlotteGetsBrunson = [.waive .CHA 1] := by decide +kernel
+
+/-- Without its existing exceptions Charlotte couldn't: it sends no salary and has no cap room. -/
+theorem charlotte_needs_the_exception :
+    problems season2026 { books with tpe := fun _ => [] } today charlotteGetsBrunson = [.salaryMatching .CHA] := by
+  decide +kernel
+
+/-- Cleveland has sent $7,350,000 in cash this season, so it can send $1,145,000 more with its 2033
+    second-round pick, not $1,145,001. -/
+theorem cleveland_cash_limit :
+    legal season2026 books today [] { cash := [⟨.CLE, .BKN, 1145000⟩], picks := [⟨⟨2033, 2, .CLE⟩, .CLE, .BKN, none⟩] } = true ∧
+    problems season2026 books today [] { cash := [⟨.CLE, .BKN, 1145001⟩], picks := [⟨⟨2033, 2, .CLE⟩, .CLE, .BKN, none⟩] } =
+      [.cashLimitSent .CLE] := by decide +kernel
+
+/-- Boston finished 2024-25 above the second apron, so its 2032 first is frozen: no trade, with
+    any players, cash or other picks, can move it. -/
+theorem boston_2032_first_frozen (t : Trade) (x : Extras) (day : Nat) (m : PickMove)
+    (hm : m ∈ x.picks) (hp : m.pick = ⟨2032, 1, .BOS⟩) : legal season2026 books day t x = false :=
+  frozen_first_blocks _ _ _ t x m hm (by rw [hp]) (by rw [hp]; decide)
+
+/-- Portland holds Orlando's 2028 first, so Orlando can't trade its 2027 first: it would have no
+    first in 2027 or 2028 (the Stepien rule). -/
+theorem orlando_cannot_trade_2027_first :
+    problems season2026 books today [] { picks := [⟨⟨2027, 1, .ORL⟩, .ORL, .BKN, none⟩] } = [.stepien .ORL] := by
+  decide +kernel
 
 end CapLab

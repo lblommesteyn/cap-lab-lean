@@ -162,7 +162,7 @@ theorem plan_100 (r : MatchRules) (hr : ∀ o, r.allow o = o) (outs : List Out) 
     | nil => rfl
     | cons x xs =>
       have hx : x ∈ members ins ig G := by rw [h]; simp
-      have h1 := hp.2 x hx
+      have h1 := hp.1.2 x hx
       have h2 := hmin x (mem_members _ _ _ _ hx)
       rw [h1] at h2; exact absurd h2 (by decide)
   rw [hG] at hall
@@ -170,7 +170,7 @@ theorem plan_100 (r : MatchRules) (hr : ∀ o, r.allow o = o) (outs : List Out) 
       rsum G (fun g => ((members outs og g).map (·.salary)).sum) := by
     apply rsum_le
     intro g hg
-    exact groupOK_100 r hr _ _ (hp.1 g hg)
+    exact groupOK_100 r hr _ _ (hp.1.1 g hg)
   have := rsum_members_le (·.salary) G outs og
   simp at hall
   omega
@@ -190,8 +190,9 @@ theorem matchProblems_nil (S : Season) (tm : Team) (s : Side) (h : matchProblems
     · rfl
 
 /-- The core fact behind every apron theorem: a side at 100% matching that doesn't fit in
-    cap room takes in no more than it sends (minimum contracts aside, `hmin`). -/
-theorem inn_le_out (S : Season) (tm : Team) (s : Side) (h1 : s.overApron1 S = true)
+    cap room takes in no more than it sends (minimum contracts aside, `hmin`; and with no
+    existing traded player exception to absorb salary into, `htpe`). -/
+theorem inn_le_out (S : Season) (tm : Team) (s : Side) (h1 : s.overApron1 S = true) (htpe : s.tpes = [])
     (hna : s.absorbs S = false) (hsum : (s.outs.map (·.salary)).sum = s.out) (hin : (s.ins.map (·.salary)).sum = s.inn) (hmin : ∀ x ∈ s.ins, x.minOK = false)
     (hm : matchProblems S tm s = []) : s.inn ≤ s.out := by
   rcases matchProblems_nil S tm s hm with ha | hmt
@@ -199,15 +200,17 @@ theorem inn_le_out (S : Season) (tm : Team) (s : Side) (h1 : s.overApron1 S = tr
   · obtain ⟨og, ig, _, _, hil, hig, hp⟩ := (matchable_iff _ _ _).mp hmt
     have hr : ∀ o, (s.rules0 S).allow o = o := by
       intro o; simp [rules0, Side.allow, h1]
-    have := plan_100 _ hr _ _ _ og ig hp hil hig hmin
+    have hT : (s.rules0 S).tpes.length = 0 := by simp [rules0, tpeRooms, htpe]
+    have := plan_100 _ hr _ _ _ og ig hp hil (fun x hx => by have := hig x hx; omega) hmin
     omega
 
 /-- A team already over the first apron can't add salary in a trade. Assumptions: the
     season's lines are ordered (`hcap`), apron and cap salary agree (`hsame`, true for
     every team in this snapshot), and the side's numbers add up (`hsum`, `hout`; true for
-    every side built by `side`), no minimum contracts come in (`hmin`), and no player with unlikely
-    incentives moves (`houtA`, `hinnA`). -/
-theorem over_apron1_cannot_add_salary (S : Season) (tm : Team) (s : Side)
+    every side built by `side`), no minimum contracts come in (`hmin`), no player with unlikely
+    incentives moves (`houtA`, `hinnA`), and the team has no existing traded player exception
+    to absorb salary into (`htpe`). -/
+theorem over_apron1_cannot_add_salary (S : Season) (tm : Team) (s : Side) (htpe : s.tpes = [])
     (hcap : S.cap + S.roomCushion ≤ S.apron1) (hover : S.apron1 < s.beforeApron) (hsame : s.beforeApron = s.before) (houtA : s.outA = s.out) (hinnA : s.innA = s.inn)
     (hout : s.out ≤ s.before) (hsum : (s.outs.map (·.salary)).sum = s.out) (hin : (s.ins.map (·.salary)).sum = s.inn) (hmin : ∀ x ∈ s.ins, x.minOK = false) (hroom : s.roomIn = s.inn)
     (hm : matchProblems S tm s = []) : s.after ≤ s.before := by
@@ -219,16 +222,17 @@ theorem over_apron1_cannot_add_salary (S : Season) (tm : Team) (s : Side)
       unfold absorbs
       simp only [decide_eq_false_iff_not]
       omega
-    have := inn_le_out S tm s h1 hna hsum hin hmin hm
+    have := inn_le_out S tm s h1 htpe hna hsum hin hmin hm
     unfold after; omega
   · -- under the apron after it: it ended below where it started
     unfold afterApron at h; unfold after; omega
 
 /-- **No matched trade can push a team over its hard cap.** If a team starts at or under a
     hard cap set at either apron, any deal that passes salary matching ends at or under it,
-    unless the team takes in minimum contracts (`hmin`). Crossing the first apron switches
-    the team to 100% matching, so it can't take back more than it sends. -/
-theorem hard_cap_never_crossed (S : Season) (tm : Team) (s : Side) (line : Nat)
+    unless the team takes in minimum contracts (`hmin`) or absorbs salary into an existing
+    traded player exception (`htpe`). Crossing the first apron switches the team to 100%
+    matching, so it can't take back more than it sends. -/
+theorem hard_cap_never_crossed (S : Season) (tm : Team) (s : Side) (line : Nat) (htpe : s.tpes = [])
     (hcap : S.cap + S.roomCushion ≤ S.apron1) (hline : S.apron1 ≤ line) (hsame : s.beforeApron = s.before) (houtA : s.outA = s.out) (hinnA : s.innA = s.inn)
     (hstart : s.beforeApron ≤ line) (hout : s.out ≤ s.before)
     (hsum : (s.outs.map (·.salary)).sum = s.out) (hin : (s.ins.map (·.salary)).sum = s.inn) (hmin : ∀ x ∈ s.ins, x.minOK = false) (hroom : s.roomIn = s.inn)
@@ -241,32 +245,32 @@ theorem hard_cap_never_crossed (S : Season) (tm : Team) (s : Side) (line : Nat)
       unfold absorbs
       simp only [decide_eq_false_iff_not]
       omega
-    have := inn_le_out S tm s h1 hna hsum hin hmin hm
+    have := inn_le_out S tm s h1 htpe hna hsum hin hmin hm
     unfold afterApron; omega
 
 /-- So unless minimum contracts are coming in, or players with unlikely incentives move
     (`houtA`, `hinnA`: matching compares salaries, but incentives count toward the apron), the
     hard-cap check never decides a trade: whenever salary matching passes, the hard cap holds. -/
-theorem hard_cap_check_redundant (S : Season) (tm : Team) (s : Side) (line : Nat)
+theorem hard_cap_check_redundant (S : Season) (tm : Team) (s : Side) (line : Nat) (htpe : s.tpes = [])
     (hcap : S.cap + S.roomCushion ≤ S.apron1) (hline : S.apron1 ≤ line) (hsame : s.beforeApron = s.before) (houtA : s.outA = s.out) (hinnA : s.innA = s.inn)
     (hstart : s.beforeApron ≤ line) (hout : s.out ≤ s.before)
     (hsum : (s.outs.map (·.salary)).sum = s.out) (hin : (s.ins.map (·.salary)).sum = s.inn) (hmin : ∀ x ∈ s.ins, x.minOK = false) (hroom : s.roomIn = s.inn)
     (hc : s.hardCap = some line) (hm : matchProblems S tm s = []) : s.hardCapOK = true := by
-  have := hard_cap_never_crossed S tm s line hcap hline hsame houtA hinnA hstart hout hsum hin hmin hroom hm
+  have := hard_cap_never_crossed S tm s line htpe hcap hline hsame houtA hinnA hstart hout hsum hin hmin hroom hm
   simp [hardCapOK, hc, this]
 
 /-- A side over the first apron before the trade takes in no more than it sends. -/
-theorem over_inn_le_out (S : Season) (tm : Team) (s : Side)
+theorem over_inn_le_out (S : Season) (tm : Team) (s : Side) (htpe : s.tpes = [])
     (hcap : S.cap + S.roomCushion ≤ S.apron1) (hover : S.apron1 < s.beforeApron) (hsame : s.beforeApron = s.before) (houtA : s.outA = s.out) (hinnA : s.innA = s.inn)
     (hout : s.out ≤ s.before) (hsum : (s.outs.map (·.salary)).sum = s.out) (hin : (s.ins.map (·.salary)).sum = s.inn) (hmin : ∀ x ∈ s.ins, x.minOK = false) (hroom : s.roomIn = s.inn)
     (hm : matchProblems S tm s = []) : s.inn ≤ s.out := by
-  have := over_apron1_cannot_add_salary S tm s hcap hover hsame houtA hinnA hout hsum hin hmin hroom hm
+  have := over_apron1_cannot_add_salary S tm s htpe hcap hover hsame houtA hinnA hout hsum hin hmin hroom hm
   unfold after at this; omega
 
 /-- **Two teams over the first apron can only trade if the salaries match to the dollar**
-    (apart from minimum contracts). Each may take back at most what it sends, so in a
+    (apart from minimum contracts and existing traded player exceptions). Each may take back at most what it sends, so in a
     two-team deal each side's outgoing salary bounds the other's. -/
-theorem over_apron_trades_match_exactly (S : Season) (ta tb : Team) (a b : Side)
+theorem over_apron_trades_match_exactly (S : Season) (ta tb : Team) (a b : Side) (hta : a.tpes = []) (htb : b.tpes = [])
     (hcap : S.cap + S.roomCushion ≤ S.apron1)
     (ha : S.apron1 < a.beforeApron) (hb : S.apron1 < b.beforeApron)
     (hsa : a.beforeApron = a.before) (hsb : b.beforeApron = b.before)
@@ -278,8 +282,8 @@ theorem over_apron_trades_match_exactly (S : Season) (ta tb : Team) (a b : Side)
     (hma : ∀ x ∈ a.ins, x.minOK = false) (hmb : ∀ x ∈ b.ins, x.minOK = false)
     (hra : a.roomIn = a.inn) (hrb : b.roomIn = b.inn)
     (ma : matchProblems S ta a = []) (mb : matchProblems S tb b = []) : a.out = b.out := by
-  have := over_inn_le_out S ta a hcap ha hsa haA haI hao hua hia hma hra ma
-  have := over_inn_le_out S tb b hcap hb hsb hbA hbI hbo hub hib hmb hrb mb
+  have := over_inn_le_out S ta a hta hcap ha hsa haA haI hao hua hia hma hra ma
+  have := over_inn_le_out S tb b htb hcap hb hsb hbA hbI hbo hub hib hmb hrb mb
   omega
 
 /-- A team that would end a trade above the second apron can't aggregate: if the trade has
@@ -297,60 +301,177 @@ theorem season2026_ordered : season2026.cap + season2026.roomCushion ≤ season2
 /-! ## Legal trades -/
 
 /-- `legal` and `problems` can't disagree: legal means no problems. -/
-theorem legal_iff_no_problems (S : Season) (B : Books) (today : Nat) (t : Trade) :
-    legal S B today t = true ↔ problems S B today t = [] := by
+theorem legal_iff_no_problems (S : Season) (B : Books) (today : Nat) (t : Trade) (x : Extras := {}) :
+    legal S B today t x = true ↔ problems S B today t x = [] := by
   simp [legal, List.isEmpty_iff]
 
-theorem illegal_of_mem {S : Season} {B : Books} {today : Nat} {t : Trade} {x : Problem}
-    (h : x ∈ problems S B today t) : legal S B today t = false := by
-  cases hl : legal S B today t
+theorem illegal_of_mem {S : Season} {B : Books} {today : Nat} {t : Trade} {x : Extras} {p : Problem}
+    (h : p ∈ problems S B today t x) : legal S B today t x = false := by
+  cases hl : legal S B today t x
   · rfl
-  · rw [legal_iff_no_problems] at hl; rw [hl] at h; simp at h
+  · rw [legal_iff_no_problems S B today t x] at hl; rw [hl] at h; simp at h
 
-theorem mem_teams_of_mem {t : Trade} {m : Move} (hm : m ∈ t) : m.player.team ∈ teams t := by
+/-- Where a problem can come from. -/
+theorem mem_problems {S : Season} {B : Books} {today : Nat} {t : Trade} {x : Extras} {p : Problem} :
+    p ∈ problems S B today t x ↔
+      p ∈ capProblems S B today t x ∨ p ∈ cashProblems S B today t x ∨ p ∈ pickProblems S B today t x ∨
+      p ∈ dateProblems S B today t x ∨ p ∈ moveProblems B t x ∨ p ∈ seasonProblems S today := by
+  simp only [problems, List.mem_append, or_assoc]
+
+theorem mem_teams_of_mem {t : Trade} {x : Extras} {m : Move} (hm : m ∈ t) : m.player.team ∈ teams t x := by
   simp only [teams, List.mem_eraseDups, List.mem_append, List.mem_map]
-  exact Or.inl ⟨m, hm, rfl⟩
+  exact Or.inl (Or.inl (Or.inl (Or.inl (Or.inl ⟨m, hm, rfl⟩))))
 
 theorem mem_sends_of_mem {t : Trade} {m : Move} (hm : m ∈ t) : m.player ∈ sends t m.player.team := by
   simp only [sends, List.mem_map, List.mem_filter]
   exact ⟨m, ⟨hm, by simp⟩, rfl⟩
 
 /-- Any problem on one team's side makes the whole trade illegal. -/
-theorem side_problem_blocks {S : Season} {B : Books} {today : Nat} {t : Trade} {tm : Team} {x : Problem}
-    (htm : tm ∈ teams t) (hx : x ∈ sideProblems S tm (side S B today t tm)) : legal S B today t = false :=
-  illegal_of_mem (x := x) (by
-    simp only [problems, capProblems, List.mem_append, List.mem_flatMap]
-    exact Or.inl (Or.inl (Or.inl ⟨tm, htm, hx⟩)))
+theorem side_problem_blocks {S : Season} {B : Books} {today : Nat} {t : Trade} {x : Extras} {tm : Team} {p : Problem}
+    (htm : tm ∈ teams t x) (hx : p ∈ sideProblems S tm (side S B today t tm x)) : legal S B today t x = false :=
+  illegal_of_mem (p := p) (mem_problems.mpr (Or.inl (by
+    simp only [capProblems, List.mem_flatMap]
+    exact ⟨tm, htm, hx⟩)))
 
 /-- **Any** trade that includes a player before his trade date is illegal,
     whatever else is in it and wherever he is going. -/
-theorem not_tradable_blocks (S : Season) (B : Books) (today : Nat) (t : Trade) (m : Move)
-    (hm : m ∈ t) (hd : today < m.player.tradableOn) : legal S B today t = false :=
-  illegal_of_mem (x := .notTradableYet m.player.name m.player.tradableOn) (by
-    simp only [problems, dateProblems, List.mem_append, List.mem_flatMap]
-    refine Or.inl (Or.inl (Or.inr (Or.inl ⟨m.player.team, mem_teams_of_mem hm, m.player, mem_sends_of_mem hm, ?_⟩)))
-    simp [playerProblems, Nat.not_le.mpr hd])
+theorem not_tradable_blocks (S : Season) (B : Books) (today : Nat) (t : Trade) (m : Move) {x : Extras}
+    (hm : m ∈ t) (hd : today < m.player.tradableOn) : legal S B today t x = false :=
+  illegal_of_mem (p := .notTradableYet m.player.name m.player.tradableOn) (mem_problems.mpr (by
+    refine Or.inr (Or.inr (Or.inr (Or.inl ?_)))
+    simp only [dateProblems, List.mem_append, List.mem_flatMap]
+    refine Or.inl ⟨m.player.team, mem_teams_of_mem hm, m.player, mem_sends_of_mem hm, ?_⟩
+    simp [playerProblems, Nat.not_le.mpr hd]))
 
 /-- A trade must use the league's own records: a move whose player record isn't on his
     team's official roster (a made-up salary, a wrong date, a player who doesn't exist)
     makes the trade illegal. -/
-theorem unknown_player_blocks (S : Season) (B : Books) (today : Nat) (t : Trade) (m : Move)
-    (hm : m ∈ t) (hu : (B.roster m.player.team).contains m.player = false) : legal S B today t = false :=
-  illegal_of_mem (x := .unknownPlayer m.player.name) (by
-    simp only [problems, moveProblems, List.mem_append, List.mem_filterMap]
-    exact Or.inl (Or.inr (Or.inl (Or.inl (Or.inr ⟨m, hm, by
+theorem unknown_player_blocks (S : Season) (B : Books) (today : Nat) (t : Trade) (m : Move) {x : Extras}
+    (hm : m ∈ t) (hu : (B.roster m.player.team).contains m.player = false) : legal S B today t x = false :=
+  illegal_of_mem (p := .unknownPlayer m.player.name) (mem_problems.mpr (by
+    refine Or.inr (Or.inr (Or.inr (Or.inr (Or.inl ?_))))
+    simp only [moveProblems, List.mem_append, List.mem_filterMap]
+    exact Or.inl (Or.inl (Or.inr ⟨m, hm, by
       have : m.player ∉ B.roster m.player.team := fun h => by
         have := List.elem_eq_true_of_mem h; simp_all
-      simp [this]⟩)))))
+      simp [this]⟩))))
 
 /-- The empty trade is not a trade. -/
 theorem empty_trade_illegal (S : Season) (B : Books) (today : Nat) : legal S B today [] = false :=
-  illegal_of_mem (x := .emptyTrade) (by simp [problems, moveProblems])
+  illegal_of_mem (p := .emptyTrade) (mem_problems.mpr (by simp [moveProblems]))
 
 /-- No trade is legal on a day that isn't on the calendar (e.g. 20261399), whatever the
     trade and the books: dates are checked before they are compared. -/
-theorem bad_date_illegal (S : Season) (B : Books) (today : Nat) (t : Trade)
-    (h : validDate today = false) : legal S B today t = false :=
-  illegal_of_mem (x := .badDate) (by simp [problems, seasonProblems, h])
+theorem bad_date_illegal (S : Season) (B : Books) (today : Nat) (t : Trade) {x : Extras}
+    (h : validDate today = false) : legal S B today t x = false :=
+  illegal_of_mem (p := .badDate) (mem_problems.mpr (by simp [seasonProblems, h]))
+
+/-! ## Existing traded player exceptions -/
+
+/-- **Exceptions are never combined.** A team sending no players and taking in one player who
+    isn't a minimum contract can do it exactly when one of its exceptions alone fits his salary
+    (6(j)(1)): two exceptions can't be added together. -/
+theorem one_exception_per_player (r : MatchRules) (i : In) (hmin : i.minOK = false) :
+    Matchable r [] [i] ↔ ∃ j < r.tpes.length, i.salary ≤ r.tpes.getD j 0 := by
+  constructor
+  · rintro ⟨og, ig, hol, _, hil, hig, hp⟩
+    match ig, hil with
+    | [l], _ =>
+      have hl : l ≤ 0 + r.tpes.length := by simpa [groupCount] using hig l (by simp)
+      simp only [planOK, groupCount, List.length_nil, Nat.zero_min, List.range_zero, List.all_nil,
+        Bool.true_and, Bool.and_eq_true, List.all_eq_true, List.mem_range, decide_eq_true_eq] at hp
+      obtain ⟨h0, hT⟩ := hp
+      cases l with
+      | zero => simp [members, hmin] at h0
+      | succ j =>
+        refine ⟨j, by omega, ?_⟩
+        have := hT j (by omega)
+        simpa [members, show 0 + 1 + j = j + 1 by omega] using this
+  · rintro ⟨j, hj, hfit⟩
+    refine ⟨[], [j + 1], rfl, by simp, rfl, by simp [groupCount]; omega, ?_⟩
+    simp only [planOK, groupCount, List.length_nil, Nat.zero_min, List.range_zero, List.all_nil,
+      Bool.true_and, Bool.and_eq_true, List.all_eq_true, List.mem_range, decide_eq_true_eq]
+    refine ⟨by simp [members], fun k hk => ?_⟩
+    by_cases h : j + 1 = 0 + 1 + k
+    · have : k = j := by omega
+      subst this; simpa [members, h] using hfit
+    · simp [members, h]
+
+/-- Below the first apron an exception absorbs $250K more than its amount; above it, its amount. -/
+theorem tpe_room (S : Season) (s : Side) :
+    s.tpeRooms S = s.tpes.map (fun e => if s.overApron1 S then e.amount else e.amount + 250000) := by
+  unfold tpeRooms; split <;> simp
+
+/-! ## Cash -/
+
+theorem cash_problem_blocks {S : Season} {B : Books} {today : Nat} {t : Trade} {x : Extras} {p : Problem}
+    (h : p ∈ cashProblems S B today t x) : legal S B today t x = false :=
+  illegal_of_mem (mem_problems.mpr (Or.inr (Or.inl h)))
+
+/-- **A team above the second apron after a trade can't send cash in it** (2(e)). -/
+theorem cash_over_second_apron_blocks (S : Season) (B : Books) (today : Nat) (t : Trade) (x : Extras) (tm : Team)
+    (htm : tm ∈ teams t x) (hc : 0 < (side S B today t tm x).cashOut)
+    (ha : (side S B today t tm x).overApron2 S = true) : legal S B today t x = false :=
+  cash_problem_blocks (p := .cashOverSecondApron tm) (by
+    simp only [cashProblems, List.mem_append, List.mem_flatMap]
+    exact Or.inl ⟨tm, htm, by simp [hc, ha]⟩)
+
+/-- **Cash over the season's limit**, counting what the team has sent so far, is illegal. -/
+theorem cash_limit_blocks (S : Season) (B : Books) (today : Nat) (t : Trade) (x : Extras) (tm : Team)
+    (htm : tm ∈ teams t x) (hc : 0 < (side S B today t tm x).cashOut)
+    (hl : S.cashLimit < B.cashSent tm + (side S B today t tm x).cashOut) : legal S B today t x = false :=
+  cash_problem_blocks (p := .cashLimitSent tm) (by
+    simp only [cashProblems, List.mem_append, List.mem_flatMap]
+    exact Or.inl ⟨tm, htm, by simp [hc, hl]⟩)
+
+/-! ## Draft picks -/
+
+theorem pick_problem_blocks {S : Season} {B : Books} {today : Nat} {t : Trade} {x : Extras} {m : PickMove} {p : Problem}
+    (hm : m ∈ x.picks) (h : p ∈ pickMoveProblems S B today x m) : legal S B today t x = false :=
+  illegal_of_mem (p := p) (mem_problems.mpr (Or.inr (Or.inr (Or.inl (by
+    simp only [pickProblems, List.mem_append, List.mem_flatMap]
+    exact Or.inl (Or.inr ⟨m, hm, h⟩))))))
+
+theorem pickMoveProblems_ne_nil {S : Season} {B : Books} {today : Nat} {x : Extras} {m : PickMove}
+    (h : pickMoveProblems S B today x m ≠ []) {t : Trade} (hm : m ∈ x.picks) : legal S B today t x = false := by
+  obtain ⟨p, hp⟩ := List.exists_mem_of_ne_nil _ h
+  exact pick_problem_blocks hm hp
+
+/-- **The seven-year rule**: no trade can send a pick more than seven drafts ahead. -/
+theorem seven_year_rule (S : Season) (B : Books) (today : Nat) (t : Trade) (x : Extras) (m : PickMove)
+    (hm : m ∈ x.picks) (hy : S.lastDraft < m.pick.year) : legal S B today t x = false :=
+  pickMoveProblems_ne_nil (by simp [pickMoveProblems, hy]) hm
+
+/-- **A team can trade only picks it holds**: a pick held by another team (outright or
+    protected) can't be sent. -/
+theorem pick_not_held_blocks (S : Season) (B : Books) (today : Nat) (t : Trade) (x : Extras) (m : PickMove) (sl : PickSlot)
+    (hm : m ∈ x.picks) (hs : B.slot m.pick = some sl) (hh : sl.holder ≠ m.src) : legal S B today t x = false := by
+  apply pickMoveProblems_ne_nil _ hm
+  unfold pickMoveProblems
+  simp only [hs]
+  (repeat' split) <;> simp_all
+
+/-- **A frozen first can't be traded**, by anyone, in any package. -/
+theorem frozen_first_blocks (S : Season) (B : Books) (today : Nat) (t : Trade) (x : Extras) (m : PickMove)
+    (hm : m ∈ x.picks) (hr : m.pick.round = 1) (hf : B.frozenFirst m.pick.orig m.pick.year = true) :
+    legal S B today t x = false := by
+  apply pickMoveProblems_ne_nil _ hm
+  unfold pickMoveProblems
+  (repeat' split) <;> simp_all
+
+/-! ## Roster limits: a separate verdict -/
+
+/-- **The roster verdict never makes a trade illegal**: `status` is illegal exactly when `legal`
+    says so. -/
+theorem status_illegal_iff (S : Season) (B : Books) (today : Nat) (t : Trade) (x : Extras := {}) :
+    status S B today t x = .illegal ↔ legal S B today t x = false := by
+  unfold status
+  cases legal S B today t x <;> simp <;> split <;> simp
+
+/-- A trade is conditional exactly when it is legal and needs another move (a waiver or signings). -/
+theorem status_conditional_iff (S : Season) (B : Books) (today : Nat) (t : Trade) (x : Extras := {}) :
+    status S B today t x = .conditional ↔ legal S B today t x = true ∧ rosterNeeds S B today t x ≠ [] := by
+  unfold status
+  cases legal S B today t x <;> simp <;> split <;> simp_all [List.isEmpty_iff]
 
 end CapLab

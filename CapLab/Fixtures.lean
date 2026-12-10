@@ -1,4 +1,4 @@
-import CapLab.Theorems
+import CapLab.Prototype
 /-
   Hand-built cases, independent of the website. A small made-up league where each case
   isolates one rule; the expected answer comes from the CBA text (cited), not from running
@@ -152,5 +152,164 @@ example : (problems S fbooks 20261399 [⟨a1, .BKN⟩, ⟨b10, .ATL⟩]).contain
 example : (problems S fbooks 20270229 [⟨a1, .BKN⟩, ⟨b10, .ATL⟩]).contains .badDate = true := by decide
 example : (problems S fbooks 20261200 [⟨a1, .BKN⟩, ⟨b10, .ATL⟩]).contains .badDate = true := by decide
 example : validDate 20270228 ∧ validDate 20280229 ∧ validDate 20261231 ∧ ¬ validDate 20261131 ∧ ¬ validDate 21000229 := by decide
+
+/-! ## Existing traded player exceptions (6(j)(1)), cash, draft picks and roster limits
+
+The same league, with exceptions, cash history and picks added. -/
+
+def b8 := pl 40 "B8.25" .BKN 8250000
+def b8plus := pl 41 "B8.25+1" .BKN 8250001
+def b5 := pl 42 "B5" .BKN 5000000
+def b525 := pl 43 "B5.25" .BKN 5250000
+def b525plus := pl 44 "B5.25+1" .BKN 5250001
+
+def xbooks : Books :=
+  { fbooks with
+    roster := fun
+      | .BKN => fbooks.roster .BKN ++ [b8, b8plus, b5, b525, b525plus]
+      | tm => fbooks.roster tm
+    -- Atlanta: an $8M exception expiring Feb 5 and a $5M one; New York: a $5M one, and a $6M
+    -- prior-year one (using it hard-caps a team at the first apron)
+    tpe := fun
+      | .ATL => [{ amount := 8000000, expires := 20270205 }, { amount := 5000000, expires := 20270701 }]
+      | .NYK => [{ amount := 5000000, expires := 20270701 }, { amount := 6000000, expires := 20270701, line := some S.apron1 }]
+      | _ => []
+    cashSent := fun | .ATL => 8000000 | _ => 0
+    cashReceived := fun | .ATL => 8495000 | _ => 0
+    -- every team holds its own picks, except: Atlanta holds Brooklyn's 2028 first outright;
+    -- Brooklyn holds New York's 2029 first, top-10 protected; New York's 2030 first is a swap
+    -- (pending) that leaves New York a first either way; Denver's 2032 first is frozen
+    picks := (List.range 7).flatMap fun i => [Team.ATL, .BKN, .DEN, .NYK].flatMap fun tm =>
+      [1, 2].map fun r =>
+        let p : Pick := ⟨2027 + i, r, tm⟩
+        if p = ⟨2028, 1, .BKN⟩ then ⟨p, .ATL, .owned, [], none⟩
+        else if p = ⟨2029, 1, .NYK⟩ then ⟨p, .BKN, .prot ⟨10, 0, .nothing⟩, [], none⟩
+        else if p = ⟨2030, 1, .NYK⟩ then ⟨p, .NYK, .pending, [.NYK], none⟩
+        else ⟨p, tm, .own, [], none⟩
+    frozen := [(.DEN, 2032)] }
+
+def pk (y r : Nat) (o src dest : Team) (prot : Option Prot := none) : PickMove := ⟨⟨y, r, o⟩, src, dest, prot⟩
+
+/-! ### 6(j)(1): absorbing a player into an existing exception -/
+
+/-- Atlanta ($180M, below the first apron after the trade) can absorb a player into its $8M
+    exception up to $8,250,000 (amount + $250K), sending nobody back. -/
+example : legal S xbooks dec8 [⟨b8, .ATL⟩] = true := by decide
+example : problems S xbooks dec8 [⟨b8plus, .ATL⟩] = [.salaryMatching .ATL] := by decide
+/-- Exceptions can't be combined: $8M and $5M don't add up to cover a $10M player. -/
+example : problems S xbooks dec8 [⟨b10, .ATL⟩] = [.salaryMatching .ATL] := by decide
+/-- But two players can come in, each into its own exception. -/
+example : legal S xbooks dec8 [⟨b8, .ATL⟩, ⟨b5, .ATL⟩] = true := by decide
+/-- An exception and ordinary matching in one trade: A1 ($10M) covers B19 ($19M, within
+    $19,096,000) and the $8M exception takes B8.25. -/
+example : legal S xbooks dec8 [⟨a1, .BKN⟩, ⟨b19, .ATL⟩, ⟨b8, .ATL⟩] = true := by decide
+/-- An exception can be used before the day it expires, not on it. On Feb 5 only the $5M one
+    is left: $5,250,000 fits, $5,250,001 doesn't. -/
+example : legal S xbooks 20270204 [⟨b8, .ATL⟩] = true := by decide
+example : problems S xbooks 20270205 [⟨b8, .ATL⟩] = [.salaryMatching .ATL] := by decide
+example : legal S xbooks 20270205 [⟨b525, .ATL⟩] = true := by decide
+example : problems S xbooks 20270205 [⟨b525plus, .ATL⟩] = [.salaryMatching .ATL] := by decide
+/-- New York ($215M) ends over the first apron, so an exception absorbs only its amount, no
+    $250K: B5 ($5M) fits its $5M exception, B5.25 doesn't. Its $6M prior-year exception would
+    fit, but using it hard-caps a team at the first apron, which New York would end above. -/
+example : legal S xbooks dec8 [⟨b5, .NYK⟩] = true := by decide
+example : problems S xbooks dec8 [⟨b525, .NYK⟩] = [.salaryMatching .NYK] := by decide
+
+/-- Using an exception uses it up: after B5 goes into Atlanta's first usable exception ($8M),
+    $3M of it is left, and the $5M one is untouched. -/
+example : (xbooks.step S dec8 [⟨b5, .ATL⟩]).tpe .ATL =
+    [{ amount := 3000000, expires := 20270205 }, { amount := 5000000, expires := 20270701 }] := by decide
+
+/-! ### Cash (Art. VII) -/
+
+/-- Atlanta has sent $8M this season: it can send $495,000 more (to $8,495,000), not $495,001. -/
+example : legal S xbooks dec8 [⟨a1, .BKN⟩, ⟨b10, .ATL⟩] { cash := [⟨.ATL, .BKN, 495000⟩] } = true := by decide
+example : problems S xbooks dec8 [⟨a1, .BKN⟩, ⟨b10, .ATL⟩] { cash := [⟨.ATL, .BKN, 495001⟩] } = [.cashLimitSent .ATL] := by decide
+/-- Receiving is counted separately: Atlanta has received the full $8,495,000, so it can't
+    receive $1 more; Brooklyn can receive it. -/
+example : problems S xbooks dec8 [⟨a1, .BKN⟩, ⟨b10, .ATL⟩] { cash := [⟨.BKN, .ATL, 1⟩] } = [.cashLimitReceived .ATL] := by decide
+/-- Denver ($230M) can't send cash in a trade that leaves it above the second apron... -/
+example : problems S xbooks dec8 [⟨d1, .BKN⟩, ⟨b10, .DEN⟩] { cash := [⟨.DEN, .BKN, 1000000⟩] } = [.cashOverSecondApron .DEN] := by decide
+/-- ...but can in one that takes it under ($220M), and that hard-caps it at the second apron. -/
+example : legal S xbooks dec8 [⟨d1, .BKN⟩] { cash := [⟨.DEN, .BKN, 1000000⟩] } = true := by decide
+example : (xbooks.step S dec8 [⟨d1, .BKN⟩] { cash := [⟨.DEN, .BKN, 1000000⟩] }).hardCap .DEN = some S.apron2 := by decide
+/-- The cash is recorded: after a $495,000 payment Atlanta is at the limit and can't send $1. -/
+example : legalSeq S xbooks [(dec8, [⟨a1, .BKN⟩, ⟨b10, .ATL⟩], { cash := [⟨.ATL, .BKN, 495000⟩] }),
+    (dec8, [⟨a2, .BKN⟩, ⟨b9, .ATL⟩], { cash := [⟨.ATL, .BKN, 1⟩] })] = false := by decide
+
+/-! ### Draft picks: ownership, the seven-year rule, frozen firsts -/
+
+/-- Atlanta can send its own 2027 first, and Brooklyn's 2028 first, which it holds. -/
+example : legal S xbooks dec8 [] { picks := [pk 2027 1 .ATL .ATL .BKN] } = true := by decide
+example : legal S xbooks dec8 [] { picks := [pk 2028 1 .BKN .ATL .DEN] } = true := by decide
+/-- Brooklyn can't: Atlanta holds it. Nor can Atlanta send Brooklyn's 2027 first. -/
+example : problems S xbooks dec8 [] { picks := [pk 2028 1 .BKN .BKN .DEN] } = [.pickNotOwned ⟨2028, 1, .BKN⟩] := by decide
+example : problems S xbooks dec8 [] { picks := [pk 2027 1 .BKN .ATL .DEN] } = [.pickNotOwned ⟨2027, 1, .BKN⟩] := by decide
+/-- Seven drafts ahead at most: 2033 yes, 2034 no. After the 2027 draft (estimated June 24),
+    its picks are gone. -/
+example : legal S xbooks dec8 [] { picks := [pk 2033 2 .ATL .ATL .BKN] } = true := by decide
+example : problems S xbooks dec8 [] { picks := [pk 2034 2 .ATL .ATL .BKN] } = [.pickYear ⟨2034, 2, .ATL⟩] := by decide
+example : problems S xbooks 20270625 [] { picks := [pk 2027 2 .ATL .ATL .BKN] } = [.pickYear ⟨2027, 2, .ATL⟩] := by decide
+/-- Denver finished a season above the second apron: its 2032 first is frozen. Its 2032 second isn't. -/
+example : problems S xbooks dec8 [] { picks := [pk 2032 1 .DEN .DEN .BKN] } = [.pickFrozen ⟨2032, 1, .DEN⟩] := by decide
+example : legal S xbooks dec8 [] { picks := [pk 2032 2 .DEN .DEN .BKN] } = true := by decide
+/-- A swap or conditional pick isn't modelled, so it can't be traded. -/
+example : (problems S xbooks dec8 [] { picks := [pk 2030 1 .NYK .NYK .BKN] }).contains (.pickConditional ⟨2030, 1, .NYK⟩) = true := by decide
+/-- Each pick once. -/
+example : (problems S xbooks dec8 [] { picks := [pk 2031 2 .ATL .ATL .BKN, pk 2031 2 .ATL .ATL .DEN] }).contains .pickDuplicate = true := by decide
+
+/-! ### The Stepien rule: never without a first in two consecutive future drafts -/
+
+/-- Denver can send its 2027 and 2029 firsts, not its 2027 and 2028 firsts. (Atlanta could:
+    it also holds Brooklyn's 2028 first.) -/
+example : legal S xbooks dec8 [] { picks := [pk 2027 1 .DEN .DEN .BKN, pk 2029 1 .DEN .DEN .BKN] } = true := by decide
+example : problems S xbooks dec8 [] { picks := [pk 2027 1 .DEN .DEN .BKN, pk 2028 1 .DEN .DEN .BKN] } = [.stepien .DEN] := by decide
+example : legal S xbooks dec8 [] { picks := [pk 2027 1 .ATL .ATL .BKN, pk 2028 1 .ATL .ATL .BKN] } = true := by decide
+/-- Brooklyn already has no 2028 first (Atlanta holds it), so it can't send its 2027 or 2029
+    first, but it can send its 2030 first. -/
+example : problems S xbooks dec8 [] { picks := [pk 2027 1 .BKN .BKN .DEN] } = [.stepien .BKN] := by decide
+example : problems S xbooks dec8 [] { picks := [pk 2029 1 .BKN .BKN .DEN] } = [.stepien .BKN] := by decide
+example : legal S xbooks dec8 [] { picks := [pk 2030 1 .BKN .BKN .DEN] } = true := by decide
+/-- Every way a protection can turn out is checked. Denver's 2027 first, top-10 protected and
+    rolling once to 2028, conveys in one of the two drafts, never both, so it keeps a first in the
+    other: legal. Add its 2029 first and the pick could convey in 2028, leaving no first in 2028
+    or 2029: illegal. -/
+example : legal S xbooks dec8 [] { picks := [pk 2027 1 .DEN .DEN .BKN (some ⟨10, 1, .nothing⟩)] } = true := by decide
+example : problems S xbooks dec8 [] { picks := [pk 2027 1 .DEN .DEN .BKN (some ⟨10, 1, .nothing⟩), pk 2029 1 .DEN .DEN .BKN] } =
+    [.stepien .DEN] := by decide
+/-- A top-10 protection without a roll still conveys in some outcome, so with its 2028 first
+    also gone Denver could have neither. -/
+example : problems S xbooks dec8 [] { picks := [pk 2027 1 .DEN .DEN .BKN (some ⟨10, 0, .nothing⟩), pk 2028 1 .DEN .DEN .BKN] } =
+    [.stepien .DEN] := by decide
+/-- A pick can roll only into a first the team holds free and clear: not one it is sending too. -/
+example : (problems S xbooks dec8 [] { picks := [pk 2027 1 .DEN .DEN .BKN (some ⟨10, 1, .nothing⟩), pk 2028 1 .DEN .DEN .ATL] }).contains
+    (.pickProtection ⟨2027, 1, .DEN⟩) = true := by decide
+/-- Nor into a frozen first: a 2031 first rolling to 2032 can't. -/
+example : (problems S xbooks dec8 [] { picks := [pk 2031 1 .DEN .DEN .BKN (some ⟨10, 1, .nothing⟩)] }).contains
+    (.pickFrozen ⟨2031, 1, .DEN⟩) = true := by decide
+/-- New York owes Brooklyn its 2029 first, top-10 protected, which may convey. So it can't send
+    its 2028 first; its 2030 first is a swap that leaves it a first either way (the website's
+    reading), so it can send its 2031 first. -/
+example : problems S xbooks dec8 [] { picks := [pk 2028 1 .NYK .NYK .BKN] } = [.stepien .NYK] := by decide
+example : legal S xbooks dec8 [] { picks := [pk 2031 1 .NYK .NYK .BKN] } = true := by decide
+
+/-! ### Roster limits (Art. XXIX): a separate verdict, never illegal -/
+
+/-- Houston with 15 standard contracts. -/
+def filler (i : Nat) : Player := pl (1000 + i) "F" .HOU 1000000
+def rbooks : Books :=
+  { fbooks with roster := fun | .HOU => h30 :: (List.range 14).map filler | tm => fbooks.roster tm }
+
+/-- Taking a 16th player (a minimum contract, under the minimum exception) in the season is
+    legal on condition of a waiver; before opening night (21 players) it needs nothing. -/
+example : status S rbooks dec8 [⟨e1m, .HOU⟩] = .conditional := by decide
+example : rosterNeeds S rbooks dec8 [⟨e1m, .HOU⟩] = [.waive .HOU 1] := by decide
+example : status S rbooks 20260915 [⟨e1m, .HOU⟩] = .legal := by decide
+/-- Atlanta (nine players here) sending one away for nothing drops further below 12: legal on
+    condition of signing players right away. -/
+example : rosterNeeds S rbooks dec8 [⟨a1, .BKN⟩] = [.sign .ATL] := by decide
+example : status S rbooks dec8 [⟨a1, .BKN⟩] = .conditional := by decide
+/-- An illegal trade is illegal whatever the roster says. -/
+example : status S rbooks dec8 [⟨b10plus, .HOU⟩] = .illegal := by decide
 
 end CapLab.Fixtures

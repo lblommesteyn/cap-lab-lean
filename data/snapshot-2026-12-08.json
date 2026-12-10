@@ -5,7 +5,8 @@
   "cap": 164961000,
   "tax": 200428000,
   "apron1": 209015000,
-  "apron2": 221686000
+  "apron2": 221686000,
+  "cashLimit": 8495000
  },
  "books": {
   "ATL": {
@@ -5889,6 +5890,4526 @@
    "ts": 0
   }
  ],
+ "tpe": {
+  "ATL": [
+   {
+    "amount": 1357994,
+    "expires": 20270111,
+    "line": 209015000,
+    "source": "Trae Young (Wizards)"
+   },
+   {
+    "amount": 2349578,
+    "expires": 20270201,
+    "line": 209015000,
+    "source": "Vit Krejci (Trail Blazers)"
+   },
+   {
+    "amount": 1971962,
+    "expires": 20270205,
+    "line": 209015000,
+    "source": "Luke Kennard (Lakers)"
+   },
+   {
+    "amount": 2150917,
+    "expires": 20270922,
+    "line": null,
+    "source": "Ryan Nembhard (Hornets)"
+   }
+  ],
+  "BOS": [
+   {
+    "amount": 27678571,
+    "expires": 20270205,
+    "line": 209015000,
+    "source": "Anfernee Simons (Bulls)"
+   },
+   {
+    "amount": 2296274,
+    "expires": 20270205,
+    "line": 209015000,
+    "source": "Chris Boucher (Jazz)"
+   },
+   {
+    "amount": 2378870,
+    "expires": 20270205,
+    "line": 209015000,
+    "source": "Josh Minott (Nets)"
+   },
+   {
+    "amount": 2546675,
+    "expires": 20270205,
+    "line": 209015000,
+    "source": "Xavier Tillman Sr. (Hornets)"
+   },
+   {
+    "amount": 2952348,
+    "expires": 20270706,
+    "line": null,
+    "source": "Jaylen Brown (Sixers)"
+   }
+  ],
+  "BKN": [],
+  "CHA": [
+   {
+    "amount": 2296274,
+    "expires": 20270204,
+    "line": 209015000,
+    "source": "Mason Plumlee (Thunder)"
+   },
+   {
+    "amount": 8200962,
+    "expires": 20270204,
+    "line": 209015000,
+    "source": "Collin Sexton (Bulls)"
+   },
+   {
+    "amount": 110680,
+    "expires": 20270205,
+    "line": 209015000,
+    "source": "Tyus Jones (Mavericks)"
+   },
+   {
+    "amount": 40770520,
+    "expires": 20270712,
+    "line": null,
+    "source": "LaMelo Ball (Timberwolves)"
+   },
+   {
+    "amount": 4538438,
+    "expires": 20270922,
+    "line": null,
+    "source": "Dorian Finney-Smith (Hawks)"
+   },
+   {
+    "amount": 9658536,
+    "expires": 20270927,
+    "line": null,
+    "source": "Buddy Hield (Bulls)"
+   }
+  ],
+  "CHI": [],
+  "CLE": [
+   {
+    "amount": 1439674,
+    "expires": 20270201,
+    "line": 209015000,
+    "source": "De’Andre Hunter (Kings)"
+   },
+   {
+    "amount": 10000000,
+    "expires": 20270205,
+    "line": 209015000,
+    "source": "Lonzo Ball (Jazz)"
+   },
+   {
+    "amount": 16660836,
+    "expires": 20270820,
+    "line": null,
+    "source": "Max Strus (Clippers)"
+   }
+  ],
+  "DAL": [
+   {
+    "amount": 7004114,
+    "expires": 20270205,
+    "line": 209015000,
+    "source": "Anthony Davis (Wizards)"
+   },
+   {
+    "amount": 2909520,
+    "expires": 20270205,
+    "line": 209015000,
+    "source": "Jaden Hardy (Wizards)"
+   },
+   {
+    "amount": 2150917,
+    "expires": 20270719,
+    "line": null,
+    "source": "Ryan Nembhard (Hawks)"
+   }
+  ],
+  "DEN": [
+   {
+    "amount": 2221677,
+    "expires": 20270205,
+    "line": 209015000,
+    "source": "Hunter Tyson (Nets)"
+   },
+   {
+    "amount": 10232558,
+    "expires": 20270820,
+    "line": 221686000,
+    "source": "Peyton Watson (Cavaliers)"
+   }
+  ],
+  "DET": [
+   {
+    "amount": 15000000,
+    "expires": 20270708,
+    "line": null,
+    "source": "Isaiah Stewart (Grizzlies)"
+   },
+   {
+    "amount": 5198983,
+    "expires": 20270708,
+    "line": null,
+    "source": "Marcus Sasser (Mavericks)"
+   }
+  ],
+  "GSW": [
+   {
+    "amount": 2221677,
+    "expires": 20270205,
+    "line": 209015000,
+    "source": "Trayce Jackson-Davis (Raptors)"
+   }
+  ],
+  "HOU": [
+   {
+    "amount": 13335000,
+    "expires": 20270706,
+    "line": null,
+    "source": "Dorian Finney-Smith (Hornets)"
+   }
+  ],
+  "IND": [
+   {
+    "amount": 1075459,
+    "expires": 20270624,
+    "line": null,
+    "source": "Kam Jones (Bulls)"
+   }
+  ],
+  "LAC": [
+   {
+    "amount": 145357,
+    "expires": 20270205,
+    "line": 209015000,
+    "source": "Chris Paul (Raptors)"
+   },
+   {
+    "amount": 2654880,
+    "expires": 20270205,
+    "line": 209015000,
+    "source": "Kobe Brown (Pacers)"
+   },
+   {
+    "amount": 1314427,
+    "expires": 20270205,
+    "line": 209015000,
+    "source": "Ivica Zubac (Pacers)"
+   },
+   {
+    "amount": 339164,
+    "expires": 20270708,
+    "line": null,
+    "source": "John Collins (Pistons)"
+   },
+   {
+    "amount": 3168490,
+    "expires": 20270914,
+    "line": null,
+    "source": "Kawhi Leonard (Raptors)"
+   }
+  ],
+  "LAL": [],
+  "MEM": [
+   {
+    "amount": 28872920,
+    "expires": 20270203,
+    "line": 209015000,
+    "source": "Jaren Jackson Jr. (Jazz)"
+   },
+   {
+    "amount": 2163172,
+    "expires": 20270629,
+    "line": null,
+    "source": "Ja Morant (Trail Blazers)"
+   }
+  ],
+  "MIA": [],
+  "MIL": [
+   {
+    "amount": 85673,
+    "expires": 20270706,
+    "line": null,
+    "source": "Bobby Portis (Heat)"
+   },
+   {
+    "amount": 25456566,
+    "expires": 20270706,
+    "line": null,
+    "source": "Giannis Antetokounmpo (Heat)"
+   }
+  ],
+  "MIN": [
+   {
+    "amount": 10774038,
+    "expires": 20270203,
+    "line": 209015000,
+    "source": "Mike Conley (Bulls)"
+   },
+   {
+    "amount": 6576120,
+    "expires": 20270205,
+    "line": 209015000,
+    "source": "Rob Dillingham (Bulls)"
+   },
+   {
+    "amount": 2498412,
+    "expires": 20270830,
+    "line": null,
+    "source": "Josh Green (Jazz)"
+   }
+  ],
+  "NOP": [
+   {
+    "amount": 4500000,
+    "expires": 20270205,
+    "line": 209015000,
+    "source": "Jose Alvarado (Knicks)"
+   },
+   {
+    "amount": 7021895,
+    "expires": 20270908,
+    "line": null,
+    "source": "Jordan Hawkins (Grizzlies)"
+   }
+  ],
+  "NYK": [
+   {
+    "amount": 100882,
+    "expires": 20270205,
+    "line": 209015000,
+    "source": "Guerschon Yabusele (Bulls)"
+   },
+   {
+    "amount": 899118,
+    "expires": 20270205,
+    "line": 209015000,
+    "source": "Dalen Terry (Pelicans)"
+   }
+  ],
+  "OKC": [
+   {
+    "amount": 2449522,
+    "expires": 20270204,
+    "line": 209015000,
+    "source": "Ousmane Dieng (Hornets)"
+   },
+   {
+    "amount": 5764638,
+    "expires": 20270706,
+    "line": null,
+    "source": "Aaron Wiggins (Hawks)"
+   },
+   {
+    "amount": 11323006,
+    "expires": 20270706,
+    "line": null,
+    "source": "Isaiah Joe (Pistons)"
+   },
+   {
+    "amount": 17722222,
+    "expires": 20270719,
+    "line": null,
+    "source": "Luguentz Dort (Hawks)"
+   }
+  ],
+  "ORL": [
+   {
+    "amount": 7000000,
+    "expires": 20270204,
+    "line": 209015000,
+    "source": "Tyus Jones (Hornets)"
+   }
+  ],
+  "PHI": [
+   {
+    "amount": 4221360,
+    "expires": 20270204,
+    "line": 209015000,
+    "source": "Jared McCain (Thunder)"
+   },
+   {
+    "amount": 2296274,
+    "expires": 20270205,
+    "line": 209015000,
+    "source": "Eric Gordon (Grizzlies)"
+   },
+   {
+    "amount": 2150917,
+    "expires": 20270728,
+    "line": null,
+    "source": "Johni Broome (Clippers)"
+   }
+  ],
+  "PHX": [
+   {
+    "amount": 5000000,
+    "expires": 20270205,
+    "line": 209015000,
+    "source": "Nick Richards (Bulls)"
+   },
+   {
+    "amount": 2048494,
+    "expires": 20270205,
+    "line": 209015000,
+    "source": "Nigel Hayes-Davis (Bucks)"
+   },
+   {
+    "amount": 3466095,
+    "expires": 20271203,
+    "line": null,
+    "source": "Jalen Green (Pelicans)"
+   }
+  ],
+  "POR": [
+   {
+    "amount": 3132000,
+    "expires": 20270629,
+    "line": null,
+    "source": "Kris Murray (Grizzlies)"
+   }
+  ],
+  "SAC": [
+   {
+    "amount": 5426400,
+    "expires": 20270201,
+    "line": 209015000,
+    "source": "Dario Saric (Bulls)"
+   },
+   {
+    "amount": 4923720,
+    "expires": 20270630,
+    "line": null,
+    "source": "Devin Carter (Hawks)"
+   },
+   {
+    "amount": 3263400,
+    "expires": 20271108,
+    "line": null,
+    "source": "Nique Clifford (Thunder)"
+   }
+  ],
+  "SAS": [],
+  "TOR": [
+   {
+    "amount": 6383525,
+    "expires": 20270205,
+    "line": 209015000,
+    "source": "Ochai Agbaji (Nets)"
+   }
+  ],
+  "UTA": [
+   {
+    "amount": 2296274,
+    "expires": 20270205,
+    "line": 209015000,
+    "source": "Jock Landale (Hawks)"
+   },
+   {
+    "amount": 15054411,
+    "expires": 20270708,
+    "line": null,
+    "source": "Walker Kessler (Lakers)"
+   }
+  ],
+  "WAS": [
+   {
+    "amount": 6000000,
+    "expires": 20270707,
+    "line": null,
+    "source": "Jaden Hardy (Lakers)"
+   },
+   {
+    "amount": 5969250,
+    "expires": 20270708,
+    "line": null,
+    "source": "D’Angelo Russell (Grizzlies)"
+   }
+  ]
+ },
+ "cash": {
+  "ATL": {
+   "sent": 150000,
+   "received": 0
+  },
+  "BOS": {
+   "sent": 0,
+   "received": 0
+  },
+  "BKN": {
+   "sent": 0,
+   "received": 0
+  },
+  "CHA": {
+   "sent": 2110000,
+   "received": 4500000
+  },
+  "CHI": {
+   "sent": 0,
+   "received": 2000000
+  },
+  "CLE": {
+   "sent": 7350000,
+   "received": 0
+  },
+  "DAL": {
+   "sent": 0,
+   "received": 0
+  },
+  "DEN": {
+   "sent": 0,
+   "received": 0
+  },
+  "DET": {
+   "sent": 0,
+   "received": 0
+  },
+  "GSW": {
+   "sent": 0,
+   "received": 0
+  },
+  "HOU": {
+   "sent": 0,
+   "received": 110000
+  },
+  "IND": {
+   "sent": 0,
+   "received": 0
+  },
+  "LAC": {
+   "sent": 2100000,
+   "received": 0
+  },
+  "LAL": {
+   "sent": 0,
+   "received": 0
+  },
+  "MEM": {
+   "sent": 0,
+   "received": 0
+  },
+  "MIA": {
+   "sent": 0,
+   "received": 0
+  },
+  "MIL": {
+   "sent": 0,
+   "received": 1100000
+  },
+  "MIN": {
+   "sent": 4000000,
+   "received": 0
+  },
+  "NOP": {
+   "sent": 0,
+   "received": 3200000
+  },
+  "NYK": {
+   "sent": 0,
+   "received": 0
+  },
+  "OKC": {
+   "sent": 0,
+   "received": 0
+  },
+  "ORL": {
+   "sent": 0,
+   "received": 0
+  },
+  "PHI": {
+   "sent": 0,
+   "received": 1000000
+  },
+  "PHX": {
+   "sent": 3200000,
+   "received": 0
+  },
+  "POR": {
+   "sent": 0,
+   "received": 0
+  },
+  "SAC": {
+   "sent": 0,
+   "received": 0
+  },
+  "SAS": {
+   "sent": 0,
+   "received": 0
+  },
+  "TOR": {
+   "sent": 0,
+   "received": 0
+  },
+  "UTA": {
+   "sent": 0,
+   "received": 4000000
+  },
+  "WAS": {
+   "sent": 0,
+   "received": 3000000
+  }
+ },
+ "picks": [
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "ATL",
+   "holder": "SAS",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "BKN",
+   "holder": "HOU",
+   "kind": "pending",
+   "certainFor": [
+    "BKN"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "BOS",
+   "holder": "BOS",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "CHA",
+   "holder": "CHA",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "CHI",
+   "holder": "CHI",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "CLE",
+   "holder": "MEM",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "DAL",
+   "holder": "CHA",
+   "kind": {
+    "prot": {
+     "top": 2,
+     "roll": 0,
+     "conv": "nothing"
+    }
+   },
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "DEN",
+   "holder": "OKC",
+   "kind": {
+    "prot": {
+     "top": 5,
+     "roll": 2,
+     "conv": "second"
+    }
+   },
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "DET",
+   "holder": "DET",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "GSW",
+   "holder": "GSW",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "HOU",
+   "holder": "HOU",
+   "kind": "pending",
+   "certainFor": [
+    "HOU"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "IND",
+   "holder": "IND",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "LAC",
+   "holder": "OKC",
+   "kind": "pending",
+   "certainFor": [
+    "LAC"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "LAL",
+   "holder": "MEM",
+   "kind": {
+    "prot": {
+     "top": 4,
+     "roll": 0,
+     "conv": "second"
+    }
+   },
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "MEM",
+   "holder": "MEM",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "MIA",
+   "holder": "CHA",
+   "kind": {
+    "prot": {
+     "top": 14,
+     "roll": 0,
+     "conv": "unprotected"
+    }
+   },
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "MIL",
+   "holder": "ATL",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "MIN",
+   "holder": "UTA",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "NOP",
+   "holder": "NOP",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "NYK",
+   "holder": "BKN",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "OKC",
+   "holder": "OKC",
+   "kind": "pending",
+   "certainFor": [
+    "OKC"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "ORL",
+   "holder": "ORL",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "PHI",
+   "holder": "BKN",
+   "kind": {
+    "prot": {
+     "top": 8,
+     "roll": 1,
+     "conv": "second"
+    }
+   },
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "PHX",
+   "holder": "HOU",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "POR",
+   "holder": "POR",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "SAC",
+   "holder": "SAC",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "SAS",
+   "holder": "OKC",
+   "kind": {
+    "prot": {
+     "top": 16,
+     "roll": 0,
+     "conv": "second"
+    }
+   },
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "TOR",
+   "holder": "LAC",
+   "kind": "pending",
+   "certainFor": [
+    "TOR"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "UTA",
+   "holder": "PHX",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 1,
+   "orig": "WAS",
+   "holder": "WAS",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "ATL",
+   "holder": "DAL",
+   "kind": {
+    "prot": {
+     "top": 55,
+     "roll": 0,
+     "conv": "nothing"
+    }
+   },
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "BKN",
+   "holder": "WAS",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "BOS",
+   "holder": "PHX",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "CHA",
+   "holder": "SAC",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "CHI",
+   "holder": "OKC",
+   "kind": {
+    "prot": {
+     "top": 50,
+     "roll": 0,
+     "conv": "nothing"
+    }
+   },
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "CLE",
+   "holder": "CHI",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "DAL",
+   "holder": "MIL",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "DEN",
+   "holder": "UTA",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "DET",
+   "holder": "DET",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "GSW",
+   "holder": "PHI",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "HOU",
+   "holder": "OKC",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "IND",
+   "holder": "NOP",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "LAC",
+   "holder": "UTA",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "LAL",
+   "holder": "BKN",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "MEM",
+   "holder": "CHA",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "MIA",
+   "holder": "NYK",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "MIL",
+   "holder": "MIL",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "MIN",
+   "holder": "POR",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "NOP",
+   "holder": "POR",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "NYK",
+   "holder": "NYK",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "OKC",
+   "holder": "SAS",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "ORL",
+   "holder": "CHA",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "PHI",
+   "holder": "WAS",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "PHX",
+   "holder": "WAS",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "POR",
+   "holder": "HOU",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "SAC",
+   "holder": "SAC",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "SAS",
+   "holder": "MIA",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "TOR",
+   "holder": "TOR",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "UTA",
+   "holder": "IND",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2027,
+   "r": 2,
+   "orig": "WAS",
+   "holder": "NYK",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "ATL",
+   "holder": "ATL",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "BKN",
+   "holder": "BKN",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "BOS",
+   "holder": "SAS",
+   "kind": "pending",
+   "certainFor": [
+    "BOS"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "CHA",
+   "holder": "CHA",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "CHI",
+   "holder": "CHI",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "CLE",
+   "holder": "ATL",
+   "kind": "pending",
+   "certainFor": [
+    "CLE"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "DAL",
+   "holder": "OKC",
+   "kind": "pending",
+   "certainFor": [
+    "DAL"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "DEN",
+   "holder": "DEN",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": "DEN"
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "DET",
+   "holder": "DET",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "GSW",
+   "holder": "GSW",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "HOU",
+   "holder": "HOU",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "IND",
+   "holder": "IND",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "LAC",
+   "holder": "BOS",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "LAL",
+   "holder": "UTA",
+   "kind": "pending",
+   "certainFor": [
+    "LAL"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "MEM",
+   "holder": "MEM",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "MIA",
+   "holder": "MIA",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": "MIA"
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "MIL",
+   "holder": "WAS",
+   "kind": "pending",
+   "certainFor": [
+    "MIL"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "MIN",
+   "holder": "CHA",
+   "kind": "pending",
+   "certainFor": [
+    "MIN"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "NOP",
+   "holder": "NOP",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "NYK",
+   "holder": "BKN",
+   "kind": "pending",
+   "certainFor": [
+    "NYK"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "OKC",
+   "holder": "OKC",
+   "kind": "pending",
+   "certainFor": [
+    "OKC"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "ORL",
+   "holder": "POR",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "PHI",
+   "holder": "PHI",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "PHX",
+   "holder": "WAS",
+   "kind": "pending",
+   "certainFor": [
+    "PHX"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "POR",
+   "holder": "POR",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "SAC",
+   "holder": "SAC",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "SAS",
+   "holder": "SAS",
+   "kind": "pending",
+   "certainFor": [
+    "SAS"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "TOR",
+   "holder": "TOR",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "UTA",
+   "holder": "UTA",
+   "kind": "pending",
+   "certainFor": [
+    "UTA"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 1,
+   "orig": "WAS",
+   "holder": "WAS",
+   "kind": "pending",
+   "certainFor": [
+    "WAS"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "ATL",
+   "holder": "BKN",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "BKN",
+   "holder": "BKN",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "BOS",
+   "holder": "NYK",
+   "kind": {
+    "prot": {
+     "top": 45,
+     "roll": 0,
+     "conv": "nothing"
+    }
+   },
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "CHA",
+   "holder": "DET",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "CHI",
+   "holder": "CHI",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "CLE",
+   "holder": "UTA",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "DAL",
+   "holder": "LAC",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "DEN",
+   "holder": "WAS",
+   "kind": {
+    "prot": {
+     "top": 33,
+     "roll": 0,
+     "conv": "nothing"
+    }
+   },
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "DET",
+   "holder": "LAC",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "GSW",
+   "holder": "BOS",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "HOU",
+   "holder": "CHA",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "IND",
+   "holder": "CHI",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "LAC",
+   "holder": "CHA",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "LAL",
+   "holder": "WAS",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "MEM",
+   "holder": "BKN",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "MIA",
+   "holder": "DET",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "MIL",
+   "holder": "PHI",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "MIN",
+   "holder": "DEN",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "NOP",
+   "holder": "SAS",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "NYK",
+   "holder": "DET",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "OKC",
+   "holder": "PHI",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "ORL",
+   "holder": "CHA",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "PHI",
+   "holder": "PHI",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "PHX",
+   "holder": "IND",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "POR",
+   "holder": "POR",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "SAC",
+   "holder": "POR",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "SAS",
+   "holder": "SAS",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "TOR",
+   "holder": "TOR",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "UTA",
+   "holder": "SAC",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2028,
+   "r": 2,
+   "orig": "WAS",
+   "holder": "LAL",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "ATL",
+   "holder": "ATL",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "BKN",
+   "holder": "BKN",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "BOS",
+   "holder": "POR",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "CHA",
+   "holder": "CHA",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "CHI",
+   "holder": "CHI",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "CLE",
+   "holder": "PHX",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "DAL",
+   "holder": "HOU",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "DEN",
+   "holder": "OKC",
+   "kind": {
+    "prot": {
+     "top": 5,
+     "roll": 1,
+     "conv": "second"
+    }
+   },
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "DET",
+   "holder": "DET",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "GSW",
+   "holder": "GSW",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "HOU",
+   "holder": "HOU",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "IND",
+   "holder": "LAC",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "LAC",
+   "holder": "LAC",
+   "kind": "pending",
+   "certainFor": [
+    "LAC",
+    "PHI"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "LAL",
+   "holder": "DAL",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "MEM",
+   "holder": "MEM",
+   "kind": "pending",
+   "certainFor": [
+    "MEM"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "MIA",
+   "holder": "MIA",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "MIL",
+   "holder": "POR",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "MIN",
+   "holder": "CHA",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "NOP",
+   "holder": "NOP",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "NYK",
+   "holder": "BKN",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "OKC",
+   "holder": "PHI",
+   "kind": "pending",
+   "certainFor": [
+    "OKC"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "ORL",
+   "holder": "MEM",
+   "kind": "pending",
+   "certainFor": [
+    "ORL"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "PHI",
+   "holder": "PHI",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "PHX",
+   "holder": "BKN",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "POR",
+   "holder": "WAS",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "SAC",
+   "holder": "SAC",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "SAS",
+   "holder": "SAS",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "TOR",
+   "holder": "TOR",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "UTA",
+   "holder": "PHX",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 1,
+   "orig": "WAS",
+   "holder": "WAS",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "ATL",
+   "holder": "CHA",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "BKN",
+   "holder": "BKN",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "BOS",
+   "holder": "OKC",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "CHA",
+   "holder": "CHA",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "CHI",
+   "holder": "CHI",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "CLE",
+   "holder": "ATL",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "DAL",
+   "holder": "BKN",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "DEN",
+   "holder": "CHA",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "DET",
+   "holder": "MEM",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "GSW",
+   "holder": "BKN",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "HOU",
+   "holder": "MEM",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "IND",
+   "holder": "POR",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "LAC",
+   "holder": "SAS",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "LAL",
+   "holder": "MEM",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "MEM",
+   "holder": "BKN",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "MIA",
+   "holder": "OKC",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "MIL",
+   "holder": "DET",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "MIN",
+   "holder": "CHA",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "NOP",
+   "holder": "SAS",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "NYK",
+   "holder": "DET",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "OKC",
+   "holder": "OKC",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "ORL",
+   "holder": "ORL",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "PHI",
+   "holder": "PHI",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "PHX",
+   "holder": "NYK",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "POR",
+   "holder": "MEM",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "SAC",
+   "holder": "NYK",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "SAS",
+   "holder": "SAS",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "TOR",
+   "holder": "TOR",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "UTA",
+   "holder": "UTA",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2029,
+   "r": 2,
+   "orig": "WAS",
+   "holder": "IND",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "ATL",
+   "holder": "ATL",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "BKN",
+   "holder": "BKN",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "BOS",
+   "holder": "BOS",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "CHA",
+   "holder": "CHA",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "CHI",
+   "holder": "CHI",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "CLE",
+   "holder": "CLE",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "DAL",
+   "holder": "SAS",
+   "kind": "pending",
+   "certainFor": [
+    "DAL"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "DEN",
+   "holder": "DEN",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": "DEN"
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "DET",
+   "holder": "DET",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "GSW",
+   "holder": "MEM",
+   "kind": {
+    "prot": {
+     "top": 20,
+     "roll": 0,
+     "conv": "second"
+    }
+   },
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "HOU",
+   "holder": "HOU",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "IND",
+   "holder": "IND",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "LAC",
+   "holder": "LAC",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "LAL",
+   "holder": "UTA",
+   "kind": "pending",
+   "certainFor": [
+    "LAL"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "MEM",
+   "holder": "MEM",
+   "kind": "pending",
+   "certainFor": [
+    "MEM"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "MIA",
+   "holder": "MIL",
+   "kind": "pending",
+   "certainFor": [
+    "MIA"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "MIL",
+   "holder": "POR",
+   "kind": "pending",
+   "certainFor": [
+    "MIL"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "MIN",
+   "holder": "CHA",
+   "kind": "pending",
+   "certainFor": [
+    "MIN"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "NOP",
+   "holder": "NOP",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "NYK",
+   "holder": "NYK",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "OKC",
+   "holder": "OKC",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "ORL",
+   "holder": "MEM",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "PHI",
+   "holder": "PHI",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "PHX",
+   "holder": "MEM",
+   "kind": "pending",
+   "certainFor": [
+    "PHX"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "POR",
+   "holder": "POR",
+   "kind": "pending",
+   "certainFor": [
+    "POR"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "SAC",
+   "holder": "SAC",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "SAS",
+   "holder": "SAS",
+   "kind": "pending",
+   "certainFor": [
+    "SAS"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "TOR",
+   "holder": "TOR",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "UTA",
+   "holder": "UTA",
+   "kind": "pending",
+   "certainFor": [
+    "UTA"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 1,
+   "orig": "WAS",
+   "holder": "WAS",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "ATL",
+   "holder": "OKC",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "BKN",
+   "holder": "BKN",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "BOS",
+   "holder": "BKN",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "CHA",
+   "holder": "BOS",
+   "kind": {
+    "prot": {
+     "top": 55,
+     "roll": 0,
+     "conv": "nothing"
+    }
+   },
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "CHI",
+   "holder": "CHI",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "CLE",
+   "holder": "SAS",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "DAL",
+   "holder": "BKN",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "DEN",
+   "holder": "OKC",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "DET",
+   "holder": "DET",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "GSW",
+   "holder": "GSW",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "HOU",
+   "holder": "OKC",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "IND",
+   "holder": "CHI",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "LAC",
+   "holder": "CHA",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "LAL",
+   "holder": "BKN",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "MEM",
+   "holder": "MIN",
+   "kind": {
+    "prot": {
+     "top": 50,
+     "roll": 0,
+     "conv": "nothing"
+    }
+   },
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "MIA",
+   "holder": "MEM",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "MIL",
+   "holder": "ORL",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "MIN",
+   "holder": "SAC",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "NOP",
+   "holder": "ORL",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "NYK",
+   "holder": "ATL",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "OKC",
+   "holder": "OKC",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "ORL",
+   "holder": "ORL",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "PHI",
+   "holder": "NYK",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "PHX",
+   "holder": "PHI",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "POR",
+   "holder": "WAS",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "SAC",
+   "holder": "SAS",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "SAS",
+   "holder": "SAS",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "TOR",
+   "holder": "LAC",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "UTA",
+   "holder": "UTA",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2030,
+   "r": 2,
+   "orig": "WAS",
+   "holder": "BOS",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "ATL",
+   "holder": "ATL",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "BOS",
+   "holder": "BOS",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "BKN",
+   "holder": "BKN",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "CHA",
+   "holder": "CHA",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "CHI",
+   "holder": "CHI",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "CLE",
+   "holder": "DEN",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "DAL",
+   "holder": "DAL",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "DEN",
+   "holder": "DEN",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "DET",
+   "holder": "DET",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "GSW",
+   "holder": "GSW",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "HOU",
+   "holder": "HOU",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "IND",
+   "holder": "IND",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "LAC",
+   "holder": "LAC",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "LAL",
+   "holder": "UTA",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "MEM",
+   "holder": "MEM",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "MIA",
+   "holder": "MIL",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "MIL",
+   "holder": "MIL",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "MIN",
+   "holder": "SAC",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "NOP",
+   "holder": "NOP",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "NYK",
+   "holder": "BKN",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "OKC",
+   "holder": "OKC",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "ORL",
+   "holder": "ORL",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "PHI",
+   "holder": "BOS",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "PHX",
+   "holder": "MEM",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "POR",
+   "holder": "POR",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "SAC",
+   "holder": "SAS",
+   "kind": "pending",
+   "certainFor": [
+    "SAC"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "SAS",
+   "holder": "SAS",
+   "kind": "pending",
+   "certainFor": [
+    "SAS"
+   ],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "TOR",
+   "holder": "LAC",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "UTA",
+   "holder": "UTA",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 1,
+   "orig": "WAS",
+   "holder": "WAS",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "ATL",
+   "holder": "OKC",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "BOS",
+   "holder": "UTA",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "BKN",
+   "holder": "BKN",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "CHA",
+   "holder": "CHA",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "CHI",
+   "holder": "CHI",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "CLE",
+   "holder": "BOS",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "DAL",
+   "holder": "DET",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "DEN",
+   "holder": "CHI",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "DET",
+   "holder": "OKC",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "GSW",
+   "holder": "DET",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "HOU",
+   "holder": "ATL",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "IND",
+   "holder": "MEM",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "LAC",
+   "holder": "LAC",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "LAL",
+   "holder": "BKN",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "MEM",
+   "holder": "MEM",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "MIA",
+   "holder": "WAS",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "MIL",
+   "holder": "CHA",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "MIN",
+   "holder": "CHI",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "NOP",
+   "holder": "OKC",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "NYK",
+   "holder": "CHI",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "OKC",
+   "holder": "OKC",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "ORL",
+   "holder": "ORL",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "PHI",
+   "holder": "PHI",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "PHX",
+   "holder": "CHA",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "POR",
+   "holder": "POR",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "SAC",
+   "holder": "DEN",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "SAS",
+   "holder": "SAS",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "TOR",
+   "holder": "MEM",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "UTA",
+   "holder": "UTA",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2031,
+   "r": 2,
+   "orig": "WAS",
+   "holder": "LAL",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "ATL",
+   "holder": "ATL",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "BOS",
+   "holder": "BOS",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "BKN",
+   "holder": "BKN",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "CHA",
+   "holder": "CHA",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "CHI",
+   "holder": "CHI",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "CLE",
+   "holder": "CLE",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "DAL",
+   "holder": "DAL",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "DEN",
+   "holder": "BKN",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "DET",
+   "holder": "DET",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "GSW",
+   "holder": "GSW",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "HOU",
+   "holder": "HOU",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "IND",
+   "holder": "IND",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "LAC",
+   "holder": "LAC",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "LAL",
+   "holder": "LAL",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "MEM",
+   "holder": "MEM",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "MIA",
+   "holder": "MIA",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "MIL",
+   "holder": "MIL",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "MIN",
+   "holder": "MIN",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "NOP",
+   "holder": "NOP",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "NYK",
+   "holder": "NYK",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "OKC",
+   "holder": "OKC",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "ORL",
+   "holder": "ORL",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "PHI",
+   "holder": "PHI",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "PHX",
+   "holder": "PHX",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "POR",
+   "holder": "POR",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "SAC",
+   "holder": "SAC",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "SAS",
+   "holder": "SAS",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "TOR",
+   "holder": "TOR",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "UTA",
+   "holder": "UTA",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 1,
+   "orig": "WAS",
+   "holder": "WAS",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "ATL",
+   "holder": "OKC",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "BOS",
+   "holder": "BOS",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "BKN",
+   "holder": "BKN",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "CHA",
+   "holder": "CHA",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "CHI",
+   "holder": "CHI",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "CLE",
+   "holder": "UTA",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "DAL",
+   "holder": "NYK",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "DEN",
+   "holder": "BKN",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "DET",
+   "holder": "DET",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "GSW",
+   "holder": "MEM",
+   "kind": {
+    "prot": {
+     "top": 50,
+     "roll": 0,
+     "conv": "nothing"
+    }
+   },
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "HOU",
+   "holder": "PHX",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "IND",
+   "holder": "IND",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "LAC",
+   "holder": "LAC",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "LAL",
+   "holder": "OKC",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "MEM",
+   "holder": "MEM",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "MIA",
+   "holder": "BKN",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "MIL",
+   "holder": "CHA",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "MIN",
+   "holder": "CHA",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "NOP",
+   "holder": "PHX",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "NYK",
+   "holder": "NYK",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "OKC",
+   "holder": "OKC",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "ORL",
+   "holder": "ORL",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "PHI",
+   "holder": "MEM",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "PHX",
+   "holder": "CHI",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "POR",
+   "holder": "POR",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "SAC",
+   "holder": "DEN",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "SAS",
+   "holder": "SAS",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "TOR",
+   "holder": "BKN",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "UTA",
+   "holder": "MEM",
+   "kind": "pending",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2032,
+   "r": 2,
+   "orig": "WAS",
+   "holder": "LAL",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "ATL",
+   "holder": "ATL",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "BOS",
+   "holder": "BOS",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "BKN",
+   "holder": "BKN",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "CHA",
+   "holder": "CHA",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "CHI",
+   "holder": "CHI",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "CLE",
+   "holder": "CLE",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "DAL",
+   "holder": "DAL",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "DEN",
+   "holder": "DEN",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "DET",
+   "holder": "DET",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "GSW",
+   "holder": "GSW",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "HOU",
+   "holder": "HOU",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "IND",
+   "holder": "IND",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "LAC",
+   "holder": "LAC",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "LAL",
+   "holder": "UTA",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "MEM",
+   "holder": "MEM",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "MIA",
+   "holder": "MIL",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "MIL",
+   "holder": "MIL",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "MIN",
+   "holder": "CHA",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "NOP",
+   "holder": "NOP",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "NYK",
+   "holder": "NYK",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "OKC",
+   "holder": "OKC",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "ORL",
+   "holder": "ORL",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "PHI",
+   "holder": "PHI",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "PHX",
+   "holder": "CHA",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "POR",
+   "holder": "POR",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "SAC",
+   "holder": "SAC",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "SAS",
+   "holder": "SAS",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "TOR",
+   "holder": "LAC",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "UTA",
+   "holder": "UTA",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 1,
+   "orig": "WAS",
+   "holder": "WAS",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "ATL",
+   "holder": "ATL",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "BOS",
+   "holder": "BOS",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "BKN",
+   "holder": "BKN",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "CHA",
+   "holder": "CHA",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "CHI",
+   "holder": "CHI",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "CLE",
+   "holder": "CLE",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "DAL",
+   "holder": "WAS",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "DEN",
+   "holder": "DEN",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "DET",
+   "holder": "DET",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "GSW",
+   "holder": "GSW",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "HOU",
+   "holder": "CHA",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "IND",
+   "holder": "IND",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "LAC",
+   "holder": "LAC",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "LAL",
+   "holder": "LAL",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "MEM",
+   "holder": "MEM",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "MIA",
+   "holder": "MIL",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "MIL",
+   "holder": "MEM",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "MIN",
+   "holder": "CHA",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "NOP",
+   "holder": "PHX",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "NYK",
+   "holder": "NYK",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "OKC",
+   "holder": "MEM",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "ORL",
+   "holder": "ORL",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "PHI",
+   "holder": "PHI",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "PHX",
+   "holder": "NYK",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "POR",
+   "holder": "POR",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "SAC",
+   "holder": "ATL",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "SAS",
+   "holder": "SAS",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "TOR",
+   "holder": "LAC",
+   "kind": "owned",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "UTA",
+   "holder": "UTA",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  },
+  {
+   "y": 2033,
+   "r": 2,
+   "orig": "WAS",
+   "holder": "WAS",
+   "kind": "own",
+   "certainFor": [],
+   "chainOf": null
+  }
+ ],
+ "frozen": [
+  {
+   "team": "BOS",
+   "y": 2032
+  },
+  {
+   "team": "MIN",
+   "y": 2032
+  },
+  {
+   "team": "PHX",
+   "y": 2032
+  },
+  {
+   "team": "CLE",
+   "y": 2033
+  }
+ ],
  "sources": {
   "restrictions": [
    "https://www.hoopsrumors.com/2026/08/players-who-cant-be-traded-until-december-15-10.html (updated 2026-10-20)",
@@ -5899,6 +10420,19 @@
   "repeaters": "https://www.hoopsrumors.com/2026/04/projected-nba-taxpayers-for-2025-26-2.html",
   "tax": "https://www.hoopsrumors.com/2024/11/hoops-rumors-glossary-luxury-tax-penalties-4.html",
   "matching": "https://www.hoopsrumors.com/2024/06/hoops-rumors-glossary-traded-player-exception-5.html",
-  "taxpayer_mle": "https://www.hoopsrumors.com/2026/07/nba-teams-with-hard-caps-for-2026-27.html (July 10: GSW signed De'Anthony Melton, HOU signed Marcus Smart with the taxpayer MLE)"
+  "taxpayer_mle": "https://www.hoopsrumors.com/2026/07/nba-teams-with-hard-caps-for-2026-27.html (July 10: GSW signed De'Anthony Melton, HOU signed Marcus Smart with the taxpayer MLE)",
+  "tpe": {
+   "asOf": "2026-12-04",
+   "source": "https://hoopsrumors.com/2012/02/outstanding-trade-exceptions.html (Hoops Rumors, Outstanding NBA Trade Exceptions)"
+  },
+  "cash": {
+   "limit": 8495000,
+   "source": "https://www.hoopsrumors.com/2026/08/cash-sent-received-in-nba-trades-for-2026-27.html (Hoops Rumors, read 2026-12-09)"
+  },
+  "picks": {
+   "source": "SalarySwish draft pages (salaryswish.com/draft/2027 ... /2033)",
+   "fetched": "2026-12-09"
+  },
+  "frozen": "https://www.hoopsrumors.com/2026/09/nba-frozen-draft-pick-tracker.html (Hoops Rumors, NBA Frozen Draft Pick Tracker)"
  }
 }

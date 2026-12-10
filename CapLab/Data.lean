@@ -447,6 +447,431 @@ def justinChampagnie : Player := { id := 1630551, name := "Justin Champagnie", t
 def anthonyGill : Player := { id := 1630264, name := "Anthony Gill", team := .WAS, salary := 2449421, tradableOn := 20261215, minSalary := true, minContract := true, expiring := true }
 def tristanVukcevic : Player := { id := 1641774, name := "Tristan Vukcevic", team := .WAS, salary := 3000000, expiring := true }
 
+/-- Every future pick, 2027 to 2033, both rounds (SalarySwish draft pages, via the website). Swaps and
+    conditional picks are `pending`: not modelled, not tradable; `certainFor` and `chainOf` carry the
+    website's reading of their terms for the Stepien rule. -/
+def picks : List PickSlot := [
+  ⟨⟨2027, 1, .ATL⟩, .SAS, .owned, [], none⟩,
+  ⟨⟨2027, 1, .BKN⟩, .HOU, .pending, [.BKN], none⟩,
+  ⟨⟨2027, 1, .BOS⟩, .BOS, .own, [], none⟩,
+  ⟨⟨2027, 1, .CHA⟩, .CHA, .own, [], none⟩,
+  ⟨⟨2027, 1, .CHI⟩, .CHI, .own, [], none⟩,
+  ⟨⟨2027, 1, .CLE⟩, .MEM, .pending, [], none⟩,
+  ⟨⟨2027, 1, .DAL⟩, .CHA, (.prot ⟨2, 0, .nothing⟩), [], none⟩,
+  ⟨⟨2027, 1, .DEN⟩, .OKC, (.prot ⟨5, 2, .second⟩), [], none⟩,
+  ⟨⟨2027, 1, .DET⟩, .DET, .own, [], none⟩,
+  ⟨⟨2027, 1, .GSW⟩, .GSW, .own, [], none⟩,
+  ⟨⟨2027, 1, .HOU⟩, .HOU, .pending, [.HOU], none⟩,
+  ⟨⟨2027, 1, .IND⟩, .IND, .own, [], none⟩,
+  ⟨⟨2027, 1, .LAC⟩, .OKC, .pending, [.LAC], none⟩,
+  ⟨⟨2027, 1, .LAL⟩, .MEM, (.prot ⟨4, 0, .second⟩), [], none⟩,
+  ⟨⟨2027, 1, .MEM⟩, .MEM, .own, [], none⟩,
+  ⟨⟨2027, 1, .MIA⟩, .CHA, (.prot ⟨14, 0, .unprotected⟩), [], none⟩,
+  ⟨⟨2027, 1, .MIL⟩, .ATL, .pending, [], none⟩,
+  ⟨⟨2027, 1, .MIN⟩, .UTA, .pending, [], none⟩,
+  ⟨⟨2027, 1, .NOP⟩, .NOP, .pending, [], none⟩,
+  ⟨⟨2027, 1, .NYK⟩, .BKN, .owned, [], none⟩,
+  ⟨⟨2027, 1, .OKC⟩, .OKC, .pending, [.OKC], none⟩,
+  ⟨⟨2027, 1, .ORL⟩, .ORL, .own, [], none⟩,
+  ⟨⟨2027, 1, .PHI⟩, .BKN, (.prot ⟨8, 1, .second⟩), [], none⟩,
+  ⟨⟨2027, 1, .PHX⟩, .HOU, .owned, [], none⟩,
+  ⟨⟨2027, 1, .POR⟩, .POR, .pending, [], none⟩,
+  ⟨⟨2027, 1, .SAC⟩, .SAC, .own, [], none⟩,
+  ⟨⟨2027, 1, .SAS⟩, .OKC, (.prot ⟨16, 0, .second⟩), [], none⟩,
+  ⟨⟨2027, 1, .TOR⟩, .LAC, .pending, [.TOR], none⟩,
+  ⟨⟨2027, 1, .UTA⟩, .PHX, .pending, [], none⟩,
+  ⟨⟨2027, 1, .WAS⟩, .WAS, .own, [], none⟩,
+  ⟨⟨2027, 2, .ATL⟩, .DAL, (.prot ⟨55, 0, .nothing⟩), [], none⟩,
+  ⟨⟨2027, 2, .BKN⟩, .WAS, .pending, [], none⟩,
+  ⟨⟨2027, 2, .BOS⟩, .PHX, .pending, [], none⟩,
+  ⟨⟨2027, 2, .CHA⟩, .SAC, .owned, [], none⟩,
+  ⟨⟨2027, 2, .CHI⟩, .OKC, (.prot ⟨50, 0, .nothing⟩), [], none⟩,
+  ⟨⟨2027, 2, .CLE⟩, .CHI, .owned, [], none⟩,
+  ⟨⟨2027, 2, .DAL⟩, .MIL, .pending, [], none⟩,
+  ⟨⟨2027, 2, .DEN⟩, .UTA, .owned, [], none⟩,
+  ⟨⟨2027, 2, .DET⟩, .DET, .own, [], none⟩,
+  ⟨⟨2027, 2, .GSW⟩, .PHI, .pending, [], none⟩,
+  ⟨⟨2027, 2, .HOU⟩, .OKC, .pending, [], none⟩,
+  ⟨⟨2027, 2, .IND⟩, .NOP, .pending, [], none⟩,
+  ⟨⟨2027, 2, .LAC⟩, .UTA, .owned, [], none⟩,
+  ⟨⟨2027, 2, .LAL⟩, .BKN, .pending, [], none⟩,
+  ⟨⟨2027, 2, .MEM⟩, .CHA, .owned, [], none⟩,
+  ⟨⟨2027, 2, .MIA⟩, .NYK, .pending, [], none⟩,
+  ⟨⟨2027, 2, .MIL⟩, .MIL, .own, [], none⟩,
+  ⟨⟨2027, 2, .MIN⟩, .POR, .owned, [], none⟩,
+  ⟨⟨2027, 2, .NOP⟩, .POR, .pending, [], none⟩,
+  ⟨⟨2027, 2, .NYK⟩, .NYK, .own, [], none⟩,
+  ⟨⟨2027, 2, .OKC⟩, .SAS, .pending, [], none⟩,
+  ⟨⟨2027, 2, .ORL⟩, .CHA, .pending, [], none⟩,
+  ⟨⟨2027, 2, .PHI⟩, .WAS, .pending, [], none⟩,
+  ⟨⟨2027, 2, .PHX⟩, .WAS, .pending, [], none⟩,
+  ⟨⟨2027, 2, .POR⟩, .HOU, .pending, [], none⟩,
+  ⟨⟨2027, 2, .SAC⟩, .SAC, .own, [], none⟩,
+  ⟨⟨2027, 2, .SAS⟩, .MIA, .pending, [], none⟩,
+  ⟨⟨2027, 2, .TOR⟩, .TOR, .own, [], none⟩,
+  ⟨⟨2027, 2, .UTA⟩, .IND, .owned, [], none⟩,
+  ⟨⟨2027, 2, .WAS⟩, .NYK, .owned, [], none⟩,
+  ⟨⟨2028, 1, .ATL⟩, .ATL, .own, [], none⟩,
+  ⟨⟨2028, 1, .BKN⟩, .BKN, .pending, [], none⟩,
+  ⟨⟨2028, 1, .BOS⟩, .SAS, .pending, [.BOS], none⟩,
+  ⟨⟨2028, 1, .CHA⟩, .CHA, .own, [], none⟩,
+  ⟨⟨2028, 1, .CHI⟩, .CHI, .own, [], none⟩,
+  ⟨⟨2028, 1, .CLE⟩, .ATL, .pending, [.CLE], none⟩,
+  ⟨⟨2028, 1, .DAL⟩, .OKC, .pending, [.DAL], none⟩,
+  ⟨⟨2028, 1, .DEN⟩, .DEN, .pending, [], some .DEN⟩,
+  ⟨⟨2028, 1, .DET⟩, .DET, .own, [], none⟩,
+  ⟨⟨2028, 1, .GSW⟩, .GSW, .own, [], none⟩,
+  ⟨⟨2028, 1, .HOU⟩, .HOU, .own, [], none⟩,
+  ⟨⟨2028, 1, .IND⟩, .IND, .own, [], none⟩,
+  ⟨⟨2028, 1, .LAC⟩, .BOS, .pending, [], none⟩,
+  ⟨⟨2028, 1, .LAL⟩, .UTA, .pending, [.LAL], none⟩,
+  ⟨⟨2028, 1, .MEM⟩, .MEM, .own, [], none⟩,
+  ⟨⟨2028, 1, .MIA⟩, .MIA, .pending, [], some .MIA⟩,
+  ⟨⟨2028, 1, .MIL⟩, .WAS, .pending, [.MIL], none⟩,
+  ⟨⟨2028, 1, .MIN⟩, .CHA, .pending, [.MIN], none⟩,
+  ⟨⟨2028, 1, .NOP⟩, .NOP, .own, [], none⟩,
+  ⟨⟨2028, 1, .NYK⟩, .BKN, .pending, [.NYK], none⟩,
+  ⟨⟨2028, 1, .OKC⟩, .OKC, .pending, [.OKC], none⟩,
+  ⟨⟨2028, 1, .ORL⟩, .POR, .owned, [], none⟩,
+  ⟨⟨2028, 1, .PHI⟩, .PHI, .pending, [], none⟩,
+  ⟨⟨2028, 1, .PHX⟩, .WAS, .pending, [.PHX], none⟩,
+  ⟨⟨2028, 1, .POR⟩, .POR, .pending, [], none⟩,
+  ⟨⟨2028, 1, .SAC⟩, .SAC, .own, [], none⟩,
+  ⟨⟨2028, 1, .SAS⟩, .SAS, .pending, [.SAS], none⟩,
+  ⟨⟨2028, 1, .TOR⟩, .TOR, .own, [], none⟩,
+  ⟨⟨2028, 1, .UTA⟩, .UTA, .pending, [.UTA], none⟩,
+  ⟨⟨2028, 1, .WAS⟩, .WAS, .pending, [.WAS], none⟩,
+  ⟨⟨2028, 2, .ATL⟩, .BKN, .owned, [], none⟩,
+  ⟨⟨2028, 2, .BKN⟩, .BKN, .own, [], none⟩,
+  ⟨⟨2028, 2, .BOS⟩, .NYK, (.prot ⟨45, 0, .nothing⟩), [], none⟩,
+  ⟨⟨2028, 2, .CHA⟩, .DET, .pending, [], none⟩,
+  ⟨⟨2028, 2, .CHI⟩, .CHI, .own, [], none⟩,
+  ⟨⟨2028, 2, .CLE⟩, .UTA, .owned, [], none⟩,
+  ⟨⟨2028, 2, .DAL⟩, .LAC, .owned, [], none⟩,
+  ⟨⟨2028, 2, .DEN⟩, .WAS, (.prot ⟨33, 0, .nothing⟩), [], none⟩,
+  ⟨⟨2028, 2, .DET⟩, .LAC, .pending, [], none⟩,
+  ⟨⟨2028, 2, .GSW⟩, .BOS, .pending, [], none⟩,
+  ⟨⟨2028, 2, .HOU⟩, .CHA, .owned, [], none⟩,
+  ⟨⟨2028, 2, .IND⟩, .CHI, .pending, [], none⟩,
+  ⟨⟨2028, 2, .LAC⟩, .CHA, .pending, [], none⟩,
+  ⟨⟨2028, 2, .LAL⟩, .WAS, .pending, [], none⟩,
+  ⟨⟨2028, 2, .MEM⟩, .BKN, .owned, [], none⟩,
+  ⟨⟨2028, 2, .MIA⟩, .DET, .pending, [], none⟩,
+  ⟨⟨2028, 2, .MIL⟩, .PHI, .pending, [], none⟩,
+  ⟨⟨2028, 2, .MIN⟩, .DEN, .owned, [], none⟩,
+  ⟨⟨2028, 2, .NOP⟩, .SAS, .owned, [], none⟩,
+  ⟨⟨2028, 2, .NYK⟩, .DET, .pending, [], none⟩,
+  ⟨⟨2028, 2, .OKC⟩, .PHI, .pending, [], none⟩,
+  ⟨⟨2028, 2, .ORL⟩, .CHA, .owned, [], none⟩,
+  ⟨⟨2028, 2, .PHI⟩, .PHI, .pending, [], none⟩,
+  ⟨⟨2028, 2, .PHX⟩, .IND, .pending, [], none⟩,
+  ⟨⟨2028, 2, .POR⟩, .POR, .pending, [], none⟩,
+  ⟨⟨2028, 2, .SAC⟩, .POR, .owned, [], none⟩,
+  ⟨⟨2028, 2, .SAS⟩, .SAS, .own, [], none⟩,
+  ⟨⟨2028, 2, .TOR⟩, .TOR, .own, [], none⟩,
+  ⟨⟨2028, 2, .UTA⟩, .SAC, .owned, [], none⟩,
+  ⟨⟨2028, 2, .WAS⟩, .LAL, .pending, [], none⟩,
+  ⟨⟨2029, 1, .ATL⟩, .ATL, .own, [], none⟩,
+  ⟨⟨2029, 1, .BKN⟩, .BKN, .own, [], none⟩,
+  ⟨⟨2029, 1, .BOS⟩, .POR, .pending, [], none⟩,
+  ⟨⟨2029, 1, .CHA⟩, .CHA, .own, [], none⟩,
+  ⟨⟨2029, 1, .CHI⟩, .CHI, .own, [], none⟩,
+  ⟨⟨2029, 1, .CLE⟩, .PHX, .pending, [], none⟩,
+  ⟨⟨2029, 1, .DAL⟩, .HOU, .pending, [], none⟩,
+  ⟨⟨2029, 1, .DEN⟩, .OKC, (.prot ⟨5, 1, .second⟩), [], none⟩,
+  ⟨⟨2029, 1, .DET⟩, .DET, .own, [], none⟩,
+  ⟨⟨2029, 1, .GSW⟩, .GSW, .own, [], none⟩,
+  ⟨⟨2029, 1, .HOU⟩, .HOU, .pending, [], none⟩,
+  ⟨⟨2029, 1, .IND⟩, .LAC, .owned, [], none⟩,
+  ⟨⟨2029, 1, .LAC⟩, .LAC, .pending, [.LAC, .PHI], none⟩,
+  ⟨⟨2029, 1, .LAL⟩, .DAL, .owned, [], none⟩,
+  ⟨⟨2029, 1, .MEM⟩, .MEM, .pending, [.MEM], none⟩,
+  ⟨⟨2029, 1, .MIA⟩, .MIA, .own, [], none⟩,
+  ⟨⟨2029, 1, .MIL⟩, .POR, .pending, [], none⟩,
+  ⟨⟨2029, 1, .MIN⟩, .CHA, .pending, [], none⟩,
+  ⟨⟨2029, 1, .NOP⟩, .NOP, .own, [], none⟩,
+  ⟨⟨2029, 1, .NYK⟩, .BKN, .owned, [], none⟩,
+  ⟨⟨2029, 1, .OKC⟩, .PHI, .pending, [.OKC], none⟩,
+  ⟨⟨2029, 1, .ORL⟩, .MEM, .pending, [.ORL], none⟩,
+  ⟨⟨2029, 1, .PHI⟩, .PHI, .pending, [], none⟩,
+  ⟨⟨2029, 1, .PHX⟩, .BKN, .pending, [], none⟩,
+  ⟨⟨2029, 1, .POR⟩, .WAS, .pending, [], none⟩,
+  ⟨⟨2029, 1, .SAC⟩, .SAC, .own, [], none⟩,
+  ⟨⟨2029, 1, .SAS⟩, .SAS, .own, [], none⟩,
+  ⟨⟨2029, 1, .TOR⟩, .TOR, .own, [], none⟩,
+  ⟨⟨2029, 1, .UTA⟩, .PHX, .pending, [], none⟩,
+  ⟨⟨2029, 1, .WAS⟩, .WAS, .own, [], none⟩,
+  ⟨⟨2029, 2, .ATL⟩, .CHA, .pending, [], none⟩,
+  ⟨⟨2029, 2, .BKN⟩, .BKN, .own, [], none⟩,
+  ⟨⟨2029, 2, .BOS⟩, .OKC, .owned, [], none⟩,
+  ⟨⟨2029, 2, .CHA⟩, .CHA, .own, [], none⟩,
+  ⟨⟨2029, 2, .CHI⟩, .CHI, .own, [], none⟩,
+  ⟨⟨2029, 2, .CLE⟩, .ATL, .owned, [], none⟩,
+  ⟨⟨2029, 2, .DAL⟩, .BKN, .owned, [], none⟩,
+  ⟨⟨2029, 2, .DEN⟩, .CHA, .pending, [], none⟩,
+  ⟨⟨2029, 2, .DET⟩, .MEM, .pending, [], none⟩,
+  ⟨⟨2029, 2, .GSW⟩, .BKN, .owned, [], none⟩,
+  ⟨⟨2029, 2, .HOU⟩, .MEM, .owned, [], none⟩,
+  ⟨⟨2029, 2, .IND⟩, .POR, .pending, [], none⟩,
+  ⟨⟨2029, 2, .LAC⟩, .SAS, .owned, [], none⟩,
+  ⟨⟨2029, 2, .LAL⟩, .MEM, .owned, [], none⟩,
+  ⟨⟨2029, 2, .MEM⟩, .BKN, .owned, [], none⟩,
+  ⟨⟨2029, 2, .MIA⟩, .OKC, .pending, [], none⟩,
+  ⟨⟨2029, 2, .MIL⟩, .DET, .pending, [], none⟩,
+  ⟨⟨2029, 2, .MIN⟩, .CHA, .owned, [], none⟩,
+  ⟨⟨2029, 2, .NOP⟩, .SAS, .owned, [], none⟩,
+  ⟨⟨2029, 2, .NYK⟩, .DET, .pending, [], none⟩,
+  ⟨⟨2029, 2, .OKC⟩, .OKC, .own, [], none⟩,
+  ⟨⟨2029, 2, .ORL⟩, .ORL, .pending, [], none⟩,
+  ⟨⟨2029, 2, .PHI⟩, .PHI, .own, [], none⟩,
+  ⟨⟨2029, 2, .PHX⟩, .NYK, .owned, [], none⟩,
+  ⟨⟨2029, 2, .POR⟩, .MEM, .owned, [], none⟩,
+  ⟨⟨2029, 2, .SAC⟩, .NYK, .owned, [], none⟩,
+  ⟨⟨2029, 2, .SAS⟩, .SAS, .own, [], none⟩,
+  ⟨⟨2029, 2, .TOR⟩, .TOR, .own, [], none⟩,
+  ⟨⟨2029, 2, .UTA⟩, .UTA, .own, [], none⟩,
+  ⟨⟨2029, 2, .WAS⟩, .IND, .pending, [], none⟩,
+  ⟨⟨2030, 1, .ATL⟩, .ATL, .own, [], none⟩,
+  ⟨⟨2030, 1, .BKN⟩, .BKN, .own, [], none⟩,
+  ⟨⟨2030, 1, .BOS⟩, .BOS, .own, [], none⟩,
+  ⟨⟨2030, 1, .CHA⟩, .CHA, .own, [], none⟩,
+  ⟨⟨2030, 1, .CHI⟩, .CHI, .own, [], none⟩,
+  ⟨⟨2030, 1, .CLE⟩, .CLE, .own, [], none⟩,
+  ⟨⟨2030, 1, .DAL⟩, .SAS, .pending, [.DAL], none⟩,
+  ⟨⟨2030, 1, .DEN⟩, .DEN, .pending, [], some .DEN⟩,
+  ⟨⟨2030, 1, .DET⟩, .DET, .own, [], none⟩,
+  ⟨⟨2030, 1, .GSW⟩, .MEM, (.prot ⟨20, 0, .second⟩), [], none⟩,
+  ⟨⟨2030, 1, .HOU⟩, .HOU, .own, [], none⟩,
+  ⟨⟨2030, 1, .IND⟩, .IND, .own, [], none⟩,
+  ⟨⟨2030, 1, .LAC⟩, .LAC, .own, [], none⟩,
+  ⟨⟨2030, 1, .LAL⟩, .UTA, .pending, [.LAL], none⟩,
+  ⟨⟨2030, 1, .MEM⟩, .MEM, .pending, [.MEM], none⟩,
+  ⟨⟨2030, 1, .MIA⟩, .MIL, .pending, [.MIA], none⟩,
+  ⟨⟨2030, 1, .MIL⟩, .POR, .pending, [.MIL], none⟩,
+  ⟨⟨2030, 1, .MIN⟩, .CHA, .pending, [.MIN], none⟩,
+  ⟨⟨2030, 1, .NOP⟩, .NOP, .own, [], none⟩,
+  ⟨⟨2030, 1, .NYK⟩, .NYK, .own, [], none⟩,
+  ⟨⟨2030, 1, .OKC⟩, .OKC, .own, [], none⟩,
+  ⟨⟨2030, 1, .ORL⟩, .MEM, .owned, [], none⟩,
+  ⟨⟨2030, 1, .PHI⟩, .PHI, .own, [], none⟩,
+  ⟨⟨2030, 1, .PHX⟩, .MEM, .pending, [.PHX], none⟩,
+  ⟨⟨2030, 1, .POR⟩, .POR, .pending, [.POR], none⟩,
+  ⟨⟨2030, 1, .SAC⟩, .SAC, .own, [], none⟩,
+  ⟨⟨2030, 1, .SAS⟩, .SAS, .pending, [.SAS], none⟩,
+  ⟨⟨2030, 1, .TOR⟩, .TOR, .own, [], none⟩,
+  ⟨⟨2030, 1, .UTA⟩, .UTA, .pending, [.UTA], none⟩,
+  ⟨⟨2030, 1, .WAS⟩, .WAS, .pending, [], none⟩,
+  ⟨⟨2030, 2, .ATL⟩, .OKC, .owned, [], none⟩,
+  ⟨⟨2030, 2, .BKN⟩, .BKN, .own, [], none⟩,
+  ⟨⟨2030, 2, .BOS⟩, .BKN, .owned, [], none⟩,
+  ⟨⟨2030, 2, .CHA⟩, .BOS, (.prot ⟨55, 0, .nothing⟩), [], none⟩,
+  ⟨⟨2030, 2, .CHI⟩, .CHI, .own, [], none⟩,
+  ⟨⟨2030, 2, .CLE⟩, .SAS, .owned, [], none⟩,
+  ⟨⟨2030, 2, .DAL⟩, .BKN, .owned, [], none⟩,
+  ⟨⟨2030, 2, .DEN⟩, .OKC, .pending, [], none⟩,
+  ⟨⟨2030, 2, .DET⟩, .DET, .own, [], none⟩,
+  ⟨⟨2030, 2, .GSW⟩, .GSW, .pending, [], none⟩,
+  ⟨⟨2030, 2, .HOU⟩, .OKC, .pending, [], none⟩,
+  ⟨⟨2030, 2, .IND⟩, .CHI, .pending, [], none⟩,
+  ⟨⟨2030, 2, .LAC⟩, .CHA, .pending, [], none⟩,
+  ⟨⟨2030, 2, .LAL⟩, .BKN, .owned, [], none⟩,
+  ⟨⟨2030, 2, .MEM⟩, .MIN, (.prot ⟨50, 0, .nothing⟩), [], none⟩,
+  ⟨⟨2030, 2, .MIA⟩, .MEM, .pending, [], none⟩,
+  ⟨⟨2030, 2, .MIL⟩, .ORL, .owned, [], none⟩,
+  ⟨⟨2030, 2, .MIN⟩, .SAC, .owned, [], none⟩,
+  ⟨⟨2030, 2, .NOP⟩, .ORL, .pending, [], none⟩,
+  ⟨⟨2030, 2, .NYK⟩, .ATL, .owned, [], none⟩,
+  ⟨⟨2030, 2, .OKC⟩, .OKC, .own, [], none⟩,
+  ⟨⟨2030, 2, .ORL⟩, .ORL, .pending, [], none⟩,
+  ⟨⟨2030, 2, .PHI⟩, .NYK, .owned, [], none⟩,
+  ⟨⟨2030, 2, .PHX⟩, .PHI, .pending, [], none⟩,
+  ⟨⟨2030, 2, .POR⟩, .WAS, .pending, [], none⟩,
+  ⟨⟨2030, 2, .SAC⟩, .SAS, .owned, [], none⟩,
+  ⟨⟨2030, 2, .SAS⟩, .SAS, .own, [], none⟩,
+  ⟨⟨2030, 2, .TOR⟩, .LAC, .owned, [], none⟩,
+  ⟨⟨2030, 2, .UTA⟩, .UTA, .pending, [], none⟩,
+  ⟨⟨2030, 2, .WAS⟩, .BOS, .pending, [], none⟩,
+  ⟨⟨2031, 1, .ATL⟩, .ATL, .own, [], none⟩,
+  ⟨⟨2031, 1, .BOS⟩, .BOS, .own, [], none⟩,
+  ⟨⟨2031, 1, .BKN⟩, .BKN, .own, [], none⟩,
+  ⟨⟨2031, 1, .CHA⟩, .CHA, .own, [], none⟩,
+  ⟨⟨2031, 1, .CHI⟩, .CHI, .own, [], none⟩,
+  ⟨⟨2031, 1, .CLE⟩, .DEN, .owned, [], none⟩,
+  ⟨⟨2031, 1, .DAL⟩, .DAL, .own, [], none⟩,
+  ⟨⟨2031, 1, .DEN⟩, .DEN, .own, [], none⟩,
+  ⟨⟨2031, 1, .DET⟩, .DET, .own, [], none⟩,
+  ⟨⟨2031, 1, .GSW⟩, .GSW, .own, [], none⟩,
+  ⟨⟨2031, 1, .HOU⟩, .HOU, .own, [], none⟩,
+  ⟨⟨2031, 1, .IND⟩, .IND, .own, [], none⟩,
+  ⟨⟨2031, 1, .LAC⟩, .LAC, .own, [], none⟩,
+  ⟨⟨2031, 1, .LAL⟩, .UTA, .owned, [], none⟩,
+  ⟨⟨2031, 1, .MEM⟩, .MEM, .own, [], none⟩,
+  ⟨⟨2031, 1, .MIA⟩, .MIL, .owned, [], none⟩,
+  ⟨⟨2031, 1, .MIL⟩, .MIL, .own, [], none⟩,
+  ⟨⟨2031, 1, .MIN⟩, .SAC, .owned, [], none⟩,
+  ⟨⟨2031, 1, .NOP⟩, .NOP, .own, [], none⟩,
+  ⟨⟨2031, 1, .NYK⟩, .BKN, .owned, [], none⟩,
+  ⟨⟨2031, 1, .OKC⟩, .OKC, .own, [], none⟩,
+  ⟨⟨2031, 1, .ORL⟩, .ORL, .own, [], none⟩,
+  ⟨⟨2031, 1, .PHI⟩, .BOS, .owned, [], none⟩,
+  ⟨⟨2031, 1, .PHX⟩, .MEM, .owned, [], none⟩,
+  ⟨⟨2031, 1, .POR⟩, .POR, .own, [], none⟩,
+  ⟨⟨2031, 1, .SAC⟩, .SAS, .pending, [.SAC], none⟩,
+  ⟨⟨2031, 1, .SAS⟩, .SAS, .pending, [.SAS], none⟩,
+  ⟨⟨2031, 1, .TOR⟩, .LAC, .owned, [], none⟩,
+  ⟨⟨2031, 1, .UTA⟩, .UTA, .own, [], none⟩,
+  ⟨⟨2031, 1, .WAS⟩, .WAS, .own, [], none⟩,
+  ⟨⟨2031, 2, .ATL⟩, .OKC, .pending, [], none⟩,
+  ⟨⟨2031, 2, .BOS⟩, .UTA, .pending, [], none⟩,
+  ⟨⟨2031, 2, .BKN⟩, .BKN, .own, [], none⟩,
+  ⟨⟨2031, 2, .CHA⟩, .CHA, .own, [], none⟩,
+  ⟨⟨2031, 2, .CHI⟩, .CHI, .own, [], none⟩,
+  ⟨⟨2031, 2, .CLE⟩, .BOS, .pending, [], none⟩,
+  ⟨⟨2031, 2, .DAL⟩, .DET, .owned, [], none⟩,
+  ⟨⟨2031, 2, .DEN⟩, .CHI, .owned, [], none⟩,
+  ⟨⟨2031, 2, .DET⟩, .OKC, .owned, [], none⟩,
+  ⟨⟨2031, 2, .GSW⟩, .DET, .pending, [], none⟩,
+  ⟨⟨2031, 2, .HOU⟩, .ATL, .pending, [], none⟩,
+  ⟨⟨2031, 2, .IND⟩, .MEM, .pending, [], none⟩,
+  ⟨⟨2031, 2, .LAC⟩, .LAC, .own, [], none⟩,
+  ⟨⟨2031, 2, .LAL⟩, .BKN, .owned, [], none⟩,
+  ⟨⟨2031, 2, .MEM⟩, .MEM, .own, [], none⟩,
+  ⟨⟨2031, 2, .MIA⟩, .WAS, .pending, [], none⟩,
+  ⟨⟨2031, 2, .MIL⟩, .CHA, .owned, [], none⟩,
+  ⟨⟨2031, 2, .MIN⟩, .CHI, .pending, [], none⟩,
+  ⟨⟨2031, 2, .NOP⟩, .OKC, .pending, [], none⟩,
+  ⟨⟨2031, 2, .NYK⟩, .CHI, .owned, [], none⟩,
+  ⟨⟨2031, 2, .OKC⟩, .OKC, .own, [], none⟩,
+  ⟨⟨2031, 2, .ORL⟩, .ORL, .pending, [], none⟩,
+  ⟨⟨2031, 2, .PHI⟩, .PHI, .own, [], none⟩,
+  ⟨⟨2031, 2, .PHX⟩, .CHA, .owned, [], none⟩,
+  ⟨⟨2031, 2, .POR⟩, .POR, .own, [], none⟩,
+  ⟨⟨2031, 2, .SAC⟩, .DEN, .owned, [], none⟩,
+  ⟨⟨2031, 2, .SAS⟩, .SAS, .own, [], none⟩,
+  ⟨⟨2031, 2, .TOR⟩, .MEM, .owned, [], none⟩,
+  ⟨⟨2031, 2, .UTA⟩, .UTA, .own, [], none⟩,
+  ⟨⟨2031, 2, .WAS⟩, .LAL, .owned, [], none⟩,
+  ⟨⟨2032, 1, .ATL⟩, .ATL, .own, [], none⟩,
+  ⟨⟨2032, 1, .BOS⟩, .BOS, .own, [], none⟩,
+  ⟨⟨2032, 1, .BKN⟩, .BKN, .own, [], none⟩,
+  ⟨⟨2032, 1, .CHA⟩, .CHA, .own, [], none⟩,
+  ⟨⟨2032, 1, .CHI⟩, .CHI, .own, [], none⟩,
+  ⟨⟨2032, 1, .CLE⟩, .CLE, .own, [], none⟩,
+  ⟨⟨2032, 1, .DAL⟩, .DAL, .own, [], none⟩,
+  ⟨⟨2032, 1, .DEN⟩, .BKN, .owned, [], none⟩,
+  ⟨⟨2032, 1, .DET⟩, .DET, .own, [], none⟩,
+  ⟨⟨2032, 1, .GSW⟩, .GSW, .own, [], none⟩,
+  ⟨⟨2032, 1, .HOU⟩, .HOU, .own, [], none⟩,
+  ⟨⟨2032, 1, .IND⟩, .IND, .own, [], none⟩,
+  ⟨⟨2032, 1, .LAC⟩, .LAC, .own, [], none⟩,
+  ⟨⟨2032, 1, .LAL⟩, .LAL, .own, [], none⟩,
+  ⟨⟨2032, 1, .MEM⟩, .MEM, .own, [], none⟩,
+  ⟨⟨2032, 1, .MIA⟩, .MIA, .own, [], none⟩,
+  ⟨⟨2032, 1, .MIL⟩, .MIL, .own, [], none⟩,
+  ⟨⟨2032, 1, .MIN⟩, .MIN, .own, [], none⟩,
+  ⟨⟨2032, 1, .NOP⟩, .NOP, .own, [], none⟩,
+  ⟨⟨2032, 1, .NYK⟩, .NYK, .own, [], none⟩,
+  ⟨⟨2032, 1, .OKC⟩, .OKC, .own, [], none⟩,
+  ⟨⟨2032, 1, .ORL⟩, .ORL, .own, [], none⟩,
+  ⟨⟨2032, 1, .PHI⟩, .PHI, .own, [], none⟩,
+  ⟨⟨2032, 1, .PHX⟩, .PHX, .own, [], none⟩,
+  ⟨⟨2032, 1, .POR⟩, .POR, .own, [], none⟩,
+  ⟨⟨2032, 1, .SAC⟩, .SAC, .own, [], none⟩,
+  ⟨⟨2032, 1, .SAS⟩, .SAS, .own, [], none⟩,
+  ⟨⟨2032, 1, .TOR⟩, .TOR, .own, [], none⟩,
+  ⟨⟨2032, 1, .UTA⟩, .UTA, .own, [], none⟩,
+  ⟨⟨2032, 1, .WAS⟩, .WAS, .own, [], none⟩,
+  ⟨⟨2032, 2, .ATL⟩, .OKC, .pending, [], none⟩,
+  ⟨⟨2032, 2, .BOS⟩, .BOS, .own, [], none⟩,
+  ⟨⟨2032, 2, .BKN⟩, .BKN, .own, [], none⟩,
+  ⟨⟨2032, 2, .CHA⟩, .CHA, .own, [], none⟩,
+  ⟨⟨2032, 2, .CHI⟩, .CHI, .own, [], none⟩,
+  ⟨⟨2032, 2, .CLE⟩, .UTA, .owned, [], none⟩,
+  ⟨⟨2032, 2, .DAL⟩, .NYK, .owned, [], none⟩,
+  ⟨⟨2032, 2, .DEN⟩, .BKN, .owned, [], none⟩,
+  ⟨⟨2032, 2, .DET⟩, .DET, .own, [], none⟩,
+  ⟨⟨2032, 2, .GSW⟩, .MEM, (.prot ⟨50, 0, .nothing⟩), [], none⟩,
+  ⟨⟨2032, 2, .HOU⟩, .PHX, .pending, [], none⟩,
+  ⟨⟨2032, 2, .IND⟩, .IND, .own, [], none⟩,
+  ⟨⟨2032, 2, .LAC⟩, .LAC, .own, [], none⟩,
+  ⟨⟨2032, 2, .LAL⟩, .OKC, .pending, [], none⟩,
+  ⟨⟨2032, 2, .MEM⟩, .MEM, .pending, [], none⟩,
+  ⟨⟨2032, 2, .MIA⟩, .BKN, .owned, [], none⟩,
+  ⟨⟨2032, 2, .MIL⟩, .CHA, .owned, [], none⟩,
+  ⟨⟨2032, 2, .MIN⟩, .CHA, .owned, [], none⟩,
+  ⟨⟨2032, 2, .NOP⟩, .PHX, .pending, [], none⟩,
+  ⟨⟨2032, 2, .NYK⟩, .NYK, .own, [], none⟩,
+  ⟨⟨2032, 2, .OKC⟩, .OKC, .own, [], none⟩,
+  ⟨⟨2032, 2, .ORL⟩, .ORL, .own, [], none⟩,
+  ⟨⟨2032, 2, .PHI⟩, .MEM, .pending, [], none⟩,
+  ⟨⟨2032, 2, .PHX⟩, .CHI, .pending, [], none⟩,
+  ⟨⟨2032, 2, .POR⟩, .POR, .own, [], none⟩,
+  ⟨⟨2032, 2, .SAC⟩, .DEN, .owned, [], none⟩,
+  ⟨⟨2032, 2, .SAS⟩, .SAS, .own, [], none⟩,
+  ⟨⟨2032, 2, .TOR⟩, .BKN, .owned, [], none⟩,
+  ⟨⟨2032, 2, .UTA⟩, .MEM, .pending, [], none⟩,
+  ⟨⟨2032, 2, .WAS⟩, .LAL, .owned, [], none⟩,
+  ⟨⟨2033, 1, .ATL⟩, .ATL, .own, [], none⟩,
+  ⟨⟨2033, 1, .BOS⟩, .BOS, .own, [], none⟩,
+  ⟨⟨2033, 1, .BKN⟩, .BKN, .own, [], none⟩,
+  ⟨⟨2033, 1, .CHA⟩, .CHA, .own, [], none⟩,
+  ⟨⟨2033, 1, .CHI⟩, .CHI, .own, [], none⟩,
+  ⟨⟨2033, 1, .CLE⟩, .CLE, .own, [], none⟩,
+  ⟨⟨2033, 1, .DAL⟩, .DAL, .own, [], none⟩,
+  ⟨⟨2033, 1, .DEN⟩, .DEN, .own, [], none⟩,
+  ⟨⟨2033, 1, .DET⟩, .DET, .own, [], none⟩,
+  ⟨⟨2033, 1, .GSW⟩, .GSW, .own, [], none⟩,
+  ⟨⟨2033, 1, .HOU⟩, .HOU, .own, [], none⟩,
+  ⟨⟨2033, 1, .IND⟩, .IND, .own, [], none⟩,
+  ⟨⟨2033, 1, .LAC⟩, .LAC, .own, [], none⟩,
+  ⟨⟨2033, 1, .LAL⟩, .UTA, .owned, [], none⟩,
+  ⟨⟨2033, 1, .MEM⟩, .MEM, .own, [], none⟩,
+  ⟨⟨2033, 1, .MIA⟩, .MIL, .owned, [], none⟩,
+  ⟨⟨2033, 1, .MIL⟩, .MIL, .own, [], none⟩,
+  ⟨⟨2033, 1, .MIN⟩, .CHA, .owned, [], none⟩,
+  ⟨⟨2033, 1, .NOP⟩, .NOP, .own, [], none⟩,
+  ⟨⟨2033, 1, .NYK⟩, .NYK, .own, [], none⟩,
+  ⟨⟨2033, 1, .OKC⟩, .OKC, .own, [], none⟩,
+  ⟨⟨2033, 1, .ORL⟩, .ORL, .own, [], none⟩,
+  ⟨⟨2033, 1, .PHI⟩, .PHI, .own, [], none⟩,
+  ⟨⟨2033, 1, .PHX⟩, .CHA, .owned, [], none⟩,
+  ⟨⟨2033, 1, .POR⟩, .POR, .own, [], none⟩,
+  ⟨⟨2033, 1, .SAC⟩, .SAC, .own, [], none⟩,
+  ⟨⟨2033, 1, .SAS⟩, .SAS, .own, [], none⟩,
+  ⟨⟨2033, 1, .TOR⟩, .LAC, .owned, [], none⟩,
+  ⟨⟨2033, 1, .UTA⟩, .UTA, .own, [], none⟩,
+  ⟨⟨2033, 1, .WAS⟩, .WAS, .own, [], none⟩,
+  ⟨⟨2033, 2, .ATL⟩, .ATL, .own, [], none⟩,
+  ⟨⟨2033, 2, .BOS⟩, .BOS, .own, [], none⟩,
+  ⟨⟨2033, 2, .BKN⟩, .BKN, .own, [], none⟩,
+  ⟨⟨2033, 2, .CHA⟩, .CHA, .own, [], none⟩,
+  ⟨⟨2033, 2, .CHI⟩, .CHI, .own, [], none⟩,
+  ⟨⟨2033, 2, .CLE⟩, .CLE, .own, [], none⟩,
+  ⟨⟨2033, 2, .DAL⟩, .WAS, .owned, [], none⟩,
+  ⟨⟨2033, 2, .DEN⟩, .DEN, .own, [], none⟩,
+  ⟨⟨2033, 2, .DET⟩, .DET, .own, [], none⟩,
+  ⟨⟨2033, 2, .GSW⟩, .GSW, .own, [], none⟩,
+  ⟨⟨2033, 2, .HOU⟩, .CHA, .owned, [], none⟩,
+  ⟨⟨2033, 2, .IND⟩, .IND, .own, [], none⟩,
+  ⟨⟨2033, 2, .LAC⟩, .LAC, .own, [], none⟩,
+  ⟨⟨2033, 2, .LAL⟩, .LAL, .own, [], none⟩,
+  ⟨⟨2033, 2, .MEM⟩, .MEM, .own, [], none⟩,
+  ⟨⟨2033, 2, .MIA⟩, .MIL, .owned, [], none⟩,
+  ⟨⟨2033, 2, .MIL⟩, .MEM, .owned, [], none⟩,
+  ⟨⟨2033, 2, .MIN⟩, .CHA, .owned, [], none⟩,
+  ⟨⟨2033, 2, .NOP⟩, .PHX, .owned, [], none⟩,
+  ⟨⟨2033, 2, .NYK⟩, .NYK, .own, [], none⟩,
+  ⟨⟨2033, 2, .OKC⟩, .MEM, .owned, [], none⟩,
+  ⟨⟨2033, 2, .ORL⟩, .ORL, .own, [], none⟩,
+  ⟨⟨2033, 2, .PHI⟩, .PHI, .own, [], none⟩,
+  ⟨⟨2033, 2, .PHX⟩, .NYK, .owned, [], none⟩,
+  ⟨⟨2033, 2, .POR⟩, .POR, .own, [], none⟩,
+  ⟨⟨2033, 2, .SAC⟩, .ATL, .owned, [], none⟩,
+  ⟨⟨2033, 2, .SAS⟩, .SAS, .own, [], none⟩,
+  ⟨⟨2033, 2, .TOR⟩, .LAC, .owned, [], none⟩,
+  ⟨⟨2033, 2, .UTA⟩, .UTA, .own, [], none⟩,
+  ⟨⟨2033, 2, .WAS⟩, .WAS, .own, [], none⟩]
+
 /-- Every team's roster. -/
 def roster : Team → List Player
   | .ATL => [jalenJohnson, dysonDaniels, cJMcCollum, luguentzDort, onyekaOkongwu, nickeilAlexanderWalker, jockLandale, coreyKispert, dorianFinneySmith, aaronWiggins, kingstonFlemings, zubyEjiofor, asaNewell, mouhamedGueye, henriVeesaar]
@@ -480,7 +905,9 @@ def roster : Team → List Player
   | .UTA => [jarenJacksonJr, lauriMarkkanen, joshGreen, darrynPeterson, jusufNurkic, aceBailey, keyonteGeorge, joshOkogie, jaxsonHayes, briceSensabaugh, sviMykhailiuk, moBamba, kyleFilipowski, isaiahCollier, camThomas]
   | .WAS => [anthonyDavis, traeYoung, aJDybantsa, alexSarr, bilalCoulibaly, treJohnson, deandreAyton, treMann, khrisMiddleton, bubCarrington, willRiley, kyshawnGeorge, justinChampagnie, anthonyGill, tristanVukcevic]
 
-/-- The books. Apron Team Salary equals Team Salary here: our sources publish only Team Salary. -/
+/-- The books: payrolls (Apron Team Salary counts unlikely incentives), hard caps, existing traded
+    player exceptions (Hoops Rumors, with the hard cap each triggers), cash sent and received so
+    far (Hoops Rumors cash tracker), picks and frozen firsts. -/
 def books : Books where
   roster := roster
   payroll
@@ -638,5 +1065,100 @@ def books : Books where
     | .TOR => false
     | .UTA => false
     | .WAS => false
+  tpe
+    | .ATL => [{ amount := 1357994, expires := 20270111, line := some 209015000, source := "Trae Young (Wizards)" }, { amount := 2349578, expires := 20270201, line := some 209015000, source := "Vit Krejci (Trail Blazers)" }, { amount := 1971962, expires := 20270205, line := some 209015000, source := "Luke Kennard (Lakers)" }, { amount := 2150917, expires := 20270922, source := "Ryan Nembhard (Hornets)" }]
+    | .BOS => [{ amount := 27678571, expires := 20270205, line := some 209015000, source := "Anfernee Simons (Bulls)" }, { amount := 2296274, expires := 20270205, line := some 209015000, source := "Chris Boucher (Jazz)" }, { amount := 2378870, expires := 20270205, line := some 209015000, source := "Josh Minott (Nets)" }, { amount := 2546675, expires := 20270205, line := some 209015000, source := "Xavier Tillman Sr. (Hornets)" }, { amount := 2952348, expires := 20270706, source := "Jaylen Brown (Sixers)" }]
+    | .BKN => []
+    | .CHA => [{ amount := 2296274, expires := 20270204, line := some 209015000, source := "Mason Plumlee (Thunder)" }, { amount := 8200962, expires := 20270204, line := some 209015000, source := "Collin Sexton (Bulls)" }, { amount := 110680, expires := 20270205, line := some 209015000, source := "Tyus Jones (Mavericks)" }, { amount := 40770520, expires := 20270712, source := "LaMelo Ball (Timberwolves)" }, { amount := 4538438, expires := 20270922, source := "Dorian Finney-Smith (Hawks)" }, { amount := 9658536, expires := 20270927, source := "Buddy Hield (Bulls)" }]
+    | .CHI => []
+    | .CLE => [{ amount := 1439674, expires := 20270201, line := some 209015000, source := "De’Andre Hunter (Kings)" }, { amount := 10000000, expires := 20270205, line := some 209015000, source := "Lonzo Ball (Jazz)" }, { amount := 16660836, expires := 20270820, source := "Max Strus (Clippers)" }]
+    | .DAL => [{ amount := 7004114, expires := 20270205, line := some 209015000, source := "Anthony Davis (Wizards)" }, { amount := 2909520, expires := 20270205, line := some 209015000, source := "Jaden Hardy (Wizards)" }, { amount := 2150917, expires := 20270719, source := "Ryan Nembhard (Hawks)" }]
+    | .DEN => [{ amount := 2221677, expires := 20270205, line := some 209015000, source := "Hunter Tyson (Nets)" }, { amount := 10232558, expires := 20270820, line := some 221686000, source := "Peyton Watson (Cavaliers)" }]
+    | .DET => [{ amount := 15000000, expires := 20270708, source := "Isaiah Stewart (Grizzlies)" }, { amount := 5198983, expires := 20270708, source := "Marcus Sasser (Mavericks)" }]
+    | .GSW => [{ amount := 2221677, expires := 20270205, line := some 209015000, source := "Trayce Jackson-Davis (Raptors)" }]
+    | .HOU => [{ amount := 13335000, expires := 20270706, source := "Dorian Finney-Smith (Hornets)" }]
+    | .IND => [{ amount := 1075459, expires := 20270624, source := "Kam Jones (Bulls)" }]
+    | .LAC => [{ amount := 145357, expires := 20270205, line := some 209015000, source := "Chris Paul (Raptors)" }, { amount := 2654880, expires := 20270205, line := some 209015000, source := "Kobe Brown (Pacers)" }, { amount := 1314427, expires := 20270205, line := some 209015000, source := "Ivica Zubac (Pacers)" }, { amount := 339164, expires := 20270708, source := "John Collins (Pistons)" }, { amount := 3168490, expires := 20270914, source := "Kawhi Leonard (Raptors)" }]
+    | .LAL => []
+    | .MEM => [{ amount := 28872920, expires := 20270203, line := some 209015000, source := "Jaren Jackson Jr. (Jazz)" }, { amount := 2163172, expires := 20270629, source := "Ja Morant (Trail Blazers)" }]
+    | .MIA => []
+    | .MIL => [{ amount := 85673, expires := 20270706, source := "Bobby Portis (Heat)" }, { amount := 25456566, expires := 20270706, source := "Giannis Antetokounmpo (Heat)" }]
+    | .MIN => [{ amount := 10774038, expires := 20270203, line := some 209015000, source := "Mike Conley (Bulls)" }, { amount := 6576120, expires := 20270205, line := some 209015000, source := "Rob Dillingham (Bulls)" }, { amount := 2498412, expires := 20270830, source := "Josh Green (Jazz)" }]
+    | .NOP => [{ amount := 4500000, expires := 20270205, line := some 209015000, source := "Jose Alvarado (Knicks)" }, { amount := 7021895, expires := 20270908, source := "Jordan Hawkins (Grizzlies)" }]
+    | .NYK => [{ amount := 100882, expires := 20270205, line := some 209015000, source := "Guerschon Yabusele (Bulls)" }, { amount := 899118, expires := 20270205, line := some 209015000, source := "Dalen Terry (Pelicans)" }]
+    | .OKC => [{ amount := 2449522, expires := 20270204, line := some 209015000, source := "Ousmane Dieng (Hornets)" }, { amount := 5764638, expires := 20270706, source := "Aaron Wiggins (Hawks)" }, { amount := 11323006, expires := 20270706, source := "Isaiah Joe (Pistons)" }, { amount := 17722222, expires := 20270719, source := "Luguentz Dort (Hawks)" }]
+    | .ORL => [{ amount := 7000000, expires := 20270204, line := some 209015000, source := "Tyus Jones (Hornets)" }]
+    | .PHI => [{ amount := 4221360, expires := 20270204, line := some 209015000, source := "Jared McCain (Thunder)" }, { amount := 2296274, expires := 20270205, line := some 209015000, source := "Eric Gordon (Grizzlies)" }, { amount := 2150917, expires := 20270728, source := "Johni Broome (Clippers)" }]
+    | .PHX => [{ amount := 5000000, expires := 20270205, line := some 209015000, source := "Nick Richards (Bulls)" }, { amount := 2048494, expires := 20270205, line := some 209015000, source := "Nigel Hayes-Davis (Bucks)" }, { amount := 3466095, expires := 20271203, source := "Jalen Green (Pelicans)" }]
+    | .POR => [{ amount := 3132000, expires := 20270629, source := "Kris Murray (Grizzlies)" }]
+    | .SAC => [{ amount := 5426400, expires := 20270201, line := some 209015000, source := "Dario Saric (Bulls)" }, { amount := 4923720, expires := 20270630, source := "Devin Carter (Hawks)" }, { amount := 3263400, expires := 20271108, source := "Nique Clifford (Thunder)" }]
+    | .SAS => []
+    | .TOR => [{ amount := 6383525, expires := 20270205, line := some 209015000, source := "Ochai Agbaji (Nets)" }]
+    | .UTA => [{ amount := 2296274, expires := 20270205, line := some 209015000, source := "Jock Landale (Hawks)" }, { amount := 15054411, expires := 20270708, source := "Walker Kessler (Lakers)" }]
+    | .WAS => [{ amount := 6000000, expires := 20270707, source := "Jaden Hardy (Lakers)" }, { amount := 5969250, expires := 20270708, source := "D’Angelo Russell (Grizzlies)" }]
+  cashSent
+    | .ATL => 150000
+    | .BOS => 0
+    | .BKN => 0
+    | .CHA => 2110000
+    | .CHI => 0
+    | .CLE => 7350000
+    | .DAL => 0
+    | .DEN => 0
+    | .DET => 0
+    | .GSW => 0
+    | .HOU => 0
+    | .IND => 0
+    | .LAC => 2100000
+    | .LAL => 0
+    | .MEM => 0
+    | .MIA => 0
+    | .MIL => 0
+    | .MIN => 4000000
+    | .NOP => 0
+    | .NYK => 0
+    | .OKC => 0
+    | .ORL => 0
+    | .PHI => 0
+    | .PHX => 3200000
+    | .POR => 0
+    | .SAC => 0
+    | .SAS => 0
+    | .TOR => 0
+    | .UTA => 0
+    | .WAS => 0
+  cashReceived
+    | .ATL => 0
+    | .BOS => 0
+    | .BKN => 0
+    | .CHA => 4500000
+    | .CHI => 2000000
+    | .CLE => 0
+    | .DAL => 0
+    | .DEN => 0
+    | .DET => 0
+    | .GSW => 0
+    | .HOU => 110000
+    | .IND => 0
+    | .LAC => 0
+    | .LAL => 0
+    | .MEM => 0
+    | .MIA => 0
+    | .MIL => 1100000
+    | .MIN => 0
+    | .NOP => 3200000
+    | .NYK => 0
+    | .OKC => 0
+    | .ORL => 0
+    | .PHI => 1000000
+    | .PHX => 0
+    | .POR => 0
+    | .SAC => 0
+    | .SAS => 0
+    | .TOR => 0
+    | .UTA => 4000000
+    | .WAS => 3000000
+  picks := picks
+  frozen := [(.BOS, 2032), (.MIN, 2032), (.PHX, 2032), (.CLE, 2033)]
 
 end CapLab.Data
