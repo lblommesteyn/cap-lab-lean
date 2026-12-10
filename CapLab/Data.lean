@@ -57,7 +57,7 @@ def dannyWolf : Player := { id := 1642874, name := "Danny Wolf", team := .BKN, s
 def nazReid : Player := { id := 1629675, name := "Naz Reid", team := .CHA, salary := 23275862 }
 def cobyWhite : Player := { id := 1629632, name := "Coby White", team := .CHA, salary := 26811593, tradableOn := 20270115 }
 def graysonAllen : Player := { id := 1628960, name := "Grayson Allen", team := .CHA, salary := 18125000 }
-def brandonMiller : Player := { id := 1641706, name := "Brandon Miller", team := .CHA, salary := 15104626 }
+def brandonMiller : Player := { id := 1641706, name := "Brandon Miller", team := .CHA, salary := 15104626, tradeSalary := 37350771 }
 def dennisSchroder : Player := { id := 203471, name := "Dennis Schröder", team := .CHA, salary := 14809200 }
 def grantWilliams : Player := { id := 1629684, name := "Grant Williams", team := .CHA, salary := 14265750, expiring := true }
 def royceONeale : Player := { id := 1626220, name := "Royce O'Neale", team := .CHA, salary := 10875000, unlikely := 500000 }
@@ -132,7 +132,7 @@ def jalenDuren : Player := { id := 1631105, name := "Jalen Duren", team := .DET,
 def johnCollins : Player := { id := 1628381, name := "John Collins", team := .DET, salary := 17000000, tradableOn := 20261215 }
 def duncanRobinson : Player := { id := 1629130, name := "Duncan Robinson", team := .DET, salary := 15992957 }
 def isaiahJoe : Player := { id := 1630198, name := "Isaiah Joe", team := .DET, salary := 11323006 }
-def ausarThompson : Player := { id := 1641709, name := "Ausar Thompson", team := .DET, salary := 11117925 }
+def ausarThompson : Player := { id := 1641709, name := "Ausar Thompson", team := .DET, salary := 11117925, tradeSalary := 27686321 }
 def ronHolland : Player := { id := 900002, name := "Ron Holland", team := .DET, salary := 9069600 }
 def kevinHuerter : Player := { id := 1628989, name := "Kevin Huerter", team := .DET, salary := 9507042, tradableOn := 20261215 }
 def paulReed : Player := { id := 1630194, name := "Paul Reed", team := .DET, salary := 5602689, expiring := true }
@@ -149,7 +149,7 @@ def kristapsPorzingis : Player := { id := 204001, name := "Kristaps Porziņģis"
 def mosesMoody : Player := { id := 1630541, name := "Moses Moody", team := .GSW, salary := 12500000, unlikely := 500000 }
 def alHorford : Player := { id := 201143, name := "Al Horford", team := .GSW, salary := 6822000, tradableOn := 20261215 }
 def yaxelLendeborg : Player := { id := 1642865, name := "Yaxel Lendeborg", team := .GSW, salary := 6096240 }
-def brandinPodziemski : Player := { id := 1641764, name := "Brandin Podziemski", team := .GSW, salary := 5679459 }
+def brandinPodziemski : Player := { id := 1641764, name := "Brandin Podziemski", team := .GSW, salary := 5679459, tradeSalary := 19279910 }
 def deAnthonyMelton : Player := { id := 1629001, name := "De'Anthony Melton", team := .GSW, salary := 6064000, tradableOn := 20261215 }
 def guiSantos : Player := { id := 1630611, name := "Gui Santos", team := .GSW, salary := 4629630 }
 def charlesBassey : Player := { id := 1629646, name := "Charles Bassey", team := .GSW, salary := 2449421, tradableOn := 20261215, minSalary := true, minContract := true, expiring := true }
@@ -163,7 +163,7 @@ def fredVanVleet : Player := { id := 1627832, name := "Fred VanVleet", team := .
 def jabariSmithJr : Player := { id := 1631095, name := "Jabari Smith Jr.", team := .HOU, salary := 23643411 }
 def tariEason : Player := { id := 1631106, name := "Tari Eason", team := .HOU, salary := 14051724, tradableOn := 20270115 }
 def stevenAdams : Player := { id := 203500, name := "Steven Adams", team := .HOU, salary := 13000000 }
-def amenThompson : Player := { id := 1641708, name := "Amen Thompson", team := .HOU, salary := 12258609 }
+def amenThompson : Player := { id := 1641708, name := "Amen Thompson", team := .HOU, salary := 12258609, tradeSalary := 36709768 }
 def reedSheppard : Player := { id := 1642263, name := "Reed Sheppard", team := .HOU, salary := 11108880 }
 def clintCapela : Player := { id := 203991, name := "Clint Capela", team := .HOU, salary := 7035000 }
 def marcusSmart : Player := { id := 203935, name := "Marcus Smart", team := .HOU, salary := 6064000, tradableOn := 20261215 }
@@ -308,7 +308,7 @@ def shaiGilgeousAlexander : Player := { id := 1628983, name := "Shai Gilgeous-Al
 def isaiahHartenstein : Player := { id := 1628392, name := "Isaiah Hartenstein", team := .OKC, salary := 23148148, tradableOn := 20261215 }
 def alexCaruso : Player := { id := 1627936, name := "Alex Caruso", team := .OKC, salary := 19550160 }
 def jaylinWilliams : Player := { id := 1631119, name := "Jaylin Williams", team := .OKC, salary := 7774648 }
-def casonWallace : Player := { id := 1641717, name := "Cason Wallace", team := .OKC, salary := 7420806 }
+def casonWallace : Player := { id := 1641717, name := "Cason Wallace", team := .OKC, salary := 7420806, tradeSalary := 24403468 }
 def adayMara : Player := { id := 1643530, name := "Aday Mara", team := .OKC, salary := 5791680 }
 def nikolaTopic : Player := { id := 1642260, name := "Nikola Topić", team := .OKC, salary := 5429760, expiring := true }
 def kenrichWilliams : Player := { id := 1629026, name := "Kenrich Williams", team := .OKC, salary := 5000000, tradableOn := 20261215, expiring := true, unlikely := 500000 }
@@ -391,7 +391,7 @@ def dylanCardwell : Player := { id := 1642928, name := "Dylan Cardwell", team :=
 def deAaronFox : Player := { id := 1628368, name := "De'Aaron Fox", team := .SAS, salary := 49488300 }
 def devinVassell : Player := { id := 1630170, name := "Devin Vassell", team := .SAS, salary := 27500000, unlikely := 1700000 }
 def keldonJohnson : Player := { id := 1629640, name := "Keldon Johnson", team := .SAS, salary := 18000000, expiring := true, unlikely := 1000000 }
-def victorWembanyama : Player := { id := 1641705, name := "Victor Wembanyama", team := .SAS, salary := 16868246 }
+def victorWembanyama : Player := { id := 1641705, name := "Victor Wembanyama", team := .SAS, salary := 16868246, tradeSalary := 44861374 }
 def tobiasHarris : Player := { id := 202699, name := "Tobias Harris", team := .SAS, salary := 15044000, tradableOn := 20261215 }
 def julianChampagnie : Player := { id := 1630577, name := "Julian Champagnie", team := .SAS, salary := 15350000 }
 def dylanHarper : Player := { id := 1642844, name := "Dylan Harper", team := .SAS, salary := 12989040 }
@@ -422,7 +422,7 @@ def joshGreen : Player := { id := 1630182, name := "Josh Green", team := .UTA, s
 def darrynPeterson : Player := { id := 1643408, name := "Darryn Peterson", team := .UTA, salary := 13195320 }
 def jusufNurkic : Player := { id := 203994, name := "Jusuf Nurkić", team := .UTA, salary := 11458333, tradableOn := 20261215 }
 def aceBailey : Player := { id := 1642846, name := "Ace Bailey", team := .UTA, salary := 9523080 }
-def keyonteGeorge : Player := { id := 1641718, name := "Keyonte George", team := .UTA, salary := 6563925 }
+def keyonteGeorge : Player := { id := 1641718, name := "Keyonte George", team := .UTA, salary := 6563925, tradeSalary := 27002064 }
 def joshOkogie : Player := { id := 1629006, name := "Josh Okogie", team := .UTA, salary := 6000000, tradableOn := 20261215 }
 def jaxsonHayes : Player := { id := 1629637, name := "Jaxson Hayes", team := .UTA, salary := 6000000, tradableOn := 20261215 }
 def briceSensabaugh : Player := { id := 1641729, name := "Brice Sensabaugh", team := .UTA, salary := 4862237, expiring := true }

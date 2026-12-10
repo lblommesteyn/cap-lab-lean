@@ -36,7 +36,7 @@ for (const t of TEAMS) for (const p of R[t]) {
   const r = RULES.restrict[t + "|" + p.player];
   players.push({ id: p.id || synth++, ident: ident(p.player, t), name: p.player, team: t, salary: Math.round(p.salary),
     tradableOn: r && r.kind === "ban" ? ymd(r.until) : 0, aloneUntil: r && r.kind === "noagg" ? ymd(r.until) : 0,
-    min: !!p.min, ms: !!(p.ms || p.min), expiring: !!(p.yrs && p.yrs.length === 1), ui: Math.round(p.ui || 0), ref: { ...p } });
+    min: !!p.min, ms: !!(p.ms || p.min), expiring: !!(p.yrs && p.yrs.length === 1), ui: Math.round(p.ui || 0), ts: E.tradeSalaryIn(p) !== p.salary ? Math.round(E.tradeSalaryIn(p)) : 0, ref: { ...p } });
 }
 if (new Set(players.map((p) => p.id)).size !== players.length) throw new Error("duplicate player ids");
 const books = Object.fromEntries(TEAMS.map((t) => [t, { payroll: Math.round(E.teamSalary(t)), apronPayroll: Math.round(E.apronSalary(t)),
@@ -60,7 +60,7 @@ def today : Nat := ${ymd(TODAY)}
 
 `;
 for (const p of players)
-  lean += `def ${p.ident} : Player := { id := ${p.id}, name := ${q(p.name)}, team := .${p.team}, salary := ${p.salary}${p.tradableOn ? `, tradableOn := ${p.tradableOn}` : ""}${p.aloneUntil ? `, aloneUntil := ${p.aloneUntil}` : ""}${p.ms ? ", minSalary := true" : ""}${p.min ? ", minContract := true" : ""}${p.expiring ? ", expiring := true" : ""}${p.ui ? `, unlikely := ${p.ui}` : ""} }\n`;
+  lean += `def ${p.ident} : Player := { id := ${p.id}, name := ${q(p.name)}, team := .${p.team}, salary := ${p.salary}${p.tradableOn ? `, tradableOn := ${p.tradableOn}` : ""}${p.aloneUntil ? `, aloneUntil := ${p.aloneUntil}` : ""}${p.ms ? ", minSalary := true" : ""}${p.min ? ", minContract := true" : ""}${p.expiring ? ", expiring := true" : ""}${p.ui ? `, unlikely := ${p.ui}` : ""}${p.ts ? `, tradeSalary := ${p.ts}` : ""} }\n`;
 lean += `\n/-- Every team's roster. -/\ndef roster : Team → List Player\n${TEAMS.map((t) => `  | .${t} => [${players.filter((p) => p.team === t).map((p) => p.ident).join(", ")}]`).join("\n")}
 
 /-- The books. Apron Team Salary equals Team Salary here: our sources publish only Team Salary. -/

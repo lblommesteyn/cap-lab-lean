@@ -159,16 +159,19 @@ theorem jokic_suitors_over_apron :
     [Team.DEN, .GSW, .MIN, .NYK, .OKC, .ORL, .PHX].all (fun t => decide (season2026.apron1 < books.payroll t)) = true := by
   decide
 
-/-- Exactly seven teams have no legal two-team trade for Jokić with up to four players:
-    the Cavaliers, Warriors, Timberwolves, Knicks, Thunder, Magic and Suns.
+/-- Exactly eight teams have no legal two-team trade for Jokić with up to four players:
+    the Cavaliers, Warriors, Rockets, Timberwolves, Knicks, Thunder, Magic and Suns. (Houston
+    joined once the poison pill was enforced: every Houston package that matches his salary
+    includes a player on a rookie scale extension, whom Denver, over the apron at 100%, would
+    have to count at his averaged salary.)
 
     This searches every package (about 1,940 per team) and, for each, every way of
     splitting the salary matching into groups, so it is checked by compiled
     evaluation (`native_decide`), which also trusts Lean's compiler. Everything else in
     this repo is checked by Lean's kernel. -/
-theorem seven_teams_cannot_trade_for_jokic :
+theorem eight_teams_cannot_trade_for_jokic :
     (allTeams.filter fun a => a != .DEN && !anyDeal a nikolaJokic 4) =
-      [.CLE, .GSW, .MIN, .NYK, .OKC, .ORL, .PHX] := by
+      [.CLE, .GSW, .HOU, .MIN, .NYK, .OKC, .ORL, .PHX] := by
   native_decide
 
 end CapLab

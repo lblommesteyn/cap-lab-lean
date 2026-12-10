@@ -300,10 +300,90 @@ theorem apply_respects_hard_cap {S : Season} {B : Books} {today : Nat} {t : Trad
   simp only [Side.hardCapOK, side, hc] at hok
   simpa [side, Side.afterApron] using of_decide_eq_true hok
 
-/-- A sequence of trades, each on its own date, each legal on the books the earlier ones left. -/
+/-! ### Hard caps a trade triggers (2(e)), carried forward
+
+A plan's groups set what it triggers: a group that combines two or more salaries hard-caps the team
+at the second apron; a group that takes back more than 100% + $250K (the expanded exception)
+hard-caps it at the first apron. When several plans work, the team uses the mildest one (as the
+website does). Cap room triggers nothing. Within the trade itself these caps already hold
+(aggregation needs the team under the second apron after it, the expanded exception under the
+first), so what matters is carrying them into later trades. -/
+
+/-- 0 = no hard cap, 1 = second apron, 2 = first apron (stricter). -/
+def planSeverity (outs : List Out) (ins : List In) (G : Nat) (og ig : List Nat) : Nat :=
+  (List.range G).foldl (fun acc g =>
+    let O := members outs og g
+    let I := members ins ig g
+    if I.isEmpty then acc
+    else max acc (if decide ((O.map (·.salary)).sum + 250000 < (I.map (·.salary)).sum) then 2
+                  else if decide (2 ≤ O.length) then 1 else 0)) 0
+
+/-- The mildest trigger over every valid plan (3 = no valid plan). -/
+def mildestTrigger (r : MatchRules) (outs : List Out) (ins : List In) : Nat :=
+  let G := groupCount outs ins
+  ((labelings outs.length (G + 1)).flatMap fun og =>
+    (labelings ins.length (G + 1)).filterMap fun ig =>
+      if planOK r outs ins G og ig then some (planSeverity outs ins G og ig) else none).foldl min 3
+
+def sideTrigger (S : Season) (s : Side) : Nat :=
+  if s.absorbs S then 0 else
+    let m := mildestTrigger (s.rules3 S) s.outs s.ins
+    if m = 3 then 0 else m
+
+/-- A team's hard cap after a trade: the stricter of the one it had and the one it triggered. -/
+def capAfter (S : Season) (had : Option Nat) (sev : Nat) : Option Nat :=
+  let new := if sev = 2 then some S.apron1 else if sev = 1 then some S.apron2 else none
+  match had, new with
+  | some a, some b => some (min a b)
+  | some a, none => some a
+  | none, n => n
+
+/-- `Books.apply` plus the hard caps the trade triggers, for every team in it. -/
+def Books.step (S : Season) (B : Books) (today : Nat) (t : Trade) : Books :=
+  { B.apply today t with
+    hardCap := fun tm => if (teams t).contains tm then capAfter S (B.hardCap tm) (sideTrigger S (side S B today t tm)) else B.hardCap tm }
+
+theorem capAfter_some (S : Season) (line sev : Nat) :
+    ∃ l', capAfter S (some line) sev = some l' ∧ l' ≤ line := by
+  unfold capAfter
+  by_cases h2 : sev = 2
+  · exact ⟨min line S.apron1, by simp [h2], Nat.min_le_left _ _⟩
+  · by_cases h1 : sev = 1
+    · exact ⟨min line S.apron2, by simp [h1], Nat.min_le_left _ _⟩
+    · exact ⟨line, by simp [h1, h2], Nat.le_refl _⟩
+
+/-- A hard cap is never loosened by a trade: whatever a team had, it still has, or a stricter one. -/
+theorem step_keeps_hard_cap (S : Season) (B : Books) (today : Nat) (t : Trade) (tm : Team) (line : Nat)
+    (h : B.hardCap tm = some line) : ∃ l', (B.step S today t).hardCap tm = some l' ∧ l' ≤ line := by
+  simp only [Books.step]
+  split
+  · rw [h]; exact capAfter_some S line _
+  · exact ⟨line, h, Nat.le_refl _⟩
+
+/-- A sequence of trades, each legal on the books the earlier ones left (hard caps they
+    triggered included), in date order: each trade is on or after the one before it. -/
 def legalSeq (S : Season) : Books → List (Nat × Trade) → Bool
   | _, [] => true
-  | B, (d, t) :: rest => legal S B d t && legalSeq S (B.apply d t) rest
+  | B, [(d, t)] => legal S B d t
+  | B, (d, t) :: (d', t') :: rest => legal S B d t && decide (d ≤ d') && legalSeq S (B.step S d t) ((d', t') :: rest)
+
+/-- Each date is on or after the one before it. -/
+def datesInOrder : List Nat → Bool
+  | a :: b :: rest => decide (a ≤ b) && datesInOrder (b :: rest)
+  | _ => true
+
+/-- A legal sequence is in date order. -/
+theorem legalSeq_ordered (S : Season) : ∀ (B : Books) (l : List (Nat × Trade)),
+    legalSeq S B l = true → datesInOrder (l.map Prod.fst) = true
+  | _, [] => fun _ => rfl
+  | _, [_] => fun _ => rfl
+  | B, (d, t) :: (d', t') :: rest => fun h => by
+    simp only [legalSeq, Bool.and_eq_true, decide_eq_true_eq] at h
+    obtain ⟨⟨_, hd⟩, hr⟩ := h
+    have := legalSeq_ordered S (B.step S d t) ((d', t') :: rest) hr
+    simp only [List.map_cons] at this ⊢
+    simp only [datesInOrder, Bool.and_eq_true, decide_eq_true_eq]
+    exact ⟨hd, this⟩
 
 /-- Dallas sends Kyrie Irving to Atlanta for CJ McCollum and Lu Dort. -/
 def dallasGetsPair : Trade := [⟨kyrieIrving, .ATL⟩, ⟨cJMcCollum, .DAL⟩, ⟨luguentzDort, .DAL⟩]
@@ -330,6 +410,24 @@ theorem dallas_cannot_flip_next_day :
 theorem dallas_can_flip_after_two_months :
     legalSeq season2026 books [(today, dallasGetsPair),
       (20270209, pairToClippers (books.apply today dallasGetsPair))] = true := by
+  decide +kernel
+
+/-- A sequence out of date order is rejected, even when each trade is legal on its own. -/
+theorem dallas_out_of_order_rejected :
+    legalSeq season2026 books [(today + 1, dallasGetsPair),
+      (today, pairToClippers (books.apply (today + 1) dallasGetsPair))] = false := by
+  decide +kernel
+
+/-- Denver's five-salary deal combines salaries, so Denver is hard-capped at the second apron
+    from then on (2(e)); later trades are checked against it. -/
+theorem denver_hard_capped_after_combining :
+    (books.step season2026 today denverGetsUnder).hardCap .DEN = some season2026.apron2 := by
+  decide +kernel
+
+/-- The Brooklyn split takes back more than 100% + $250K in one group (Brown for Dort), the
+    expanded exception, so Brooklyn is hard-capped at the first apron from then on. -/
+theorem brooklyn_hard_capped_after_split :
+    (books.step season2026 today brooklynSplit).hardCap .BKN = some season2026.apron1 := by
   decide +kernel
 
 end CapLab

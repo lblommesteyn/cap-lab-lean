@@ -12,13 +12,80 @@ open CapLab
 def rules (k : Nat) (aggBan noagg minRule : Bool) : MatchRules :=
   { allow := fun o => if k = 0 then tiered o 9096000 else if k = 1 then o else o + 250000, aggBan, noagg, minRule }
 
-example : matchable (rules 0 true true false) [⟨"", 12000000, 0, true, false⟩, ⟨"", 4000000, 0, true, false⟩] [⟨9000000, false⟩, ⟨20946967, false⟩] = false := by decide
-example : matchable (rules 0 true false false) [] [⟨3000000, true⟩, ⟨9000000, false⟩, ⟨9000000, true⟩] = false := by decide
-example : matchable (rules 1 false false false) [⟨"", 18000000, 0, true, true⟩, ⟨"", 10000000, 0, false, false⟩, ⟨"", 4000000, 0, true, true⟩] [⟨31896180, false⟩] = true := by decide
-example : matchable (rules 0 false true false) [⟨"", 19000000, 0, false, true⟩, ⟨"", 3357763, 0, false, false⟩, ⟨"", 2000000, 0, false, true⟩] [] = true := by decide
-example : matchable (rules 2 false true false) [⟨"", 12000000, 0, false, false⟩, ⟨"", 2357763, 0, false, false⟩, ⟨"", 19000000, 0, false, false⟩] [⟨12250000, false⟩] = true := by decide
-example : matchable (rules 2 false true false) [⟨"", 11000000, 0, false, false⟩, ⟨"", 19000000, 0, false, false⟩, ⟨"", 5000000, 0, true, false⟩] [⟨35250000, false⟩] = false := by decide
-example : matchable (rules 1 true true false) [⟨"", 2357763, 0, false, true⟩] [⟨1, true⟩, ⟨3000000, false⟩, ⟨1, false⟩] = false := by decide
+example : matchable (rules 2 false false false) [] [] = true := by decide
+example : matchable (rules 0 false true false) [⟨"", 12000000, 0, false, false⟩, ⟨"", 19000000, 0, false, false⟩, ⟨"", 18000000, 0, false, true⟩] [⟨61500000, false⟩, ⟨15000000, false⟩, ⟨40096000, true⟩] = false := by decide
+example : matchable (rules 0 false false false) [] [⟨9000000, false⟩, ⟨3000000, false⟩, ⟨15000000, true⟩] = false := by decide
+example : matchable (rules 0 true false false) [⟨"", 4000000, 0, false, true⟩, ⟨"", 20000000, 0, true, false⟩, ⟨"", 6000000, 0, false, true⟩] [] = true := by decide
+example : matchable (rules 1 false true false) [⟨"", 2000000, 0, false, true⟩] [⟨2000001, true⟩] = true := by decide
+example : matchable (rules 1 false true false) [] [] = true := by decide
+example : matchable (rules 2 true false false) [] [⟨3000000, true⟩] = true := by decide
+example : matchable (rules 2 false false true) [⟨"", 10000000, 0, false, true⟩, ⟨"", 10000000, 0, false, true⟩, ⟨"", 7000000, 0, false, false⟩] [⟨15000000, false⟩, ⟨3000000, false⟩, ⟨9962210, false⟩] = false := by decide
+example : matchable (rules 2 false false false) [] [] = true := by decide
+example : matchable (rules 0 true false false) [⟨"", 2357763, 0, false, false⟩, ⟨"", 5000000, 0, false, false⟩, ⟨"", 10000000, 0, false, false⟩] [] = true := by decide
+example : matchable (rules 1 false false false) [⟨"", 20000000, 0, false, false⟩, ⟨"", 11000000, 0, false, true⟩] [⟨15000000, false⟩] = true := by decide
+example : matchable (rules 1 false false true) [⟨"", 5000000, 0, false, false⟩] [⟨4556968, false⟩, ⟨3176637, false⟩, ⟨3306548, true⟩] = false := by decide
+example : matchable (rules 2 false false true) [⟨"", 20000000, 0, true, false⟩] [] = true := by decide
+example : matchable (rules 0 false false false) [⟨"", 1357763, 0, false, false⟩, ⟨"", 6000000, 0, true, false⟩] [⟨1357763, false⟩] = true := by decide
+example : matchable (rules 2 false false false) [⟨"", 20000000, 0, false, false⟩] [⟨3000000, false⟩, ⟨9000000, false⟩] = true := by decide
+example : matchable (rules 2 true true true) [⟨"", 19000000, 0, false, true⟩, ⟨"", 11000000, 0, false, false⟩, ⟨"", 6000000, 0, false, false⟩] [⟨36250000, true⟩, ⟨9000000, false⟩, ⟨29186145, false⟩] = false := by decide
+example : matchable (rules 0 true false true) [] [] = true := by decide
+example : matchable (rules 0 false false true) [⟨"", 10000000, 0, false, true⟩, ⟨"", 1357763, 0, false, false⟩, ⟨"", 18000000, 0, false, false⟩] [⟨35624791, true⟩, ⟨1357763, false⟩, ⟨18526193, true⟩] = true := by decide
+example : matchable (rules 0 true false false) [⟨"", 5000000, 0, true, false⟩] [⟨1357763, false⟩, ⟨10250001, false⟩] = false := by decide
+example : matchable (rules 0 false false true) [⟨"", 19000000, 0, true, false⟩, ⟨"", 20000000, 0, false, false⟩] [⟨49000000, false⟩, ⟨46377971, false⟩] = false := by decide
+example : matchable (rules 1 false true true) [⟨"", 11000000, 0, false, true⟩, ⟨"", 18000000, 0, false, false⟩] [] = true := by decide
+example : matchable (rules 1 false true true) [] [⟨15000000, true⟩, ⟨9000000, false⟩, ⟨15000000, false⟩] = false := by decide
+example : matchable (rules 2 true true false) [] [⟨15000000, false⟩, ⟨1357763, true⟩] = false := by decide
+example : matchable (rules 2 false true true) [⟨"", 19000000, 0, false, true⟩, ⟨"", 11000000, 0, false, false⟩, ⟨"", 11000000, 0, true, false⟩] [] = true := by decide
+example : matchable (rules 1 true true true) [⟨"", 11000000, 0, false, false⟩, ⟨"", 4000000, 0, false, true⟩] [⟨1357763, false⟩, ⟨11000000, false⟩] = true := by decide
+example : matchable (rules 2 false true false) [⟨"", 20000000, 0, false, false⟩] [⟨19635514, true⟩, ⟨20250000, false⟩, ⟨17863788, false⟩] = false := by decide
+example : matchable (rules 2 false true false) [⟨"", 7000000, 0, false, false⟩, ⟨"", 12000000, 0, false, true⟩] [⟨7250000, false⟩, ⟨9000000, true⟩] = true := by decide
+example : matchable (rules 2 false false true) [⟨"", 11000000, 0, false, false⟩, ⟨"", 7000000, 0, false, true⟩, ⟨"", 2000000, 0, false, false⟩] [⟨20250000, false⟩, ⟨9000000, false⟩, ⟨15000000, false⟩] = false := by decide
+example : matchable (rules 2 false false true) [] [⟨1357763, false⟩] = false := by decide
+example : matchable (rules 2 false true true) [⟨"", 4000000, 0, false, false⟩] [] = true := by decide
+example : matchable (rules 2 false false false) [⟨"", 1357763, 0, false, false⟩] [⟨1607764, false⟩, ⟨1607763, false⟩, ⟨1357763, false⟩] = false := by decide
+example : matchable (rules 2 false false true) [] [⟨3000000, false⟩, ⟨15000000, false⟩, ⟨3000000, false⟩] = false := by decide
+example : matchable (rules 2 false true true) [] [] = true := by decide
+example : matchable (rules 0 true true true) [⟨"", 20000000, 0, false, false⟩, ⟨"", 3357763, 0, false, false⟩] [⟨27788282, false⟩, ⟨26389360, false⟩] = false := by decide
+example : matchable (rules 1 false true true) [] [⟨15000000, false⟩, ⟨1357763, false⟩, ⟨1357763, true⟩] = false := by decide
+example : matchable (rules 0 true true true) [⟨"", 2000000, 0, false, false⟩, ⟨"", 7000000, 0, false, false⟩] [⟨4250000, false⟩] = true := by decide
+example : matchable (rules 1 false true true) [⟨"", 6000000, 0, true, true⟩, ⟨"", 5000000, 0, false, true⟩, ⟨"", 18000000, 0, false, false⟩] [⟨1357763, false⟩] = true := by decide
+example : matchable (rules 0 true true true) [⟨"", 18000000, 0, true, false⟩] [] = true := by decide
+example : matchable (rules 2 true false true) [⟨"", 20000000, 0, false, false⟩, ⟨"", 4000000, 0, false, true⟩] [⟨20250000, false⟩, ⟨18130469, false⟩, ⟨22411064, true⟩] = false := by decide
+example : matchable (rules 1 false true true) [] [⟨15000000, false⟩] = false := by decide
+example : matchable (rules 2 true true true) [] [] = true := by decide
+example : matchable (rules 2 true true false) [⟨"", 12000000, 0, false, false⟩] [⟨12084177, false⟩, ⟨9361578, false⟩, ⟨10588804, false⟩] = false := by decide
+example : matchable (rules 1 true true true) [⟨"", 10000000, 0, false, false⟩] [⟨10000000, false⟩] = true := by decide
+example : matchable (rules 0 false false true) [⟨"", 7000000, 0, true, false⟩, ⟨"", 5000000, 0, false, false⟩] [] = true := by decide
+example : matchable (rules 1 true true false) [⟨"", 20000000, 0, false, false⟩, ⟨"", 1357763, 0, false, true⟩] [] = true := by decide
+example : matchable (rules 0 false true false) [⟨"", 2357763, 0, false, false⟩, ⟨"", 19000000, 0, true, false⟩, ⟨"", 20000000, 0, true, false⟩] [] = true := by decide
+example : matchable (rules 2 false false true) [] [⟨15000000, true⟩, ⟨3000000, false⟩] = false := by decide
+example : matchable (rules 2 false false false) [] [] = true := by decide
+example : matchable (rules 1 false false false) [⟨"", 3357763, 0, false, false⟩, ⟨"", 2357763, 0, true, true⟩] [⟨3000000, false⟩] = true := by decide
+example : matchable (rules 2 false false true) [⟨"", 12000000, 0, false, false⟩, ⟨"", 19000000, 0, false, false⟩, ⟨"", 1357763, 0, false, true⟩] [⟨10018280, false⟩, ⟨30191241, false⟩, ⟨31250000, false⟩] = false := by decide
+example : matchable (rules 1 true true true) [⟨"", 2000000, 0, false, false⟩, ⟨"", 1357763, 0, false, false⟩] [] = true := by decide
+example : matchable (rules 2 false true true) [⟨"", 2357763, 0, true, false⟩] [⟨2607763, false⟩, ⟨1626781, false⟩] = false := by decide
+example : matchable (rules 2 true true false) [] [] = true := by decide
+example : matchable (rules 0 false false true) [⟨"", 11000000, 0, false, true⟩, ⟨"", 1357763, 0, false, false⟩] [⟨1357763, false⟩, ⟨9000000, true⟩, ⟨18308667, false⟩] = true := by decide
+example : matchable (rules 0 false true false) [⟨"", 7000000, 0, false, false⟩, ⟨"", 3000000, 0, false, false⟩] [⟨16170896, false⟩] = true := by decide
+example : matchable (rules 0 true false false) [⟨"", 4000000, 0, false, false⟩, ⟨"", 19000000, 0, true, false⟩, ⟨"", 3000000, 0, false, false⟩] [⟨1357763, false⟩] = true := by decide
+example : matchable (rules 1 false false true) [⟨"", 2357763, 0, false, false⟩] [⟨2357764, false⟩] = false := by decide
+example : matchable (rules 0 true false false) [] [⟨1357763, false⟩, ⟨9000000, true⟩, ⟨15000000, false⟩] = false := by decide
+example : matchable (rules 0 false false true) [⟨"", 3000000, 0, true, false⟩] [⟨6250001, false⟩, ⟨15000000, false⟩, ⟨3000000, false⟩] = false := by decide
+example : matchable (rules 2 false false true) [⟨"", 2000000, 0, false, false⟩, ⟨"", 5000000, 0, false, true⟩, ⟨"", 19000000, 0, false, false⟩] [] = true := by decide
+example : matchable (rules 1 true false true) [⟨"", 20000000, 0, false, false⟩, ⟨"", 2357763, 0, true, false⟩, ⟨"", 18000000, 0, false, false⟩] [] = true := by decide
+example : matchable (rules 0 true false true) [⟨"", 3000000, 0, true, true⟩, ⟨"", 18000000, 0, false, false⟩] [⟨9000000, false⟩, ⟨15000000, false⟩] = true := by decide
+example : matchable (rules 0 true false true) [⟨"", 1357763, 0, false, false⟩, ⟨"", 2357763, 0, false, false⟩, ⟨"", 10000000, 0, false, true⟩] [⟨1357763, false⟩, ⟨7681053, false⟩] = true := by decide
+example : matchable (rules 0 false false false) [] [⟨9000000, false⟩, ⟨1357763, false⟩] = false := by decide
+example : matchable (rules 0 false true false) [⟨"", 4000000, 0, false, true⟩, ⟨"", 2357763, 0, false, false⟩] [⟨11563794, false⟩, ⟨10719759, false⟩] = false := by decide
+example : matchable (rules 0 false true true) [⟨"", 2000000, 0, false, true⟩, ⟨"", 10000000, 0, false, false⟩, ⟨"", 12000000, 0, false, false⟩] [⟨4220725, true⟩, ⟨9000000, false⟩] = true := by decide
+example : matchable (rules 0 false true false) [] [⟨3000000, false⟩, ⟨15000000, false⟩] = false := by decide
+example : matchable (rules 2 true false false) [] [] = true := by decide
+example : matchable (rules 0 true true false) [] [⟨15000000, false⟩, ⟨1357763, false⟩] = false := by decide
+example : matchable (rules 0 false false true) [] [⟨1357763, false⟩, ⟨3000000, false⟩, ⟨1357763, true⟩] = false := by decide
+example : matchable (rules 1 false true true) [⟨"", 2000000, 0, false, true⟩, ⟨"", 19000000, 0, false, false⟩, ⟨"", 4000000, 0, false, false⟩] [⟨3000000, false⟩, ⟨19889373, false⟩] = true := by decide
+example : matchable (rules 0 false true false) [⟨"", 1357763, 0, true, false⟩] [⟨1302481, false⟩] = true := by decide
+example : matchable (rules 0 false false true) [⟨"", 2357763, 0, false, true⟩, ⟨"", 20000000, 0, true, false⟩, ⟨"", 2357763, 0, false, true⟩] [⟨33811526, false⟩] = false := by decide
+example : matchable (rules 0 false false false) [⟨"", 20000000, 0, false, true⟩, ⟨"", 7000000, 0, false, true⟩] [⟨15000000, false⟩] = true := by decide
 example : matchable (rules 0 false true true) [⟨"", 2357763, 0, true, false⟩, ⟨"", 12000000, 0, false, false⟩, ⟨"", 11000000, 0, false, true⟩] [⟨33981404, false⟩, ⟨23453763, true⟩, ⟨15000000, false⟩] = false := by decide
 example : matchable (rules 2 true false true) [] [⟨1357763, true⟩, ⟨15000000, false⟩, ⟨9000000, false⟩] = false := by decide
 example : matchable (rules 1 false false false) [⟨"", 7000000, 0, true, false⟩, ⟨"", 1357763, 0, false, false⟩] [⟨8357764, false⟩, ⟨4277326, false⟩, ⟨8357764, true⟩] = false := by decide
@@ -145,72 +212,5 @@ example : matchable (rules 2 true false true) [⟨"", 5000000, 0, false, true⟩
 example : matchable (rules 2 false true true) [⟨"", 20000000, 0, false, true⟩] [] = true := by decide
 example : matchable (rules 1 false true true) [⟨"", 2000000, 0, false, false⟩] [⟨636802, false⟩] = true := by decide
 example : matchable (rules 1 false true true) [⟨"", 4000000, 0, false, true⟩, ⟨"", 7000000, 0, true, false⟩] [⟨15000000, false⟩, ⟨11000000, false⟩, ⟨10270217, false⟩] = false := by decide
-example : matchable (rules 1 true true false) [⟨"", 18000000, 0, false, true⟩] [⟨1357763, false⟩, ⟨9000000, false⟩] = true := by decide
-example : matchable (rules 0 false true true) [⟨"", 4000000, 0, false, false⟩, ⟨"", 3000000, 0, false, false⟩, ⟨"", 3000000, 0, false, false⟩] [] = true := by decide
-example : matchable (rules 2 true false true) [⟨"", 6000000, 0, true, false⟩, ⟨"", 10000000, 0, false, true⟩] [⟨3000000, false⟩, ⟨3960961, false⟩, ⟨6250000, false⟩] = true := by decide
-example : matchable (rules 2 true false false) [⟨"", 5000000, 0, false, false⟩, ⟨"", 10000000, 0, false, true⟩] [⟨2325381, false⟩, ⟨15000000, true⟩, ⟨3000000, false⟩] = true := by decide
-example : matchable (rules 2 false false true) [⟨"", 10000000, 0, false, true⟩, ⟨"", 2000000, 0, false, false⟩] [⟨8489651, false⟩] = true := by decide
-example : matchable (rules 2 true true true) [] [] = true := by decide
-example : matchable (rules 1 false false false) [⟨"", 3357763, 0, false, false⟩, ⟨"", 2357763, 0, true, false⟩, ⟨"", 3000000, 0, false, false⟩] [⟨5715526, false⟩, ⟨7703247, false⟩] = false := by decide
-example : matchable (rules 2 true false true) [⟨"", 19000000, 0, false, true⟩] [⟨19250000, false⟩, ⟨1357763, false⟩] = false := by decide
-example : matchable (rules 0 false false false) [⟨"", 2000000, 0, false, false⟩, ⟨"", 20000000, 0, false, false⟩, ⟨"", 6000000, 0, false, false⟩] [⟨9000000, false⟩] = true := by decide
-example : matchable (rules 2 false false false) [] [⟨9000000, false⟩, ⟨9000000, true⟩, ⟨1357763, false⟩] = false := by decide
-example : matchable (rules 1 false false false) [] [⟨3000000, true⟩] = true := by decide
-example : matchable (rules 1 false true false) [⟨"", 1357763, 0, false, false⟩, ⟨"", 4000000, 0, true, false⟩] [⟨5357764, false⟩, ⟨9000000, true⟩, ⟨9000000, false⟩] = false := by decide
-example : matchable (rules 2 false false false) [] [⟨1357763, true⟩] = true := by decide
-example : matchable (rules 0 true true false) [⟨"", 6000000, 0, false, false⟩, ⟨"", 6000000, 0, false, false⟩] [⟨19757613, false⟩, ⟨15000000, false⟩, ⟨12250001, false⟩] = false := by decide
-example : matchable (rules 2 false false false) [⟨"", 2000000, 0, false, true⟩, ⟨"", 2357763, 0, true, true⟩] [⟨1357763, true⟩] = true := by decide
-example : matchable (rules 0 true false false) [⟨"", 2357763, 0, false, false⟩, ⟨"", 2357763, 0, false, true⟩] [⟨4905311, false⟩, ⟨6852764, true⟩, ⟨4331255, false⟩] = true := by decide
-example : matchable (rules 1 false false false) [⟨"", 1357763, 0, false, false⟩] [⟨15000000, false⟩] = false := by decide
-example : matchable (rules 1 false true false) [⟨"", 11000000, 0, false, false⟩, ⟨"", 4000000, 0, false, false⟩] [⟨15000000, false⟩, ⟨3000000, false⟩, ⟨1357763, false⟩] = false := by decide
-example : matchable (rules 0 false false false) [⟨"", 2000000, 0, false, true⟩] [⟨4250001, false⟩, ⟨4250001, false⟩] = false := by decide
-example : matchable (rules 2 false true false) [⟨"", 19000000, 0, false, false⟩, ⟨"", 4000000, 0, false, false⟩, ⟨"", 18000000, 0, true, true⟩] [⟨40313301, false⟩, ⟨19250000, false⟩] = false := by decide
-example : matchable (rules 1 false true true) [⟨"", 2357763, 0, false, true⟩, ⟨"", 3357763, 0, true, false⟩, ⟨"", 6000000, 0, false, false⟩] [⟨521218, false⟩, ⟨5715527, false⟩, ⟨9000000, true⟩] = true := by decide
-example : matchable (rules 0 false true false) [⟨"", 18000000, 0, false, false⟩, ⟨"", 6000000, 0, false, true⟩] [⟨33096000, false⟩, ⟨1357763, false⟩, ⟨25079784, false⟩] = false := by decide
-example : matchable (rules 2 true true true) [⟨"", 20000000, 0, false, false⟩, ⟨"", 5000000, 0, false, true⟩] [⟨25250001, false⟩, ⟨20250001, false⟩, ⟨1357763, false⟩] = false := by decide
-example : matchable (rules 2 false true false) [⟨"", 2357763, 0, false, false⟩] [⟨486817, false⟩] = true := by decide
-example : matchable (rules 0 false false false) [⟨"", 19000000, 0, false, false⟩] [] = true := by decide
-example : matchable (rules 2 true true true) [⟨"", 12000000, 0, true, false⟩] [⟨12250000, false⟩, ⟨3000000, false⟩] = false := by decide
-example : matchable (rules 1 true true false) [⟨"", 19000000, 0, false, false⟩, ⟨"", 2000000, 0, false, false⟩] [⟨3000000, false⟩, ⟨20811184, false⟩, ⟨21000000, false⟩] = false := by decide
-example : matchable (rules 1 false false false) [⟨"", 12000000, 0, false, true⟩, ⟨"", 12000000, 0, false, false⟩, ⟨"", 5000000, 0, true, false⟩] [] = true := by decide
-example : matchable (rules 0 true true false) [⟨"", 5000000, 0, false, false⟩, ⟨"", 7000000, 0, false, false⟩] [] = true := by decide
-example : matchable (rules 1 true true true) [⟨"", 20000000, 0, false, true⟩] [⟨1357763, false⟩] = true := by decide
-example : matchable (rules 1 false true true) [⟨"", 3357763, 0, false, false⟩] [⟨3357764, true⟩, ⟨1090567, false⟩, ⟨1357763, false⟩] = true := by decide
-example : matchable (rules 0 false true false) [⟨"", 7000000, 0, false, false⟩, ⟨"", 11000000, 0, false, false⟩, ⟨"", 6000000, 0, true, false⟩] [⟨14250001, false⟩, ⟨33096000, false⟩, ⟨1357763, false⟩] = false := by decide
-example : matchable (rules 1 true true false) [⟨"", 2000000, 0, false, false⟩, ⟨"", 18000000, 0, false, false⟩, ⟨"", 1357763, 0, false, false⟩] [] = true := by decide
-example : matchable (rules 0 true false false) [] [] = true := by decide
-example : matchable (rules 0 false true true) [⟨"", 4000000, 0, false, false⟩, ⟨"", 19000000, 0, true, false⟩] [⟨6746516, false⟩] = true := by decide
-example : matchable (rules 2 false true true) [] [] = true := by decide
-example : matchable (rules 0 false true false) [] [] = true := by decide
-example : matchable (rules 2 false false false) [⟨"", 4000000, 0, false, true⟩, ⟨"", 5000000, 0, false, false⟩, ⟨"", 10000000, 0, true, false⟩] [⟨3000000, false⟩, ⟨4250001, false⟩, ⟨2948294, true⟩] = true := by decide
-example : matchable (rules 0 false false false) [⟨"", 12000000, 0, false, false⟩, ⟨"", 18000000, 0, false, false⟩, ⟨"", 3000000, 0, false, true⟩] [⟨3000000, false⟩, ⟨18762474, false⟩, ⟨18515771, false⟩] = true := by decide
-example : matchable (rules 0 true false true) [⟨"", 7000000, 0, false, false⟩] [] = true := by decide
-example : matchable (rules 2 false true true) [⟨"", 7000000, 0, false, false⟩, ⟨"", 3357763, 0, true, false⟩, ⟨"", 5000000, 0, false, false⟩] [⟨5732444, false⟩, ⟨3000000, true⟩] = true := by decide
-example : matchable (rules 0 true false true) [⟨"", 3000000, 0, false, false⟩] [⟨6250000, false⟩, ⟨9000000, false⟩, ⟨9000000, false⟩] = false := by decide
-example : matchable (rules 2 false false true) [⟨"", 10000000, 0, false, true⟩, ⟨"", 18000000, 0, false, false⟩] [] = true := by decide
-example : matchable (rules 1 false false true) [] [⟨9000000, false⟩] = false := by decide
-example : matchable (rules 1 false true true) [] [⟨15000000, false⟩, ⟨15000000, false⟩] = false := by decide
-example : matchable (rules 1 true true true) [⟨"", 1357763, 0, true, false⟩, ⟨"", 2357763, 0, false, false⟩, ⟨"", 19000000, 0, false, true⟩] [⟨21735399, true⟩, ⟨15000000, false⟩] = true := by decide
-example : matchable (rules 0 false false false) [⟨"", 11000000, 0, false, true⟩, ⟨"", 18000000, 0, false, false⟩, ⟨"", 7000000, 0, false, false⟩] [] = true := by decide
-example : matchable (rules 2 false true true) [⟨"", 2000000, 0, false, true⟩] [⟨126031, false⟩, ⟨1, false⟩, ⟨3000000, true⟩] = true := by decide
-example : matchable (rules 2 true false true) [] [⟨3000000, false⟩, ⟨3000000, false⟩] = false := by decide
-example : matchable (rules 1 false true false) [] [] = true := by decide
-example : matchable (rules 0 false false true) [⟨"", 6000000, 0, false, false⟩] [] = true := by decide
-example : matchable (rules 1 false false false) [⟨"", 4000000, 0, false, false⟩] [⟨4000001, false⟩, ⟨1357763, false⟩, ⟨9000000, false⟩] = false := by decide
-example : matchable (rules 1 true false false) [] [⟨1357763, false⟩, ⟨1357763, false⟩, ⟨1357763, false⟩] = false := by decide
-example : matchable (rules 2 true false true) [⟨"", 11000000, 0, false, true⟩, ⟨"", 12000000, 0, true, false⟩] [⟨9000000, false⟩, ⟨9527304, false⟩] = true := by decide
-example : matchable (rules 1 false true false) [] [⟨15000000, false⟩, ⟨3000000, false⟩, ⟨3000000, true⟩] = false := by decide
-example : matchable (rules 1 false false true) [] [⟨1357763, false⟩, ⟨9000000, false⟩] = false := by decide
-example : matchable (rules 1 false true false) [⟨"", 5000000, 0, false, true⟩, ⟨"", 4000000, 0, false, true⟩] [⟨6258450, false⟩, ⟨1357763, false⟩] = true := by decide
-example : matchable (rules 0 false false false) [⟨"", 19000000, 0, false, false⟩, ⟨"", 4000000, 0, false, true⟩] [⟨9000000, true⟩] = true := by decide
-example : matchable (rules 1 false true true) [⟨"", 12000000, 0, false, false⟩, ⟨"", 18000000, 0, false, true⟩] [⟨15000000, false⟩] = true := by decide
-example : matchable (rules 2 true false false) [⟨"", 12000000, 0, false, true⟩, ⟨"", 12000000, 0, false, false⟩, ⟨"", 12000000, 0, false, false⟩] [⟨3000000, false⟩, ⟨1357763, false⟩] = true := by decide
-example : matchable (rules 0 false true true) [⟨"", 6000000, 0, false, false⟩] [⟨3000000, false⟩, ⟨12250000, false⟩, ⟨1357763, false⟩] = false := by decide
-example : matchable (rules 1 false false false) [⟨"", 5000000, 0, true, true⟩, ⟨"", 4000000, 0, false, false⟩, ⟨"", 4000000, 0, false, true⟩] [] = true := by decide
-example : matchable (rules 2 false false true) [⟨"", 3000000, 0, false, true⟩, ⟨"", 1357763, 0, false, false⟩, ⟨"", 1357763, 0, true, false⟩] [⟨3757156, false⟩, ⟨4607763, false⟩] = false := by decide
-example : matchable (rules 2 false true true) [⟨"", 19000000, 0, false, false⟩, ⟨"", 19000000, 0, false, false⟩] [⟨35408586, false⟩, ⟨19070863, false⟩, ⟨18767491, true⟩] = false := by decide
-example : matchable (rules 2 true true true) [⟨"", 11000000, 0, false, false⟩] [⟨9000000, false⟩] = true := by decide
-example : matchable (rules 2 true true true) [] [⟨3000000, false⟩] = false := by decide
-example : matchable (rules 2 false false true) [⟨"", 10000000, 0, false, true⟩] [⟨10250000, true⟩, ⟨10250000, false⟩, ⟨10144921, true⟩] = true := by decide
 
 end CapLab.MatchCheck

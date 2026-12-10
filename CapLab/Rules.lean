@@ -71,7 +71,14 @@ structure Player where
   /-- Unlikely incentives this season: they count toward Apron Team Salary (2(e)(1)), not Team
       Salary, and move with him in a trade. -/
   unlikely : Nat := 0
+  /-- What the RECEIVING team counts for matching and cap room, when it differs from his salary:
+      a rookie scale extension that hasn't started (the "poison pill") counts as the average of
+      this season and the extension years. 0 = his salary. -/
+  tradeSalary : Nat := 0
   deriving DecidableEq, Repr
+
+/-- His salary as the team receiving him counts it for matching and cap room. -/
+def Player.inSalary (p : Player) : Nat := if p.tradeSalary = 0 then p.salary else p.tradeSalary
 
 /-- One player going to one team. A trade is a list of these. -/
 structure Move where
@@ -254,8 +261,8 @@ def side (S : Season) (B : Books) (today : Nat) (t : Trade) (team : Team) : Side
     innA := ((gets t team).map (fun p => p.salary + p.unlikely)).sum
     outs := (sends t team).map fun p =>
       { name := p.name, salary := p.salary, until_ := p.aloneUntil, noagg := noaggToday S today p, ms := p.minSalary }
-    ins := (gets t team).map fun p => { salary := p.salary, minOK := p.minContract }
-    roomIn := (((gets t team).filter (!·.minContract)).map (·.salary)).sum
+    ins := (gets t team).map fun p => { salary := p.inSalary, minOK := p.minContract }
+    roomIn := (((gets t team).filter (!·.minContract)).map (·.inSalary)).sum
     expandedOK := !B.taxpayerMLE team
     hardCap := B.hardCap team
     minRuleOn := !(decide (S.minAggOpen ≤ today) && decide (today ≤ S.deadline)) }

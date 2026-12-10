@@ -4,7 +4,7 @@ import CapLab.Data
   boundary, spread over 6 dates), each judged by the Cap Lab website's JavaScript
   engine. Every line states the engine's verdict and Lean checks it against `CapLab.legal`
   with `decide`: the file only compiles if the two implementations agree on all 300.
-  Legal: 124, illegal: 176.
+  Legal: 126, illegal: 174.
 
   This shows the two implementations agree; it does not show either matches the CBA. For
   that, see the hand-built cases in Fixtures.lean.
@@ -274,34 +274,30 @@ example : legal season2026 books 20261208 [⟨coreyKispert, .SAS⟩, ⟨keldonJo
 example : legal season2026 books 20261215 [⟨jaraceWalker, .MIL⟩, ⟨bogoljubMarkovic, .IND⟩] = false := by decide
 /-- 2026-12-08: Jabari Walker (PHI) → CLE; Jaylen Brown (PHI) → CLE; Evan Mobley (CLE) → PHI; Thomas Bryant (CLE) → PHI -/
 example : legal season2026 books 20261208 [⟨jabariWalker, .CLE⟩, ⟨jaylenBrown, .CLE⟩, ⟨evanMobley, .PHI⟩, ⟨thomasBryant, .PHI⟩] = false := by decide
-/-- 2026-12-15: Ausar Thompson (DET) → IND; Taurean Prince (DET) → IND; Paul Reed (DET) → IND; Ivica Zubac (IND) → DET -/
-example : legal season2026 books 20261215 [⟨ausarThompson, .IND⟩, ⟨taureanPrince, .IND⟩, ⟨paulReed, .IND⟩, ⟨ivicaZubac, .DET⟩] = true := by decide
-/-- 2026-12-08: Scoot Henderson (POR) → PHX; Vít Krejčí (POR) → PHX; Branden Carlson (POR) → PHX; Dejounte Murray (PHX) → POR -/
-example : legal season2026 books 20261208 [⟨scootHenderson, .PHX⟩, ⟨vitKrejci, .PHX⟩, ⟨brandenCarlson, .PHX⟩, ⟨dejounteMurray, .POR⟩] = false := by decide
-/-- 2026-12-08: Jayden Quaintance (SAS) → CHI; Tre Jones (CHI) → SAS -/
-example : legal season2026 books 20261208 [⟨jaydenQuaintance, .CHI⟩, ⟨treJones, .SAS⟩] = true := by decide
-/-- 2026-12-08: Will Richard (GSW) → SAS; Yaxel Lendeborg (GSW) → SAS; Tarris Reed Jr. (SAS) → GSW -/
-example : legal season2026 books 20261208 [⟨willRichard, .SAS⟩, ⟨yaxelLendeborg, .SAS⟩, ⟨tarrisReedJr, .GSW⟩] = false := by decide
-/-- 2027-06-26: Aaron Wiggins (ATL) → MIL; Onyeka Okongwu (ATL) → MIL; Mouhamed Gueye (ATL) → MIL; Myles Turner (MIL) → ATL -/
-example : legal season2026 books 20270626 [⟨aaronWiggins, .MIL⟩, ⟨onyekaOkongwu, .MIL⟩, ⟨mouhamedGueye, .MIL⟩, ⟨mylesTurner, .ATL⟩] = false := by decide
-/-- 2026-12-15: Brook Lopez (LAC) → DAL; Dereck Lively II (DAL) → LAC; Moussa Cissé (DAL) → LAC -/
-example : legal season2026 books 20261215 [⟨brookLopez, .DAL⟩, ⟨dereckLivelyII, .LAC⟩, ⟨moussaCisse, .LAC⟩] = true := by decide
-/-- 2026-12-08: Tre Jones (CHI) → POR; Noa Essengue (CHI) → POR; Yang Hansen (POR) → CHI -/
-example : legal season2026 books 20261208 [⟨treJones, .POR⟩, ⟨noaEssengue, .POR⟩, ⟨yangHansen, .CHI⟩] = false := by decide
-/-- 2026-12-08: Khalifa Diop (CLE) → PHI; Meleek Thomas (CLE) → PHI; James Harden (CLE) → PHI; Tyrese Maxey (PHI) → CLE -/
-example : legal season2026 books 20261208 [⟨khalifaDiop, .PHI⟩, ⟨meleekThomas, .PHI⟩, ⟨jamesHarden, .PHI⟩, ⟨tyreseMaxey, .CLE⟩] = false := by decide
-/-- 2026-12-08: Sandro Mamukelashvili (LAL) → CHA; Naz Reid (CHA) → LAL -/
-example : legal season2026 books 20261208 [⟨sandroMamukelashvili, .CHA⟩, ⟨nazReid, .LAL⟩] = false := by decide
-/-- 2027-06-26: Moritz Wagner (BKN) → CHA; Brandon Miller (CHA) → BKN -/
-example : legal season2026 books 20270626 [⟨moritzWagner, .CHA⟩, ⟨brandonMiller, .BKN⟩] = true := by decide
-/-- 2026-12-08: Peyton Watson (CLE) → IND; Kelly Oubre Jr. (IND) → CLE -/
-example : legal season2026 books 20261208 [⟨peytonWatson, .IND⟩, ⟨kellyOubreJr, .CLE⟩] = false := by decide
-/-- 2026-12-08: Asa Newell (ATL) → WAS; Corey Kispert (ATL) → WAS; Jock Landale (ATL) → WAS; Alex Sarr (WAS) → ATL -/
-example : legal season2026 books 20261208 [⟨asaNewell, .WAS⟩, ⟨coreyKispert, .WAS⟩, ⟨jockLandale, .WAS⟩, ⟨alexSarr, .ATL⟩] = false := by decide
-/-- 2026-12-08: Jaden McDaniels (MIN) → OKC; Kenrich Williams (OKC) → MIN; Isaiah Hartenstein (OKC) → MIA; Davion Mitchell (MIA) → OKC -/
-example : legal season2026 books 20261208 [⟨jadenMcDaniels, .OKC⟩, ⟨kenrichWilliams, .MIN⟩, ⟨isaiahHartenstein, .MIA⟩, ⟨davionMitchell, .OKC⟩] = false := by decide
-/-- 2027-01-09: Jaxson Hayes (UTA) → IND; Aaron Nesmith (IND) → UTA -/
-example : legal season2026 books 20270109 [⟨jaxsonHayes, .IND⟩, ⟨aaronNesmith, .UTA⟩] = true := by decide
+/-- 2027-01-09: Giannis Antetokounmpo (MIA) → BOS; Nick Richards (MIA) → BOS; Klay Thompson (MIA) → BOS; Jayson Tatum (BOS) → MIA -/
+example : legal season2026 books 20270109 [⟨giannisAntetokounmpo, .BOS⟩, ⟨nickRichards, .BOS⟩, ⟨klayThompson, .BOS⟩, ⟨jaysonTatum, .MIA⟩] = true := by decide
+/-- 2026-12-08: Zach Collins (CHI) → LAC; Max Strus (LAC) → CHI -/
+example : legal season2026 books 20261208 [⟨zachCollins, .LAC⟩, ⟨maxStrus, .CHI⟩] = true := by decide
+/-- 2026-12-08: Ziaire Williams (LAL) → PHX; Koa Peat (PHX) → LAL -/
+example : legal season2026 books 20261208 [⟨ziaireWilliams, .PHX⟩, ⟨koaPeat, .LAL⟩] = false := by decide
+/-- 2026-12-08: Kris Dunn (LAC) → ORL; Anthony Black (ORL) → LAC -/
+example : legal season2026 books 20261208 [⟨krisDunn, .ORL⟩, ⟨anthonyBlack, .LAC⟩] = true := by decide
+/-- 2027-01-09: Josh Okogie (UTA) → CLE; Jusuf Nurkić (UTA) → CLE; James Harden (CLE) → UTA -/
+example : legal season2026 books 20270109 [⟨joshOkogie, .CLE⟩, ⟨jusufNurkic, .CLE⟩, ⟨jamesHarden, .UTA⟩] = false := by decide
+/-- 2027-01-09: Dyson Daniels (ATL) → DEN; Mouhamed Gueye (ATL) → DEN; Jock Landale (ATL) → DEN; Jamal Murray (DEN) → ATL -/
+example : legal season2026 books 20270109 [⟨dysonDaniels, .DEN⟩, ⟨mouhamedGueye, .DEN⟩, ⟨jockLandale, .DEN⟩, ⟨jamalMurray, .ATL⟩] = true := by decide
+/-- 2026-12-08: Kyshawn George (WAS) → DAL; Alex Sarr (WAS) → DAL; Tre Mann (WAS) → DAL; P.J. Washington (DAL) → WAS -/
+example : legal season2026 books 20261208 [⟨kyshawnGeorge, .DAL⟩, ⟨alexSarr, .DAL⟩, ⟨treMann, .DAL⟩, ⟨pJWashington, .WAS⟩] = true := by decide
+/-- 2027-01-09: Keldon Johnson (SAS) → WAS; AJ Dybantsa (WAS) → SAS -/
+example : legal season2026 books 20270109 [⟨keldonJohnson, .WAS⟩, ⟨aJDybantsa, .SAS⟩] = true := by decide
+/-- 2026-12-08: Tarik Biberovic (DAL) → ORL; Max Christie (DAL) → ORL; Daniel Gafford (DAL) → ORL; Wendell Carter Jr. (ORL) → DAL -/
+example : legal season2026 books 20261208 [⟨tarikBiberovic, .ORL⟩, ⟨maxChristie, .ORL⟩, ⟨danielGafford, .ORL⟩, ⟨wendellCarterJr, .DAL⟩] = false := by decide
+/-- 2027-02-10: Charles Bassey (GSW) → SAC; Ben Simmons (SAC) → GSW -/
+example : legal season2026 books 20270210 [⟨charlesBassey, .SAC⟩, ⟨benSimmons, .GSW⟩] = true := by decide
+/-- 2026-12-08: Herbert Jones (NOP) → ATL; Henri Veesaar (ATL) → NOP -/
+example : legal season2026 books 20261208 [⟨herbertJones, .ATL⟩, ⟨henriVeesaar, .NOP⟩] = false := by decide
+/-- 2026-12-08: Ryan Dunn (PHX) → BOS; Baylor Scheierman (BOS) → PHX -/
+example : legal season2026 books 20261208 [⟨ryanDunn, .BOS⟩, ⟨baylorScheierman, .PHX⟩] = true := by decide
 /-- 2026-12-08: Meleek Thomas (CLE) → SAS; De'Aaron Fox (SAS) → CLE -/
 example : legal season2026 books 20261208 [⟨meleekThomas, .SAS⟩, ⟨deAaronFox, .CLE⟩] = false := by decide
 /-- 2027-01-09: Yanic Konan Niederhäuser (LAC) → CLE; Jarrett Allen (CLE) → LAC -/
@@ -325,15 +321,13 @@ example : legal season2026 books 20270626 [⟨jalenBrunson, .CHI⟩, ⟨jalenSmi
 /-- 2027-02-10: Marvin Bagley III (DEN) → TOR; Kawhi Leonard (TOR) → DEN -/
 example : legal season2026 books 20270210 [⟨marvinBagleyIII, .TOR⟩, ⟨kawhiLeonard, .DEN⟩] = false := by decide
 /-- 2026-12-08: Ausar Thompson (DET) → BKN; Terance Mann (BKN) → DET -/
-example : legal season2026 books 20261208 [⟨ausarThompson, .BKN⟩, ⟨teranceMann, .DET⟩] = true := by decide
-/-- 2027-06-26: Jake LaRavia (LAL) → OKC; Jaden Hardy (LAL) → OKC; Luka Dončić (LAL) → OKC; Bennett Stirtz (OKC) → LAL -/
-example : legal season2026 books 20270626 [⟨jakeLaRavia, .OKC⟩, ⟨jadenHardy, .OKC⟩, ⟨lukaDoncic, .OKC⟩, ⟨bennettStirtz, .LAL⟩] = false := by decide
-/-- 2027-02-10: Brandon Williams (GSW) → MIL; Sion James (CHA) → MIL; Naz Reid (CHA) → MIL; Nate Ament (MIL) → CHA -/
-example : legal season2026 books 20270210 [⟨brandonWilliams, .MIL⟩, ⟨sionJames, .MIL⟩, ⟨nazReid, .MIL⟩, ⟨nateAment, .CHA⟩] = false := by decide
-/-- 2027-06-26: Craig Porter Jr. (CLE) → SAC; Sam Merrill (CLE) → SAC; Peyton Watson (CLE) → SAC; Dylan Cardwell (SAC) → CLE -/
-example : legal season2026 books 20270626 [⟨craigPorterJr, .SAC⟩, ⟨samMerrill, .SAC⟩, ⟨peytonWatson, .SAC⟩, ⟨dylanCardwell, .CLE⟩] = false := by decide
-/-- 2026-12-08: Brice Sensabaugh (UTA) → NOP; DeAndre Jordan (NOP) → UTA -/
-example : legal season2026 books 20261208 [⟨briceSensabaugh, .NOP⟩, ⟨deAndreJordan, .UTA⟩] = false := by decide
+example : legal season2026 books 20261208 [⟨ausarThompson, .BKN⟩, ⟨teranceMann, .DET⟩] = false := by decide
+/-- 2026-12-08: Nikola Topić (OKC) → TOR; Trayce Jackson-Davis (TOR) → OKC -/
+example : legal season2026 books 20261208 [⟨nikolaTopic, .TOR⟩, ⟨trayceJacksonDavis, .OKC⟩] = false := by decide
+/-- 2027-02-10: Nate Ament (MIL) → MIA; Ryan Conwell (MIA) → MIL -/
+example : legal season2026 books 20270210 [⟨nateAment, .MIA⟩, ⟨ryanConwell, .MIL⟩] = false := by decide
+/-- 2026-12-08: Jae'Sean Tate (HOU) → CLE; Donovan Mitchell (CLE) → HOU -/
+example : legal season2026 books 20261208 [⟨jaeSeanTate, .CLE⟩, ⟨donovanMitchell, .HOU⟩] = false := by decide
 /-- 2027-02-10: Jay Huff (IND) → BKN; Ben Sheppard (IND) → BKN; Jarace Walker (IND) → BKN; Terance Mann (BKN) → IND -/
 example : legal season2026 books 20270210 [⟨jayHuff, .BKN⟩, ⟨benSheppard, .BKN⟩, ⟨jaraceWalker, .BKN⟩, ⟨teranceMann, .IND⟩] = true := by decide
 /-- 2026-12-15: Taylor Hendricks (MEM) → IND; Jaylen Wells (MEM) → IND; Kris Murray (MEM) → IND; Andrew Nembhard (IND) → MEM -/
@@ -359,9 +353,13 @@ example : legal season2026 books 20261208 [⟨briceSensabaugh, .ORL⟩, ⟨gogaB
 /-- 2027-01-09: Kyrie Irving (DAL) → POR; Caleb Martin (DAL) → POR; Ja Morant (POR) → DAL -/
 example : legal season2026 books 20270109 [⟨kyrieIrving, .POR⟩, ⟨calebMartin, .POR⟩, ⟨jaMorant, .DAL⟩] = true := by decide
 /-- 2026-12-08: Kyle Filipowski (UTA) → CHI; Brice Sensabaugh (UTA) → CHI; Keyonte George (UTA) → CHI; Nic Claxton (CHI) → UTA -/
-example : legal season2026 books 20261208 [⟨kyleFilipowski, .CHI⟩, ⟨briceSensabaugh, .CHI⟩, ⟨keyonteGeorge, .CHI⟩, ⟨nicClaxton, .UTA⟩] = true := by decide
-/-- 2026-12-15: Derik Queen (NOP) → HOU; Alperen Şengün (HOU) → NOP -/
-example : legal season2026 books 20261215 [⟨derikQueen, .HOU⟩, ⟨alperenSengun, .NOP⟩] = false := by decide
+example : legal season2026 books 20261208 [⟨kyleFilipowski, .CHI⟩, ⟨briceSensabaugh, .CHI⟩, ⟨keyonteGeorge, .CHI⟩, ⟨nicClaxton, .UTA⟩] = false := by decide
+/-- 2026-12-08: Christian Anderson Jr. (CHA) → POR; Royce O'Neale (CHA) → POR; Toumani Camara (POR) → CHA -/
+example : legal season2026 books 20261208 [⟨christianAndersonJr, .POR⟩, ⟨royceONeale, .POR⟩, ⟨toumaniCamara, .CHA⟩] = true := by decide
+/-- 2026-12-15: Ryan Conwell (MIA) → SAS; Jordan McLaughlin (SAS) → MIA -/
+example : legal season2026 books 20261215 [⟨ryanConwell, .SAS⟩, ⟨jordanMcLaughlin, .MIA⟩] = true := by decide
+/-- 2026-12-15: Gary Trent Jr. (MIL) → CLE; Jay Huff (IND) → MIL; Evan Mobley (CLE) → MIL; Nae'Qwan Tomlin (CLE) → MIL; Meleek Thomas (CLE) → MIL -/
+example : legal season2026 books 20261215 [⟨garyTrentJr, .CLE⟩, ⟨jayHuff, .MIL⟩, ⟨evanMobley, .MIL⟩, ⟨naeQwanTomlin, .MIL⟩, ⟨meleekThomas, .MIL⟩] = false := by decide
 /-- 2026-12-15: GG Jackson II (MEM) → MIN; Cody Williams (MIN) → MEM -/
 example : legal season2026 books 20261215 [⟨gGJacksonII, .MIN⟩, ⟨codyWilliams, .MEM⟩] = false := by decide
 /-- 2026-12-15: DeAndre Jordan (NOP) → DEN; Tyus Jones (DEN) → NOP -/
@@ -474,28 +472,52 @@ example : legal season2026 books 20261208 [⟨jonathanIsaac, .ATL⟩, ⟨dysonDa
 example : legal season2026 books 20261208 [⟨deAaronFox, .WAS⟩, ⟨jaydenQuaintance, .WAS⟩, ⟨anthonyDavis, .SAS⟩] = true := by decide
 /-- 2026-12-08: Max Strus (LAC) → OKC; Bradley Beal (LAC) → OKC; Isaiah Hartenstein (OKC) → LAC -/
 example : legal season2026 books 20261208 [⟨maxStrus, .OKC⟩, ⟨bradleyBeal, .OKC⟩, ⟨isaiahHartenstein, .LAC⟩] = false := by decide
-/-- 2026-12-08: Brandin Podziemski (GSW) → IND; Ben Sheppard (IND) → GSW -/
-example : legal season2026 books 20261208 [⟨brandinPodziemski, .IND⟩, ⟨benSheppard, .GSW⟩] = true := by decide
-/-- 2026-12-08: Julian Strawther (DEN) → GSW; Gui Santos (GSW) → DEN; Al Horford (GSW) → DEN -/
-example : legal season2026 books 20261208 [⟨julianStrawther, .GSW⟩, ⟨guiSantos, .DEN⟩, ⟨alHorford, .DEN⟩] = false := by decide
-/-- 2026-12-08: Jayden Quaintance (SAS) → POR; Donovan Clingan (POR) → SAS -/
-example : legal season2026 books 20261208 [⟨jaydenQuaintance, .POR⟩, ⟨donovanClingan, .SAS⟩] = true := by decide
-/-- 2027-01-09: Jaden McDaniels (MIN) → MIA; Bam Adebayo (MIA) → MIN -/
-example : legal season2026 books 20270109 [⟨jadenMcDaniels, .MIA⟩, ⟨bamAdebayo, .MIN⟩] = false := by decide
-/-- 2026-12-15: Jaylen Brown (PHI) → POR; Scoot Henderson (POR) → PHI; Jrue Holiday (POR) → PHI -/
-example : legal season2026 books 20261215 [⟨jaylenBrown, .POR⟩, ⟨scootHenderson, .PHI⟩, ⟨jrueHoliday, .PHI⟩] = true := by decide
-/-- 2027-02-12: Bennett Stirtz (OKC) → LAL; Nikola Topić (OKC) → LAL; Sandro Mamukelashvili (LAL) → OKC -/
-example : legal season2026 books 20270212 [⟨bennettStirtz, .LAL⟩, ⟨nikolaTopic, .LAL⟩, ⟨sandroMamukelashvili, .OKC⟩] = false := by decide
-/-- 2026-12-08: Gradey Dick (LAC) → BKN; Joshua Jefferson (BKN) → LAC; Ben Saraf (BKN) → LAC -/
-example : legal season2026 books 20261208 [⟨gradeyDick, .BKN⟩, ⟨joshuaJefferson, .LAC⟩, ⟨benSaraf, .LAC⟩] = true := by decide
-/-- 2027-02-10: Jeremiah Fears (NOP) → PHI; Trendon Watford (NOP) → PHI; Adem Bona (PHI) → NOP -/
-example : legal season2026 books 20270210 [⟨jeremiahFears, .PHI⟩, ⟨trendonWatford, .PHI⟩, ⟨ademBona, .NOP⟩] = false := by decide
-/-- 2026-12-08: CJ McCollum (ATL) → POR; Luguentz Dort (ATL) → POR; Zuby Ejiofor (ATL) → POR; Jrue Holiday (POR) → ATL -/
-example : legal season2026 books 20261208 [⟨cJMcCollum, .POR⟩, ⟨luguentzDort, .POR⟩, ⟨zubyEjiofor, .POR⟩, ⟨jrueHoliday, .ATL⟩] = true := by decide
-/-- 2026-12-08: Kyrie Irving (DAL) → ATL; Gabe Vincent (SAC) → ATL; Asa Newell (ATL) → DAL -/
-example : legal season2026 books 20261208 [⟨kyrieIrving, .ATL⟩, ⟨gabeVincent, .ATL⟩, ⟨asaNewell, .DAL⟩] = false := by decide
-/-- 2027-01-09: Karim López (MEM) → LAL; Quinten Post (MEM) → LAL; Scotty Pippen Jr. (MEM) → LAL; Matisse Thybulle (LAL) → MEM -/
-example : legal season2026 books 20270109 [⟨karimLopez, .LAL⟩, ⟨quintenPost, .LAL⟩, ⟨scottyPippenJr, .LAL⟩, ⟨matisseThybulle, .MEM⟩] = false := by decide
+/-- 2026-12-08: Zeke Nnaji (DEN) → SAS; Jayden Quaintance (SAS) → DEN -/
+example : legal season2026 books 20261208 [⟨zekeNnaji, .SAS⟩, ⟨jaydenQuaintance, .DEN⟩] = true := by decide
+/-- 2026-12-08: Jabari Smith Jr. (HOU) → TOR; Kyle Anderson (TOR) → HOU -/
+example : legal season2026 books 20261208 [⟨jabariSmithJr, .TOR⟩, ⟨kyleAnderson, .HOU⟩] = false := by decide
+/-- 2026-12-08: Ausar Thompson (DET) → GSW; Kevin Huerter (DET) → GSW; Draymond Green (GSW) → DET -/
+example : legal season2026 books 20261208 [⟨ausarThompson, .GSW⟩, ⟨kevinHuerter, .GSW⟩, ⟨draymondGreen, .DET⟩] = false := by decide
+/-- 2026-12-08: Stephon Castle (SAS) → CHI; Tobias Harris (SAS) → CHI; Jayden Quaintance (SAS) → CHI; Josh Giddey (CHI) → SAS -/
+example : legal season2026 books 20261208 [⟨stephonCastle, .CHI⟩, ⟨tobiasHarris, .CHI⟩, ⟨jaydenQuaintance, .CHI⟩, ⟨joshGiddey, .SAS⟩] = false := by decide
+/-- 2026-12-15: Gary Payton II (GSW) → DEN; Spencer Jones (DEN) → GSW -/
+example : legal season2026 books 20261215 [⟨garyPaytonII, .DEN⟩, ⟨spencerJones, .GSW⟩] = false := by decide
+/-- 2026-12-08: Jordan Poole (NOP) → OKC; Jalen Williams (OKC) → NOP -/
+example : legal season2026 books 20261208 [⟨jordanPoole, .OKC⟩, ⟨jalenWilliams, .NOP⟩] = true := by decide
+/-- 2026-12-08: Dereck Lively II (DAL) → TOR; Kyrie Irving (DAL) → TOR; Kawhi Leonard (TOR) → DAL -/
+example : legal season2026 books 20261208 [⟨dereckLivelyII, .TOR⟩, ⟨kyrieIrving, .TOR⟩, ⟨kawhiLeonard, .DAL⟩] = true := by decide
+/-- 2026-12-08: Sidy Cissoko (POR) → OKC; Kenrich Williams (OKC) → POR -/
+example : legal season2026 books 20261208 [⟨sidyCissoko, .OKC⟩, ⟨kenrichWilliams, .POR⟩] = false := by decide
+/-- 2027-02-12: GG Jackson II (MEM) → MIA; Cedric Coward (MEM) → MIA; Myron Gardner (MIA) → NOP; Herbert Jones (NOP) → MIA; Jeremiah Fears (NOP) → MIA -/
+example : legal season2026 books 20270212 [⟨gGJacksonII, .MIA⟩, ⟨cedricCoward, .MIA⟩, ⟨myronGardner, .NOP⟩, ⟨herbertJones, .MIA⟩, ⟨jeremiahFears, .MIA⟩] = false := by decide
+/-- 2027-01-09: VJ Edgecombe (PHI) → SAC; Kentavious Caldwell-Pope (PHI) → SAC; Ariel Hukporti (PHI) → SAC; De'Andre Hunter (SAC) → PHI -/
+example : legal season2026 books 20270109 [⟨vJEdgecombe, .SAC⟩, ⟨kentaviousCaldwellPope, .SAC⟩, ⟨arielHukporti, .SAC⟩, ⟨deAndreHunter, .PHI⟩] = false := by decide
+/-- 2026-12-08: Kyle Filipowski (UTA) → TOR; Svi Mykhailiuk (UTA) → TOR; Collin Murray-Boyles (TOR) → UTA -/
+example : legal season2026 books 20261208 [⟨kyleFilipowski, .TOR⟩, ⟨sviMykhailiuk, .TOR⟩, ⟨collinMurrayBoyles, .UTA⟩] = true := by decide
+/-- 2027-02-10: Yves Missi (NOP) → MIL; Nate Ament (MIL) → NOP -/
+example : legal season2026 books 20270210 [⟨yvesMissi, .MIL⟩, ⟨nateAment, .NOP⟩] = true := by decide
+/-- 2027-02-10: Isaiah Crawford (HOU) → PHI; Alperen Şengün (HOU) → PHI; Tari Eason (HOU) → PHI; Kentavious Caldwell-Pope (PHI) → HOU -/
+example : legal season2026 books 20270210 [⟨isaiahCrawford, .PHI⟩, ⟨alperenSengun, .PHI⟩, ⟨tariEason, .PHI⟩, ⟨kentaviousCaldwellPope, .HOU⟩] = false := by decide
+/-- 2027-06-26: Adou Thiero (LAL) → LAC; Jarred Vanderbilt (LAL) → LAC; Kevon Looney (LAL) → LAC; Rui Hachimura (LAC) → LAL -/
+example : legal season2026 books 20270626 [⟨adouThiero, .LAC⟩, ⟨jarredVanderbilt, .LAC⟩, ⟨kevonLooney, .LAC⟩, ⟨ruiHachimura, .LAL⟩] = false := by decide
+/-- 2027-01-09: Jaden Hardy (LAL) → OKC; Walker Kessler (LAL) → OKC; Matisse Thybulle (LAL) → OKC; Jalen Williams (OKC) → LAL -/
+example : legal season2026 books 20270109 [⟨jadenHardy, .OKC⟩, ⟨walkerKessler, .OKC⟩, ⟨matisseThybulle, .OKC⟩, ⟨jalenWilliams, .LAL⟩] = true := by decide
+/-- 2026-12-08: Scottie Barnes (TOR) → NYK; Goga Bitadze (ORL) → TOR; Jalen Brunson (NYK) → TOR -/
+example : legal season2026 books 20261208 [⟨scottieBarnes, .NYK⟩, ⟨gogaBitadze, .TOR⟩, ⟨jalenBrunson, .TOR⟩] = false := by decide
+/-- 2026-12-08: Alex Sarr (WAS) → LAC; Brandon Ingram (LAC) → WAS -/
+example : legal season2026 books 20261208 [⟨alexSarr, .LAC⟩, ⟨brandonIngram, .WAS⟩] = false := by decide
+/-- 2026-12-08: Kawhi Leonard (TOR) → MIL; Immanuel Quickley (TOR) → POR; Toumani Camara (POR) → MIL; Caris LeVert (MIL) → TOR -/
+example : legal season2026 books 20261208 [⟨kawhiLeonard, .MIL⟩, ⟨immanuelQuickley, .POR⟩, ⟨toumaniCamara, .MIL⟩, ⟨carisLeVert, .TOR⟩] = false := by decide
+/-- 2026-12-08: DaRon Holmes (DEN) → SAC; Alex Karaban (SAC) → DEN -/
+example : legal season2026 books 20261208 [⟨daRonHolmes, .SAC⟩, ⟨alexKaraban, .DEN⟩] = true := by decide
+/-- 2026-12-08: Rudy Gobert (MIN) → NOP; Jalen Green (NOP) → MIN -/
+example : legal season2026 books 20261208 [⟨rudyGobert, .NOP⟩, ⟨jalenGreen, .MIN⟩] = true := by decide
+/-- 2027-01-09: Isaiah Collier (UTA) → BOS; Baylor Scheierman (BOS) → UTA; Jordan Walsh (BOS) → UTA -/
+example : legal season2026 books 20270109 [⟨isaiahCollier, .BOS⟩, ⟨baylorScheierman, .UTA⟩, ⟨jordanWalsh, .UTA⟩] = true := by decide
+/-- 2026-12-15: Joel Embiid (PHI) → OKC; Chet Holmgren (OKC) → PHI -/
+example : legal season2026 books 20261215 [⟨joelEmbiid, .OKC⟩, ⟨chetHolmgren, .PHI⟩] = false := by decide
+/-- 2027-01-09: Jaylon Tyson (CLE) → IND; Johnny Furphy (IND) → CLE -/
+example : legal season2026 books 20270109 [⟨jaylonTyson, .IND⟩, ⟨johnnyFurphy, .CLE⟩] = true := by decide
 /-- 2026-12-08: Zach Edey (MEM) → DEN; Jaylen Wells (MEM) → DEN; Cameron Boozer (MEM) → DEN; Cameron Johnson (DEN) → MEM -/
 example : legal season2026 books 20261208 [⟨zachEdey, .DEN⟩, ⟨jaylenWells, .DEN⟩, ⟨cameronBoozer, .DEN⟩, ⟨cameronJohnson, .MEM⟩] = true := by decide
 /-- 2026-12-08: Keegan Murray (SAC) → MEM; Maxime Raynaud (SAC) → MEM; Kris Murray (MEM) → SAC; Cedric Coward (MEM) → SAC; Isaiah Stewart (MEM) → SAC -/
@@ -552,10 +574,8 @@ example : legal season2026 books 20270626 [⟨danielGafford, .WAS⟩, ⟨khrisMi
 example : legal season2026 books 20261208 [⟨ayoDosunmu, .LAL⟩, ⟨jaylenClark, .LAL⟩, ⟨anthonyEdwards, .LAL⟩, ⟨austinReaves, .MIN⟩] = false := by decide
 /-- 2027-02-12: Jalen Duren (DET) → BKN; Moritz Wagner (BKN) → DET -/
 example : legal season2026 books 20270212 [⟨jalenDuren, .BKN⟩, ⟨moritzWagner, .DET⟩] = false := by decide
-/-- 2026-12-08: Brandon Miller (CHA) → POR; Shaedon Sharpe (POR) → CHA -/
-example : legal season2026 books 20261208 [⟨brandonMiller, .POR⟩, ⟨shaedonSharpe, .CHA⟩] = true := by decide
-/-- 2026-12-08: Jared McCain (OKC) → POR; Sidy Cissoko (POR) → OKC; Robert Williams (POR) → OKC; Micah Potter (POR) → OKC -/
-example : legal season2026 books 20261208 [⟨jaredMcCain, .POR⟩, ⟨sidyCissoko, .OKC⟩, ⟨robertWilliams, .OKC⟩, ⟨micahPotter, .OKC⟩] = false := by decide
+/-- 2026-12-08: Jamal Shead (TOR) → PHI; Bryce McGowens (NOP) → TOR; Justin Edwards (PHI) → TOR; Dean Wade (PHI) → TOR; Jabari Walker (PHI) → NOP -/
+example : legal season2026 books 20261208 [⟨jamalShead, .PHI⟩, ⟨bryceMcGowens, .TOR⟩, ⟨justinEdwards, .TOR⟩, ⟨deanWade, .TOR⟩, ⟨jabariWalker, .NOP⟩] = false := by decide
 /-- 2026-12-08: Robert Williams (POR) → DAL; Dereck Lively II (DAL) → POR -/
 example : legal season2026 books 20261208 [⟨robertWilliams, .DAL⟩, ⟨dereckLivelyII, .POR⟩] = true := by decide
 /-- 2026-12-08: Hannes Steinbach (CHA) → TOR; Jamison Battle (TOR) → CHA; Jamal Shead (TOR) → CHA -/
@@ -582,8 +602,6 @@ example : legal season2026 books 20270210 [⟨justinEdwards, .WAS⟩, ⟨aJDyban
 example : legal season2026 books 20261208 [⟨preciousAchiuwa, .MIL⟩, ⟨jerichoSims, .SAC⟩, ⟨nateAment, .SAC⟩] = false := by decide
 /-- 2026-12-08: Terrence Shannon Jr. (MIN) → DEN; Trevon Brazile (DEN) → MIN -/
 example : legal season2026 books 20261208 [⟨terrenceShannonJr, .DEN⟩, ⟨trevonBrazile, .MIN⟩] = false := by decide
-/-- 2026-12-08: Ausar Thompson (DET) → WAS; Tre Johnson (WAS) → DET -/
-example : legal season2026 books 20261208 [⟨ausarThompson, .WAS⟩, ⟨treJohnson, .DET⟩] = true := by decide
 /-- 2026-12-08: Alex Sarr (WAS) → MIA; Bobby Portis (MIA) → WAS -/
 example : legal season2026 books 20261208 [⟨alexSarr, .MIA⟩, ⟨bobbyPortis, .WAS⟩] = true := by decide
 /-- 2026-12-08: Jalen Johnson (ATL) → GSW; CJ McCollum (ATL) → GSW; Jimmy Butler (GSW) → ATL -/
@@ -594,23 +612,5 @@ example : legal season2026 books 20270109 [⟨dorianFinneySmith, .MEM⟩, ⟨zac
 example : legal season2026 books 20261208 [⟨liamMcNeeley, .PHX⟩, ⟨lukeKennard, .CHA⟩] = false := by decide
 /-- 2027-01-09: Ivica Zubac (IND) → BOS; Ron Harper Jr. (BOS) → IND -/
 example : legal season2026 books 20270109 [⟨ivicaZubac, .BOS⟩, ⟨ronHarperJr, .IND⟩] = false := by decide
-/-- 2026-12-08: Julius Randle (BKN) → SAC; Danny Wolf (BKN) → SAC; Egor Dëmin (BKN) → SAC; Zach LaVine (SAC) → BKN -/
-example : legal season2026 books 20261208 [⟨juliusRandle, .SAC⟩, ⟨dannyWolf, .SAC⟩, ⟨egorDemin, .SAC⟩, ⟨zachLaVine, .BKN⟩] = true := by decide
-/-- 2027-02-10: Peyton Watson (CLE) → OKC; Alex Caruso (OKC) → CLE -/
-example : legal season2026 books 20270210 [⟨peytonWatson, .OKC⟩, ⟨alexCaruso, .CLE⟩] = false := by decide
-/-- 2026-12-08: Cam Spencer (MEM) → SAS; Stephon Castle (SAS) → MEM -/
-example : legal season2026 books 20261208 [⟨camSpencer, .SAS⟩, ⟨stephonCastle, .MEM⟩] = false := by decide
-/-- 2026-12-15: Georges Niang (GSW) → PHI; LeBron James (PHI) → GSW -/
-example : legal season2026 books 20261215 [⟨georgesNiang, .PHI⟩, ⟨leBronJames, .GSW⟩] = false := by decide
-/-- 2026-12-08: Royce O'Neale (CHA) → LAC; Isaiah Jackson (LAC) → CHA -/
-example : legal season2026 books 20261208 [⟨royceONeale, .LAC⟩, ⟨isaiahJackson, .CHA⟩] = true := by decide
-/-- 2026-12-08: Jared McCain (OKC) → SAC; Jaylin Williams (OKC) → SAC; Malik Monk (SAC) → OKC -/
-example : legal season2026 books 20261208 [⟨jaredMcCain, .SAC⟩, ⟨jaylinWilliams, .SAC⟩, ⟨malikMonk, .OKC⟩] = false := by decide
-/-- 2027-06-26: Tarris Reed Jr. (SAS) → MIA; Klay Thompson (MIA) → SAS; Cade Cunningham (DET) → SAS -/
-example : legal season2026 books 20270626 [⟨tarrisReedJr, .MIA⟩, ⟨klayThompson, .SAS⟩, ⟨cadeCunningham, .SAS⟩] = false := by decide
-/-- 2026-12-08: Isaiah Collier (UTA) → SAC; Keyonte George (UTA) → SAC; Kyle Filipowski (UTA) → SAC; Malik Monk (SAC) → UTA -/
-example : legal season2026 books 20261208 [⟨isaiahCollier, .SAC⟩, ⟨keyonteGeorge, .SAC⟩, ⟨kyleFilipowski, .SAC⟩, ⟨malikMonk, .UTA⟩] = true := by decide
-/-- 2027-02-10: Sergio de Larrea (DAL) → PHX; Jordan Goodwin (PHX) → DAL -/
-example : legal season2026 books 20270210 [⟨sergioDeLarrea, .PHX⟩, ⟨jordanGoodwin, .DAL⟩] = true := by decide
 
 end CapLab.CrossCheck
