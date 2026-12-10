@@ -135,7 +135,7 @@ theorem cert19 : legal season2026 books 20270210 [⟨ivicaZubac, .MEM⟩, ⟨isa
 /-- 2026-12-08: Hannes Steinbach (CHA) → LAC; Grant Williams (CHA) → LAC; Max Strus (LAC) → CHA -/
 theorem cert20 : legal season2026 books 20261208 [⟨hannesSteinbach, .LAC⟩, ⟨grantWilliams, .LAC⟩, ⟨maxStrus, .CHA⟩] = true :=
   legal_of_cert (cert := fun
-    | .CHA => ⟨[1, 0], [0]⟩
+    | .CHA => ⟨[0, 0], [0]⟩
     | .LAC => ⟨[0], [0, 0]⟩
     | _ => ⟨[], []⟩) (by decide +kernel) (by decide +kernel)
 /-- 2026-12-08: Keyonte George (UTA) → DAL; Marcus Sasser (DAL) → UTA -/
@@ -232,7 +232,7 @@ theorem cert35 : legal season2026 books 20261215 [⟨zachEdey, .WAS⟩, ⟨karim
 theorem cert36 : legal season2026 books 20270626 [⟨cameronBoozer, .UTA⟩, ⟨karimLopez, .UTA⟩, ⟨moBamba, .MEM⟩, ⟨kyleFilipowski, .MEM⟩, ⟨jusufNurkic, .MEM⟩] = true :=
   legal_of_cert (cert := fun
     | .MEM => ⟨[2, 2], [2, 2, 2]⟩
-    | .UTA => ⟨[2, 2, 0], [0, 0]⟩
+    | .UTA => ⟨[0, 0, 0], [0, 0]⟩
     | _ => ⟨[], []⟩) (by decide +kernel) (by decide +kernel)
 /-- 2027-02-10: Trendon Watford (NOP) → NYK; Andre Drummond (NYK) → NOP; Jordan Clarkson (NYK) → NOP -/
 theorem cert37 : legal season2026 books 20270210 [⟨trendonWatford, .NYK⟩, ⟨andreDrummond, .NOP⟩, ⟨jordanClarkson, .NOP⟩] = true :=
@@ -451,7 +451,7 @@ theorem cert71 : legal season2026 books 20261208 [⟨adouThiero, .TOR⟩, ⟨all
 /-- 2026-12-15: Liam McNeeley (CHA) → CHI; Ryan Kalkbrenner (CHA) → CHI; Grayson Allen (CHA) → CHI; Nic Claxton (CHI) → CHA -/
 theorem cert72 : legal season2026 books 20261215 [⟨liamMcNeeley, .CHI⟩, ⟨ryanKalkbrenner, .CHI⟩, ⟨graysonAllen, .CHI⟩, ⟨nicClaxton, .CHA⟩] = true :=
   legal_of_cert (cert := fun
-    | .CHA => ⟨[1, 1, 0], [0]⟩
+    | .CHA => ⟨[0, 0, 0], [0]⟩
     | .CHI => ⟨[0], [0, 0, 0]⟩
     | _ => ⟨[], []⟩) (by decide +kernel) (by decide +kernel)
 /-- 2026-12-08: Pascal Siakam (IND) → TOR; Scottie Barnes (TOR) → IND -/
@@ -559,7 +559,7 @@ theorem cert89 : legal season2026 books 20261215 [⟨johnCollins, .IND⟩, ⟨iv
 /-- 2026-12-08: Noa Essengue (CHI) → HOU; Patrick Williams (CHI) → HOU; Jabari Smith Jr. (HOU) → CHI -/
 theorem cert90 : legal season2026 books 20261208 [⟨noaEssengue, .HOU⟩, ⟨patrickWilliams, .HOU⟩, ⟨jabariSmithJr, .CHI⟩] = true :=
   legal_of_cert (cert := fun
-    | .CHI => ⟨[1, 0], [0]⟩
+    | .CHI => ⟨[0, 0], [0]⟩
     | .HOU => ⟨[0], [0, 0]⟩
     | _ => ⟨[], []⟩) (by decide +kernel) (by decide +kernel)
 /-- 2026-12-08: Onyeka Okongwu (ATL) → POR; Dyson Daniels (ATL) → POR; Jrue Holiday (POR) → ATL -/
@@ -687,14 +687,14 @@ theorem cert110 : legal season2026 books 20261208 [⟨tidjaneSalaun, .MEM⟩, �
 /-- 2026-12-15: Kobe Sanders (LAC) → POR; Brandon Ingram (LAC) → POR; Ja Morant (POR) → LAC -/
 theorem cert111 : legal season2026 books 20261215 [⟨kobeSanders, .POR⟩, ⟨brandonIngram, .POR⟩, ⟨jaMorant, .LAC⟩] = true :=
   legal_of_cert (cert := fun
-    | .LAC => ⟨[1, 0], [0]⟩
+    | .LAC => ⟨[0, 0], [0]⟩
     | .POR => ⟨[0], [0, 0]⟩
     | _ => ⟨[], []⟩) (by decide +kernel) (by decide +kernel)
 /-- 2027-02-10: Yang Hansen (POR) → DAL; Harrison Barnes (SAS) → DAL; Jordan McLaughlin (SAS) → DAL; Sergio de Larrea (DAL) → POR; Zaccharie Risacher (DAL) → SAS -/
 theorem cert112 : legal season2026 books 20270210 [⟨yangHansen, .DAL⟩, ⟨harrisonBarnes, .DAL⟩, ⟨jordanMcLaughlin, .DAL⟩, ⟨sergioDeLarrea, .POR⟩, ⟨zaccharieRisacher, .SAS⟩] = true :=
   legal_of_cert (cert := fun
     | .POR => ⟨[0], [0]⟩
-    | .DAL => ⟨[0, 1], [0, 1, 2]⟩
+    | .DAL => ⟨[2, 0], [0, 0, 2]⟩
     | .SAS => ⟨[0, 0], [0]⟩
     | _ => ⟨[], []⟩) (by decide +kernel) (by decide +kernel)
 /-- 2026-12-08: Zach Edey (MEM) → DEN; Jaylen Wells (MEM) → DEN; Cameron Boozer (MEM) → DEN; Cameron Johnson (DEN) → MEM (room: MEM) -/
@@ -712,7 +712,7 @@ theorem cert114 : legal season2026 books 20270109 [⟨ousmaneDieng, .NOP⟩, ⟨
 /-- 2026-12-08: Jeremiah Fears (NOP) → PHI; AJ Johnson (NOP) → PHI; Bryce McGowens (NOP) → PHI; VJ Edgecombe (PHI) → NOP -/
 theorem cert115 : legal season2026 books 20261208 [⟨jeremiahFears, .PHI⟩, ⟨aJJohnson, .PHI⟩, ⟨bryceMcGowens, .PHI⟩, ⟨vJEdgecombe, .NOP⟩] = true :=
   legal_of_cert (cert := fun
-    | .NOP => ⟨[0, 1, 1], [0]⟩
+    | .NOP => ⟨[0, 0, 0], [0]⟩
     | .PHI => ⟨[0], [0, 0, 0]⟩
     | _ => ⟨[], []⟩) (by decide +kernel) (by decide +kernel)
 /-- 2027-02-10: Alpha Diallo (DEN) → LAC; Christian Braun (DEN) → LAC; Keaton Wagler (LAC) → DEN; Kris Dunn (LAC) → DEN -/
@@ -809,7 +809,7 @@ theorem cert130 : legal season2026 books 20261208 [⟨isaiahStewart, .SAS⟩, �
 theorem cert131 : legal season2026 books 20270210 [⟨keatonWagler, .DET⟩, ⟨ebukaOkorie, .LAC⟩, ⟨kevinHuerter, .LAC⟩] = true :=
   legal_of_cert (cert := fun
     | .LAC => ⟨[0], [0, 0]⟩
-    | .DET => ⟨[1, 0], [0]⟩
+    | .DET => ⟨[0, 0], [0]⟩
     | _ => ⟨[], []⟩) (by decide +kernel) (by decide +kernel)
 /-- 2026-12-08: Patrick Williams (CHI) → ATL; Luguentz Dort (ATL) → CHI -/
 theorem cert132 : legal season2026 books 20261208 [⟨patrickWilliams, .ATL⟩, ⟨luguentzDort, .CHI⟩] = true :=
